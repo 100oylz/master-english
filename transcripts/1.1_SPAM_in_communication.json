@@ -1,0 +1,1517 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17800
+			},
+			"text": " What are the major factors that we shall take into consideration when we communicate?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,800",
+				"to": "00:00:25,660"
+			},
+			"offsets": {
+				"from": 17800,
+				"to": 25660
+			},
+			"text": " They are SPAM, Speaker, Purpose, Audience, and Medium."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,660",
+				"to": "00:00:29,240"
+			},
+			"offsets": {
+				"from": 25660,
+				"to": 29240
+			},
+			"text": " What role do these factors play when we communicate?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,240",
+				"to": "00:00:34,740"
+			},
+			"offsets": {
+				"from": 29240,
+				"to": 34740
+			},
+			"text": " Technical communication is usually different from everyday communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,740",
+				"to": "00:00:41,840"
+			},
+			"offsets": {
+				"from": 34740,
+				"to": 41840
+			},
+			"text": " More often than not, there is a major information giver, which we call a speaker."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,840",
+				"to": "00:00:50,840"
+			},
+			"offsets": {
+				"from": 41840,
+				"to": 50840
+			},
+			"text": " This speaker talks to the audience for purpose, the audience responses, and gives some feedback to the speaker."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,840",
+				"to": "00:01:00,840"
+			},
+			"offsets": {
+				"from": 50840,
+				"to": 60840
+			},
+			"text": " And this process is down while some specific medium, like an over-telephone conversation or a written e-mail."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,840",
+				"to": "00:01:05,840"
+			},
+			"offsets": {
+				"from": 60840,
+				"to": 65840
+			},
+			"text": " An example might help us to understand these factors better."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,840",
+				"to": "00:01:11,840"
+			},
+			"offsets": {
+				"from": 65840,
+				"to": 71840
+			},
+			"text": " This is a video clip from an American comedy called Silicon Valley."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,840",
+				"to": "00:01:18,840"
+			},
+			"offsets": {
+				"from": 71840,
+				"to": 78840
+			},
+			"text": " In this comedy, this young man, Richard, developed a data compression platform"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,840",
+				"to": "00:01:22,840"
+			},
+			"offsets": {
+				"from": 78840,
+				"to": 82840
+			},
+			"text": " and started up a company called Pipe Piper."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,840",
+				"to": "00:01:30,840"
+			},
+			"offsets": {
+				"from": 82840,
+				"to": 90840
+			},
+			"text": " In the video clip, he invited some people to the room and let them try this platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,840",
+				"to": "00:01:34,840"
+			},
+			"offsets": {
+				"from": 90840,
+				"to": 94840
+			},
+			"text": " But these people found the platform confusing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,840",
+				"to": "00:01:40,840"
+			},
+			"offsets": {
+				"from": 94840,
+				"to": 100840
+			},
+			"text": " So, here Richard comes, trying to explain his platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,840",
+				"to": "00:01:46,840"
+			},
+			"offsets": {
+				"from": 100840,
+				"to": 106840
+			},
+			"text": " Let's analyze the SPAM for this case of communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,840",
+				"to": "00:01:49,840"
+			},
+			"offsets": {
+				"from": 106840,
+				"to": 109840
+			},
+			"text": " Who is the speaker?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,840",
+				"to": "00:01:51,840"
+			},
+			"offsets": {
+				"from": 109840,
+				"to": 111840
+			},
+			"text": " The major information giver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,840",
+				"to": "00:01:53,840"
+			},
+			"offsets": {
+				"from": 111840,
+				"to": 113840
+			},
+			"text": " Richard, of course."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,840",
+				"to": "00:01:55,840"
+			},
+			"offsets": {
+				"from": 113840,
+				"to": 115840
+			},
+			"text": " Who are the audience?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,840",
+				"to": "00:01:58,840"
+			},
+			"offsets": {
+				"from": 115840,
+				"to": 118840
+			},
+			"text": " The information receiver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,840",
+				"to": "00:02:01,840"
+			},
+			"offsets": {
+				"from": 118840,
+				"to": 121840
+			},
+			"text": " These people sitting in the room."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,840",
+				"to": "00:02:02,840"
+			},
+			"offsets": {
+				"from": 121840,
+				"to": 122840
+			},
+			"text": " Purpose?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,840",
+				"to": "00:02:11,840"
+			},
+			"offsets": {
+				"from": 122840,
+				"to": 131840
+			},
+			"text": " Richard tries to explain how great his platform is and hopes that the audience would like to use it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,840",
+				"to": "00:02:17,840"
+			},
+			"offsets": {
+				"from": 131840,
+				"to": 137840
+			},
+			"text": " Medium, this is a face-to-face communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,840",
+				"to": "00:02:23,840"
+			},
+			"offsets": {
+				"from": 137840,
+				"to": 143840
+			},
+			"text": " Now, let's see how Richard dates the talk."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,840",
+				"to": "00:02:25,840"
+			},
+			"offsets": {
+				"from": 143840,
+				"to": 145840
+			},
+			"text": " It's going great."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,840",
+				"to": "00:02:28,840"
+			},
+			"offsets": {
+				"from": 145840,
+				"to": 148840
+			},
+			"text": " They've been engaging with the platform for about an hour now."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,840",
+				"to": "00:02:30,840"
+			},
+			"offsets": {
+				"from": 148840,
+				"to": 150840
+			},
+			"text": " They're just starting the Q&A."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,840",
+				"to": "00:02:35,840"
+			},
+			"offsets": {
+				"from": 150840,
+				"to": 155840
+			},
+			"text": " Great. Thank you, everyone, for sharing your feelings on the revolutionary new Pipe Piper platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,840",
+				"to": "00:02:41,840"
+			},
+			"offsets": {
+				"from": 155840,
+				"to": 161840
+			},
+			"text": " Now, Bernice, you say here that you were totally freaked out by the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,840",
+				"to": "00:02:44,840"
+			},
+			"offsets": {
+				"from": 161840,
+				"to": 164840
+			},
+			"text": " What specifically totally freaked you out?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,840",
+				"to": "00:02:48,840"
+			},
+			"offsets": {
+				"from": 164840,
+				"to": 168840
+			},
+			"text": " Everything. Just every single thing about it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,840",
+				"to": "00:02:50,840"
+			},
+			"offsets": {
+				"from": 168840,
+				"to": 170840
+			},
+			"text": " Just like how it worked."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,840",
+				"to": "00:02:55,840"
+			},
+			"offsets": {
+				"from": 170840,
+				"to": 175840
+			},
+			"text": " Now, who else found themselves totally freaked out by this platform?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,840",
+				"to": "00:03:02,840"
+			},
+			"offsets": {
+				"from": 175840,
+				"to": 182840
+			},
+			"text": " Barry, Warren, Natalie, Martina, Gwen, Amy, Walker, and Clay."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,840",
+				"to": "00:03:04,840"
+			},
+			"offsets": {
+				"from": 182840,
+				"to": 184840
+			},
+			"text": " You were all totally freaked out."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,840",
+				"to": "00:03:08,840"
+			},
+			"offsets": {
+				"from": 184840,
+				"to": 188840
+			},
+			"text": " Was anyone not totally freaked out, Clark?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,840",
+				"to": "00:03:10,840"
+			},
+			"offsets": {
+				"from": 188840,
+				"to": 190840
+			},
+			"text": " Good. What was your reaction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,840",
+				"to": "00:03:12,840"
+			},
+			"offsets": {
+				"from": 190840,
+				"to": 192840
+			},
+			"text": " It just made me feel stupid."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,840",
+				"to": "00:03:14,840"
+			},
+			"offsets": {
+				"from": 192840,
+				"to": 194840
+			},
+			"text": " This file sync thing is confusing."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,840",
+				"to": "00:03:20,840"
+			},
+			"offsets": {
+				"from": 194840,
+				"to": 200840
+			},
+			"text": " When I put videos into my main folder, it says it uploaded them, but then I didn't see where they went."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,840",
+				"to": "00:03:26,840"
+			},
+			"offsets": {
+				"from": 200840,
+				"to": 206840
+			},
+			"text": " It said stuff was on my phone and my iPad, but when I looked at the memory, it said 0K used, so stuff wasn't on there."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,840",
+				"to": "00:03:30,840"
+			},
+			"offsets": {
+				"from": 206840,
+				"to": 210840
+			},
+			"text": " That's the platform. He's describing the platform and what's great about it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,840",
+				"to": "00:03:33,840"
+			},
+			"offsets": {
+				"from": 210840,
+				"to": 213840
+			},
+			"text": " Clearly, he doesn't get it. Clearly, none of these people get it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,840",
+				"to": "00:03:34,840"
+			},
+			"offsets": {
+				"from": 213840,
+				"to": 214840
+			},
+			"text": " Maybe this is a bad group."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,840",
+				"to": "00:03:38,840"
+			},
+			"offsets": {
+				"from": 214840,
+				"to": 218840
+			},
+			"text": " This is the fifth one today, and it's the least hostile reaction we've seen."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,840",
+				"to": "00:03:42,840"
+			},
+			"offsets": {
+				"from": 218840,
+				"to": 222840
+			},
+			"text": " Okay. Well, everyone that I showed the beta 2 loved it. Loved."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,840",
+				"to": "00:03:44,840"
+			},
+			"offsets": {
+				"from": 222840,
+				"to": 224840
+			},
+			"text": " Oh, shit."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,840",
+				"to": "00:03:45,840"
+			},
+			"offsets": {
+				"from": 224840,
+				"to": 225840
+			},
+			"text": " What?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,840",
+				"to": "00:03:49,840"
+			},
+			"offsets": {
+				"from": 225840,
+				"to": 229840
+			},
+			"text": " Who did you give the beta 2? Your friends? Engineers?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,840",
+				"to": "00:03:55,840"
+			},
+			"offsets": {
+				"from": 229840,
+				"to": 235840
+			},
+			"text": " Well, yeah, Monica. I wanted to give it to people who would understand what I'm trying to do so I could get useful feedback."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,840",
+				"to": "00:04:01,840"
+			},
+			"offsets": {
+				"from": 235840,
+				"to": 241840
+			},
+			"text": " And with all due respect, I gave it to you, the one person without a computing background, and you said it felt engineered."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,840",
+				"to": "00:04:04,840"
+			},
+			"offsets": {
+				"from": 243840,
+				"to": 244840
+			},
+			"text": " Oh, shit."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,840",
+				"to": "00:04:11,840"
+			},
+			"offsets": {
+				"from": 244840,
+				"to": 251840
+			},
+			"text": " Yeah, you're trying to sell the platform to regular people, but you never actually put it in the hands of regular people, like them."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,840",
+				"to": "00:04:17,840"
+			},
+			"offsets": {
+				"from": 251840,
+				"to": 257840
+			},
+			"text": " Shouldn't there be a download button? Did they honestly forget to add a download button?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,840",
+				"to": "00:04:20,840"
+			},
+			"offsets": {
+				"from": 257840,
+				"to": 260840
+			},
+			"text": " You know, Richard, why don't we just go..."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,840",
+				"to": "00:04:22,840"
+			},
+			"offsets": {
+				"from": 260840,
+				"to": 262840
+			},
+			"text": " I mean, who designed this thing?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,840",
+				"to": "00:04:25,840"
+			},
+			"offsets": {
+				"from": 262840,
+				"to": 265840
+			},
+			"text": " I did. I designed it."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,840",
+				"to": "00:04:28,840"
+			},
+			"offsets": {
+				"from": 265840,
+				"to": 268840
+			},
+			"text": " Excuse me. Who are you?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,840",
+				"to": "00:04:31,840"
+			},
+			"offsets": {
+				"from": 268840,
+				"to": 271840
+			},
+			"text": " Uh, my name is Richard Hendricks. I'm the CEO of PiPiCo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,840",
+				"to": "00:04:35,840"
+			},
+			"offsets": {
+				"from": 271840,
+				"to": 275840
+			},
+			"text": " Oh, you're the one who forgot the download button."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,840",
+				"to": "00:04:43,840"
+			},
+			"offsets": {
+				"from": 275840,
+				"to": 283840
+			},
+			"text": " Yes. But no. No, actually, there is no download button because, um, well, you don't need a download button or pass that."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,840",
+				"to": "00:04:46,840"
+			},
+			"offsets": {
+				"from": 283840,
+				"to": 286840
+			},
+			"text": " I mean, that's the old thing. This guy actually, he should have told you that."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,840",
+				"to": "00:04:48,840"
+			},
+			"offsets": {
+				"from": 286840,
+				"to": 288840
+			},
+			"text": " I'm a moderator. I'm not an advocate."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,840",
+				"to": "00:04:53,840"
+			},
+			"offsets": {
+				"from": 288840,
+				"to": 293840
+			},
+			"text": " Okay, well, with Pied Piper, you don't need to download anything or send anything at all, anywhere."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,840",
+				"to": "00:05:00,840"
+			},
+			"offsets": {
+				"from": 293840,
+				"to": 300840
+			},
+			"text": " Because the second you take a photo or a video or compose a text message, it's on all of your devices instantly."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,840",
+				"to": "00:05:01,840"
+			},
+			"offsets": {
+				"from": 300840,
+				"to": 301840
+			},
+			"text": " So it's all on my phone?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,840",
+				"to": "00:05:02,840"
+			},
+			"offsets": {
+				"from": 301840,
+				"to": 302840
+			},
+			"text": " Yes."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,840",
+				"to": "00:05:05,840"
+			},
+			"offsets": {
+				"from": 302840,
+				"to": 305840
+			},
+			"text": " Wong, it says zero KUs, so it's not on there."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:05,840",
+				"to": "00:05:11,840"
+			},
+			"offsets": {
+				"from": 305840,
+				"to": 311840
+			},
+			"text": " Aha! Aha! Yes, well, that's the best part about the platform, right there. Yes."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,840",
+				"to": "00:05:17,840"
+			},
+			"offsets": {
+				"from": 311840,
+				"to": 317840
+			},
+			"text": " Because you're right, it's not actually on the phone. But you don't need it to be on the phone."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,840",
+				"to": "00:05:23,840"
+			},
+			"offsets": {
+				"from": 317840,
+				"to": 323840
+			},
+			"text": " If you can see it on the phone, even though there's nothing there at all."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,840",
+				"to": "00:05:25,840"
+			},
+			"offsets": {
+				"from": 323840,
+				"to": 325840
+			},
+			"text": " But where the hell is it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,840",
+				"to": "00:05:30,840"
+			},
+			"offsets": {
+				"from": 325840,
+				"to": 330840
+			},
+			"text": " Everywhere. And nowhere. Sort of."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,840",
+				"to": "00:05:36,840"
+			},
+			"offsets": {
+				"from": 330840,
+				"to": 336840
+			},
+			"text": " Okay, let me, uh, let me just take a step back here and explain it in a simpler way."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,840",
+				"to": "00:05:38,840"
+			},
+			"offsets": {
+				"from": 336840,
+				"to": 338840
+			},
+			"text": " Um, sorry, what was your name?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,840",
+				"to": "00:05:39,840"
+			},
+			"offsets": {
+				"from": 338840,
+				"to": 339840
+			},
+			"text": " Bernice."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,840",
+				"to": "00:05:41,840"
+			},
+			"offsets": {
+				"from": 339840,
+				"to": 341840
+			},
+			"text": " Bernice, what did you have for breakfast today?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,840",
+				"to": "00:05:42,840"
+			},
+			"offsets": {
+				"from": 341840,
+				"to": 342840
+			},
+			"text": " Scrambled eggs."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,840",
+				"to": "00:05:45,840"
+			},
+			"offsets": {
+				"from": 342840,
+				"to": 345840
+			},
+			"text": " Scrambled eggs. And what's in the eggs?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,840",
+				"to": "00:05:50,840"
+			},
+			"offsets": {
+				"from": 345840,
+				"to": 350840
+			},
+			"text": " Electrons, right? And we all know how electrons exist in orbitals."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,840",
+				"to": "00:05:54,840"
+			},
+			"offsets": {
+				"from": 350840,
+				"to": 354840
+			},
+			"text": " Multivalent states? No? No one knows this?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,840",
+				"to": "00:06:00,840"
+			},
+			"offsets": {
+				"from": 354840,
+				"to": 360840
+			},
+			"text": " Okay. Okay, that's fine. That example, that's on me. I'll, I'm going to use the whiteboard here."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,840",
+				"to": "00:06:03,840"
+			},
+			"offsets": {
+				"from": 360840,
+				"to": 363840
+			},
+			"text": " You know, so you're going to love it. Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,840",
+				"to": "00:06:12,840"
+			},
+			"offsets": {
+				"from": 363840,
+				"to": 372840
+			},
+			"text": " Then, once we hit a critical mass of users, the volume of data moving through the system will enable the neural net to start optimizing the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,840",
+				"to": "00:06:15,840"
+			},
+			"offsets": {
+				"from": 372840,
+				"to": 375840
+			},
+			"text": " It will actually get smarter and faster all on its own."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,840",
+				"to": "00:06:19,840"
+			},
+			"offsets": {
+				"from": 375840,
+				"to": 379840
+			},
+			"text": " Will you call this a successful communication?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:19,840",
+				"to": "00:06:27,840"
+			},
+			"offsets": {
+				"from": 379840,
+				"to": 387840
+			},
+			"text": " We can see from the faces that Richard's effort to communicate is a total failure."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:27,840",
+				"to": "00:06:31,840"
+			},
+			"offsets": {
+				"from": 387840,
+				"to": 391840
+			},
+			"text": " What's wrong? Let's look at the speaker."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,840",
+				"to": "00:06:37,840"
+			},
+			"offsets": {
+				"from": 391840,
+				"to": 397840
+			},
+			"text": " What kind of person is he? He is the CEO of the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:37,840",
+				"to": "00:06:42,840"
+			},
+			"offsets": {
+				"from": 397840,
+				"to": 402840
+			},
+			"text": " He is also an engineer and a designer of the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,840",
+				"to": "00:06:48,840"
+			},
+			"offsets": {
+				"from": 402840,
+				"to": 408840
+			},
+			"text": " So he knows much about the technology behind the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,840",
+				"to": "00:06:57,840"
+			},
+			"offsets": {
+				"from": 408840,
+				"to": 417840
+			},
+			"text": " Who are the audience? They are regular people who do not have any computing background."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,840",
+				"to": "00:07:03,840"
+			},
+			"offsets": {
+				"from": 417840,
+				"to": 423840
+			},
+			"text": " Do they need any knowledge about the computer in order to use the platform?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:03,840",
+				"to": "00:07:10,840"
+			},
+			"offsets": {
+				"from": 423840,
+				"to": 430840
+			},
+			"text": " Well, no. This platform is designed for the use of regular people."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,840",
+				"to": "00:07:19,840"
+			},
+			"offsets": {
+				"from": 430840,
+				"to": 439840
+			},
+			"text": " Everybody, with or without computing knowledge, are supposed to use it with comfort."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:19,840",
+				"to": "00:07:24,840"
+			},
+			"offsets": {
+				"from": 439840,
+				"to": 444840
+			},
+			"text": " Then, how could Richard achieve his purpose?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,840",
+				"to": "00:07:29,840"
+			},
+			"offsets": {
+				"from": 444840,
+				"to": 449840
+			},
+			"text": " What caused the failure of the communication?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,840",
+				"to": "00:07:37,840"
+			},
+			"offsets": {
+				"from": 449840,
+				"to": 457840
+			},
+			"text": " Let's take his answer to this question as an example and see if we can find out anything wrong."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:37,840",
+				"to": "00:07:46,840"
+			},
+			"offsets": {
+				"from": 457840,
+				"to": 466840
+			},
+			"text": " First, vocabulary. Electrons, arbiters, multivalent states."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,840",
+				"to": "00:07:52,840"
+			},
+			"offsets": {
+				"from": 466840,
+				"to": 472840
+			},
+			"text": " When you talk about eggs, will you expect to hear these words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:52,840",
+				"to": "00:07:58,840"
+			},
+			"offsets": {
+				"from": 472840,
+				"to": 478840
+			},
+			"text": " These words are technical terms, or we can call them jargon."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,840",
+				"to": "00:08:06,840"
+			},
+			"offsets": {
+				"from": 478840,
+				"to": 486840
+			},
+			"text": " They are the words used by professionals in a specific field, not by regular people."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,840",
+				"to": "00:08:12,840"
+			},
+			"offsets": {
+				"from": 486840,
+				"to": 492840
+			},
+			"text": " Can the audience understand these words? I doubt it."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:12,840",
+				"to": "00:08:15,840"
+			},
+			"offsets": {
+				"from": 492840,
+				"to": 495840
+			},
+			"text": " Then, sentence structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,840",
+				"to": "00:08:24,840"
+			},
+			"offsets": {
+				"from": 495840,
+				"to": 504840
+			},
+			"text": " Pay attention to the underlying part. This is the subject of the sentence. It's very long."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,840",
+				"to": "00:08:29,840"
+			},
+			"offsets": {
+				"from": 504840,
+				"to": 509840
+			},
+			"text": " We might be able to understand it when we read the words."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,840",
+				"to": "00:08:39,840"
+			},
+			"offsets": {
+				"from": 509840,
+				"to": 519840
+			},
+			"text": " But when you hear them in the conversation, it might be difficult for you to follow, not to mention to catch the idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:39,840",
+				"to": "00:08:46,840"
+			},
+			"offsets": {
+				"from": 519840,
+				"to": 526840
+			},
+			"text": " Usually, we don't use subjects this long while talking."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:46,840",
+				"to": "00:08:51,840"
+			},
+			"offsets": {
+				"from": 526840,
+				"to": 531840
+			},
+			"text": " Now, let's look at the information embedded in these words."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:51,840",
+				"to": "00:09:02,840"
+			},
+			"offsets": {
+				"from": 531840,
+				"to": 542840
+			},
+			"text": " Do you think that in order to use the platform, the audience need to know so much about the theories behind it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:02,840",
+				"to": "00:09:08,840"
+			},
+			"offsets": {
+				"from": 542840,
+				"to": 548840
+			},
+			"text": " I would like to call this irrelevant information."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,840",
+				"to": "00:09:15,840"
+			},
+			"offsets": {
+				"from": 548840,
+				"to": 555840
+			},
+			"text": " Actually, the question itself is a wrong question to ask."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:15,840",
+				"to": "00:09:28,840"
+			},
+			"offsets": {
+				"from": 555840,
+				"to": 568840
+			},
+			"text": " Richard's purpose for this communication should be to let the audience know how easy and convenient it is to use this platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:28,840",
+				"to": "00:09:34,840"
+			},
+			"offsets": {
+				"from": 568840,
+				"to": 574840
+			},
+			"text": " This audience are regular people without computing background."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:34,840",
+				"to": "00:09:41,840"
+			},
+			"offsets": {
+				"from": 574840,
+				"to": 581840
+			},
+			"text": " It will be very difficult for them to understand the theories behind the platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:41,840",
+				"to": "00:09:47,840"
+			},
+			"offsets": {
+				"from": 581840,
+				"to": 587840
+			},
+			"text": " And to use the platform, they don't need to understand the theories behind it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:47,840",
+				"to": "00:09:57,840"
+			},
+			"offsets": {
+				"from": 587840,
+				"to": 597840
+			},
+			"text": " So in this case, Richard should speak more as a salesperson instead of a professional engineer."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:57,840",
+				"to": "00:10:11,840"
+			},
+			"offsets": {
+				"from": 597840,
+				"to": 611840
+			},
+			"text": " He should show the audience how to use the platform with everyday words, simple sentence structures, and less complicated information."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:11,840",
+				"to": "00:10:18,840"
+			},
+			"offsets": {
+				"from": 611840,
+				"to": 618840
+			},
+			"text": " However, Richard didn't take his purpose and his audience into consideration."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:18,840",
+				"to": "00:10:26,840"
+			},
+			"offsets": {
+				"from": 618840,
+				"to": 626840
+			},
+			"text": " He talks to them exactly in the way he talks with other computer engineers."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:26,840",
+				"to": "00:10:38,840"
+			},
+			"offsets": {
+				"from": 626840,
+				"to": 638840
+			},
+			"text": " This wrong choice with vocabulary, sentence structure, and information leads to his failure in this communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:38,840",
+				"to": "00:10:48,840"
+			},
+			"offsets": {
+				"from": 638840,
+				"to": 648840
+			},
+			"text": " So, you can see successful communication in English is not only about language proficiency."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:48,840",
+				"to": "00:10:54,840"
+			},
+			"offsets": {
+				"from": 648840,
+				"to": 654840
+			},
+			"text": " We shall take all the four important factors into consideration."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:54,840",
+				"to": "00:10:59,840"
+			},
+			"offsets": {
+				"from": 654840,
+				"to": 659840
+			},
+			"text": " What identity should I take when I speak?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,840",
+				"to": "00:11:03,840"
+			},
+			"offsets": {
+				"from": 659840,
+				"to": 663840
+			},
+			"text": " What purpose do I plan to achieve?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:03,840",
+				"to": "00:11:07,840"
+			},
+			"offsets": {
+				"from": 663840,
+				"to": 667840
+			},
+			"text": " What is the feature of the chosen medium?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:07,840",
+				"to": "00:11:12,840"
+			},
+			"offsets": {
+				"from": 667840,
+				"to": 672840
+			},
+			"text": " And the most important factor to consider?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:12,840",
+				"to": "00:11:14,840"
+			},
+			"offsets": {
+				"from": 672840,
+				"to": 674840
+			},
+			"text": " Audience."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:14,840",
+				"to": "00:11:18,840"
+			},
+			"offsets": {
+				"from": 674840,
+				"to": 678840
+			},
+			"text": " That is, who do we talk to?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:18,840",
+				"to": "00:11:24,840"
+			},
+			"offsets": {
+				"from": 678840,
+				"to": 684840
+			},
+			"text": " This who almost decides how we communicate?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:24,840",
+				"to": "00:11:34,840"
+			},
+			"offsets": {
+				"from": 684840,
+				"to": 694840
+			},
+			"text": " So, before you start any communication, try to analyze the SPAM involved in that."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:34,840",
+				"to": "00:11:45,840"
+			},
+			"offsets": {
+				"from": 694840,
+				"to": 705840
+			},
+			"text": " With different audience, different purpose, different medium, or different speaker identity, you talk differently."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:45,840",
+				"to": "00:11:55,840"
+			},
+			"offsets": {
+				"from": 705840,
+				"to": 715840
+			},
+			"text": " You choose different words, you use different sentence structures, and you include different information."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:55,840",
+				"to": "00:12:02,840"
+			},
+			"offsets": {
+				"from": 715840,
+				"to": 722840
+			},
+			"text": " You use a variety of language which is specific for the occasion."
+		}
+	]
+}

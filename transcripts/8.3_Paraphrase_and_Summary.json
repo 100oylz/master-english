@@ -1,0 +1,923 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:16,560"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 16560
+			},
+			"text": " A paraphrase is a restatement of another person's idea in one's own words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,560",
+				"to": "00:00:23,600"
+			},
+			"offsets": {
+				"from": 16560,
+				"to": 23600
+			},
+			"text": " When paraphrasing, we should keep these two keywords in mind, same and different."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,600",
+				"to": "00:00:33,600"
+			},
+			"offsets": {
+				"from": 23600,
+				"to": 33600
+			},
+			"text": " Now, let's check some paraphrases for the same sentence, and decide whether they are good paraphrases or not."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,600",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 33600,
+				"to": 43600
+			},
+			"text": " The original sentence is \"Many of the doctors taking part in the survey on assisted suicide"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:52,600"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 52600
+			},
+			"text": " doubted whether they could decide if a patient has less than six months to live.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,600",
+				"to": "00:01:04,600"
+			},
+			"offsets": {
+				"from": 52600,
+				"to": 64600
+			},
+			"text": " Paraphrase 1, according to a survey on assisted suicide in the English of doctors, 1996,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,600",
+				"to": "00:01:15,600"
+			},
+			"offsets": {
+				"from": 64600,
+				"to": 75600
+			},
+			"text": " \"Many doctors disagree with assisted suicide because they cannot know when a patient will die.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,600",
+				"to": "00:01:20,600"
+			},
+			"offsets": {
+				"from": 75600,
+				"to": 80600
+			},
+			"text": " Is this a good paraphrase? Definitely not."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,600",
+				"to": "00:01:25,600"
+			},
+			"offsets": {
+				"from": 80600,
+				"to": 85600
+			},
+			"text": " First, the source is not clearly stated."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,600",
+				"to": "00:01:35,600"
+			},
+			"offsets": {
+				"from": 85600,
+				"to": 95600
+			},
+			"text": " If APA is chosen for the in-text citation, the author's family name should be put before the ear."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,600",
+				"to": "00:01:42,600"
+			},
+			"offsets": {
+				"from": 95600,
+				"to": 102600
+			},
+			"text": " Second, \"disagreed\" is totally different from \"doubted.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,600",
+				"to": "00:01:47,600"
+			},
+			"offsets": {
+				"from": 102600,
+				"to": 107600
+			},
+			"text": " This is distorted message."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,600",
+				"to": "00:01:59,600"
+			},
+			"offsets": {
+				"from": 107600,
+				"to": 119600
+			},
+			"text": " Paraphrase 2, according to a survey on assisted suicide in the English of doctors, 1996,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,600",
+				"to": "00:02:08,600"
+			},
+			"offsets": {
+				"from": 119600,
+				"to": 128600
+			},
+			"text": " \"Many doctors were not sure they could always know whether a patient would die within six months.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,600",
+				"to": "00:02:20,600"
+			},
+			"offsets": {
+				"from": 128600,
+				"to": 140600
+			},
+			"text": " Similar meaning, different words and structures, source cited properly. Yes, this is a good paraphrase."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,600",
+				"to": "00:02:27,600"
+			},
+			"offsets": {
+				"from": 140600,
+				"to": 147600
+			},
+			"text": " Third, in the English of doctors, part now, 1996,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,600",
+				"to": "00:02:35,600"
+			},
+			"offsets": {
+				"from": 147600,
+				"to": 155600
+			},
+			"text": " \"Many doctors who were surveyed on assisted suicide were doubtful whether they could determine"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,600",
+				"to": "00:02:40,600"
+			},
+			"offsets": {
+				"from": 155600,
+				"to": 160600
+			},
+			"text": " if a patient has less than six months to live.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,600",
+				"to": "00:02:44,600"
+			},
+			"offsets": {
+				"from": 160600,
+				"to": 164600
+			},
+			"text": " Source cited properly? Good."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,600",
+				"to": "00:02:54,600"
+			},
+			"offsets": {
+				"from": 164600,
+				"to": 174600
+			},
+			"text": " But when we go on reading, we can see that this paraphrase is an exact copy of the original,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,600",
+				"to": "00:02:56,600"
+			},
+			"offsets": {
+				"from": 174600,
+				"to": 176600
+			},
+			"text": " except for two words."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,600",
+				"to": "00:03:06,600"
+			},
+			"offsets": {
+				"from": 176600,
+				"to": 186600
+			},
+			"text": " Here, \"be doubtful\" is used to replace \"doubted\" and \"determine\" to replace \"decided.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,600",
+				"to": "00:03:12,600"
+			},
+			"offsets": {
+				"from": 186600,
+				"to": 192600
+			},
+			"text": " This change is not enough to make the sentence your own."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,600",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 192600,
+				"to": 196600
+			},
+			"text": " So, this is not a good paraphrase."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,600",
+				"to": "00:03:27,600"
+			},
+			"offsets": {
+				"from": 196600,
+				"to": 207600
+			},
+			"text": " Some techniques can be used to produce a sentence that contains the same meaning with different expressions."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,600",
+				"to": "00:03:32,600"
+			},
+			"offsets": {
+				"from": 207600,
+				"to": 212600
+			},
+			"text": " Synonym, word class, and word order."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,600",
+				"to": "00:03:35,600"
+			},
+			"offsets": {
+				"from": 212600,
+				"to": 215600
+			},
+			"text": " Let's read this sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,600",
+				"to": "00:03:44,600"
+			},
+			"offsets": {
+				"from": 215600,
+				"to": 224600
+			},
+			"text": " \"The growth of the car industry parallels the development of modern capitalism.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,600",
+				"to": "00:03:48,600"
+			},
+			"offsets": {
+				"from": 224600,
+				"to": 228600
+			},
+			"text": " Compare this sentence with 1B."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,600",
+				"to": "00:03:50,600"
+			},
+			"offsets": {
+				"from": 228600,
+				"to": 230600
+			},
+			"text": " What can you find out?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,600",
+				"to": "00:03:52,600"
+			},
+			"offsets": {
+				"from": 230600,
+				"to": 232600
+			},
+			"text": " Yes, synonyms."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,600",
+				"to": "00:03:55,600"
+			},
+			"offsets": {
+				"from": 232600,
+				"to": 235600
+			},
+			"text": " A lot of synonyms."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,600",
+				"to": "00:04:08,600"
+			},
+			"offsets": {
+				"from": 235600,
+				"to": 248600
+			},
+			"text": " Growth, rise, car, automobile, parallel, match, development, progress, modern, contemporary."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,600",
+				"to": "00:04:16,600"
+			},
+			"offsets": {
+				"from": 248600,
+				"to": 256600
+			},
+			"text": " Synonym is one of the most common techniques when we paraphrase."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,600",
+				"to": "00:04:19,600"
+			},
+			"offsets": {
+				"from": 256600,
+				"to": 259600
+			},
+			"text": " Now, sample 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,600",
+				"to": "00:04:30,600"
+			},
+			"offsets": {
+				"from": 259600,
+				"to": 270600
+			},
+			"text": " \"From the 1970s, there was criticism of the industry due to the inefficiency of most vehicles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,600",
+				"to": "00:04:34,600"
+			},
+			"offsets": {
+				"from": 270600,
+				"to": 274600
+			},
+			"text": " which used petrol wastefully.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,600",
+				"to": "00:04:44,600"
+			},
+			"offsets": {
+				"from": 274600,
+				"to": 284600
+			},
+			"text": " We can see that sentence 2B changes criticism along to criticize a verb."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,600",
+				"to": "00:04:50,600"
+			},
+			"offsets": {
+				"from": 284600,
+				"to": 290600
+			},
+			"text": " Similarly, inefficiency is changed to its adjective form."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,600",
+				"to": "00:04:59,600"
+			},
+			"offsets": {
+				"from": 290600,
+				"to": 299600
+			},
+			"text": " And wastefully, an adverb is changed to \"waste\" along."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,600",
+				"to": "00:05:04,600"
+			},
+			"offsets": {
+				"from": 299600,
+				"to": 304600
+			},
+			"text": " Sample 3. \"How can we paraphrase this sentence?\""
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,600",
+				"to": "00:05:09,600"
+			},
+			"offsets": {
+				"from": 304600,
+				"to": 309600
+			},
+			"text": " The exchange of the subject and object might be a way."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,600",
+				"to": "00:05:14,600"
+			},
+			"offsets": {
+				"from": 309600,
+				"to": 314600
+			},
+			"text": " Car makers are threatened by competition."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,600",
+				"to": "00:05:19,600"
+			},
+			"offsets": {
+				"from": 314600,
+				"to": 319600
+			},
+			"text": " Competition is threatening car makers."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,600",
+				"to": "00:05:24,600"
+			},
+			"offsets": {
+				"from": 319600,
+				"to": 324600
+			},
+			"text": " We change the word order, and we change the sentence structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,600",
+				"to": "00:05:30,600"
+			},
+			"offsets": {
+				"from": 324600,
+				"to": 330600
+			},
+			"text": " These three techniques are widely used in paraphrasing."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,600",
+				"to": "00:05:41,600"
+			},
+			"offsets": {
+				"from": 330600,
+				"to": 341600
+			},
+			"text": " However, when we paraphrase in our writing or speaking, usually, we can't depend on a single technique."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,600",
+				"to": "00:05:48,600"
+			},
+			"offsets": {
+				"from": 341600,
+				"to": 348600
+			},
+			"text": " We need to combine these techniques together and apply them appropriately."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,600",
+				"to": "00:05:57,600"
+			},
+			"offsets": {
+				"from": 348600,
+				"to": 357600
+			},
+			"text": " When you are skillful enough with the three techniques, and if you can speak more than one language,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,600",
+				"to": "00:06:01,600"
+			},
+			"offsets": {
+				"from": 357600,
+				"to": 361600
+			},
+			"text": " you can try another strategy, back translation."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,600",
+				"to": "00:06:05,600"
+			},
+			"offsets": {
+				"from": 361600,
+				"to": 365600
+			},
+			"text": " For example, for this sentence,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,600",
+				"to": "00:06:22,600"
+			},
+			"offsets": {
+				"from": 365600,
+				"to": 382600
+			},
+			"text": " it won't be long before Amazon's ability to dance with customers by suggesting just the right book will seem as quaint as our ancestor's amazement at hoarseness carriages."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,600",
+				"to": "00:06:32,600"
+			},
+			"offsets": {
+				"from": 382600,
+				"to": 392600
+			},
+			"text": " We can first translate it into Chinese, making sure that we understand the original sentence correctly."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,600",
+				"to": "00:06:36,600"
+			},
+			"offsets": {
+				"from": 392600,
+				"to": 396600
+			},
+			"text": " Then, let's try to forget the original English sentence,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:36,600",
+				"to": "00:06:45,600"
+			},
+			"offsets": {
+				"from": 396600,
+				"to": 405600
+			},
+			"text": " and try to translate this Chinese sentence back into English with our own words."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:45,600",
+				"to": "00:06:54,600"
+			},
+			"offsets": {
+				"from": 405600,
+				"to": 414600
+			},
+			"text": " As we can see, sentence 4C is quite different from 4A in language expression."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,600",
+				"to": "00:07:06,600"
+			},
+			"offsets": {
+				"from": 414600,
+				"to": 426600
+			},
+			"text": " But 4C contains the same million of 4A, same million different expressions."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:06,600",
+				"to": "00:07:11,600"
+			},
+			"offsets": {
+				"from": 426600,
+				"to": 431600
+			},
+			"text": " Paraphrasing is the basic language skill for citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,600",
+				"to": "00:07:18,600"
+			},
+			"offsets": {
+				"from": 431600,
+				"to": 438600
+			},
+			"text": " But in professional communication, summary is used more often."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:18,600",
+				"to": "00:07:25,600"
+			},
+			"offsets": {
+				"from": 438600,
+				"to": 445600
+			},
+			"text": " A paper has abstract, a report has executive summary."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:25,600",
+				"to": "00:07:30,600"
+			},
+			"offsets": {
+				"from": 445600,
+				"to": 450600
+			},
+			"text": " Writing a summary is similar to writing a paraphrase."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,600",
+				"to": "00:07:39,600"
+			},
+			"offsets": {
+				"from": 450600,
+				"to": 459600
+			},
+			"text": " Just that, you need to focus only on the most important or the most relevant messages,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,600",
+				"to": "00:07:46,600"
+			},
+			"offsets": {
+				"from": 459600,
+				"to": 466600
+			},
+			"text": " and you shall try to make your expression as concise as possible."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,600",
+				"to": "00:07:51,600"
+			},
+			"offsets": {
+				"from": 466600,
+				"to": 471600
+			},
+			"text": " A holistic approach is often used to summarize."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,600",
+				"to": "00:07:57,600"
+			},
+			"offsets": {
+				"from": 471600,
+				"to": 477600
+			},
+			"text": " That is, you read the original words, you comprehend the meaning,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,600",
+				"to": "00:08:07,600"
+			},
+			"offsets": {
+				"from": 477600,
+				"to": 487600
+			},
+			"text": " and you list out the most important points, and then you campaign these key points together."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:07,600",
+				"to": "00:08:15,600"
+			},
+			"offsets": {
+				"from": 487600,
+				"to": 495600
+			},
+			"text": " For example, what keywords in this paragraph contains the most important message?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,600",
+				"to": "00:08:24,600"
+			},
+			"offsets": {
+				"from": 495600,
+				"to": 504600
+			},
+			"text": " The paragraph starts with the topic sentence, then a review of the historical approaches,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,600",
+				"to": "00:08:33,600"
+			},
+			"offsets": {
+				"from": 504600,
+				"to": 513600
+			},
+			"text": " which are slow and poor at prediction, then an introduction of newer approaches,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:33,600",
+				"to": "00:08:43,600"
+			},
+			"offsets": {
+				"from": 513600,
+				"to": 523600
+			},
+			"text": " whose tracking and data mining abilities are expected to help with the outbreak pinpointing and prediction."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:43,600",
+				"to": "00:08:48,600"
+			},
+			"offsets": {
+				"from": 523600,
+				"to": 528600
+			},
+			"text": " What is the most important message in this paragraph?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:48,600",
+				"to": "00:08:52,600"
+			},
+			"offsets": {
+				"from": 528600,
+				"to": 532600
+			},
+			"text": " What does this paragraph try to tell us?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:52,600",
+				"to": "00:08:58,600"
+			},
+			"offsets": {
+				"from": 532600,
+				"to": 538600
+			},
+			"text": " Newer approaches to fight against infectious disease."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:58,600",
+				"to": "00:09:04,600"
+			},
+			"offsets": {
+				"from": 538600,
+				"to": 544600
+			},
+			"text": " So, we can try to summarize this paragraph like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,600",
+				"to": "00:09:14,600"
+			},
+			"offsets": {
+				"from": 544600,
+				"to": 554600
+			},
+			"text": " New data tracking and mining approaches can help with the outbreak pinpointing and prediction."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:14,600",
+				"to": "00:09:21,600"
+			},
+			"offsets": {
+				"from": 554600,
+				"to": 561600
+			},
+			"text": " With proper source information, we can use this in our writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:21,600",
+				"to": "00:09:36,600"
+			},
+			"offsets": {
+				"from": 561600,
+				"to": 576600
+			},
+			"text": " The Economist Intelligence Unit believes that the new data tracking and mining approaches can help with outbreak pinpointing and prediction."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:36,600",
+				"to": "00:09:44,600"
+			},
+			"offsets": {
+				"from": 576600,
+				"to": 584600
+			},
+			"text": " To sum up, to paraphrase or to summarize, we need to comprehend the original words"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:44,600",
+				"to": "00:09:54,600"
+			},
+			"offsets": {
+				"from": 584600,
+				"to": 594600
+			},
+			"text": " and decide on the relevant and important messages and convey the messages with our own words."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:54,600",
+				"to": "00:10:01,600"
+			},
+			"offsets": {
+				"from": 594600,
+				"to": 601600
+			},
+			"text": " For paraphrase, two keywords, same meaning, different expression."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,600",
+				"to": "00:10:15,600"
+			},
+			"offsets": {
+				"from": 601600,
+				"to": 615600
+			},
+			"text": " For summary, another two keywords, most important message and concise expression."
+		}
+	]
+}

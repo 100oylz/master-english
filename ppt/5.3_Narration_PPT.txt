@@ -1,0 +1,110 @@
+Process Narration
+Process           Our report？             How-to manual
+Instruction: to direct how to do something step by step
+     Imperative sentence: do + something
+Description: to explain how to do something step by step
+     Oral: do; you + do; you+ can; we + can
+     Written: third person; passive voice, inanimate subject
+                           Common practice description
+         The polymer solution is                                                             Immediately after the central corneal
+         poured onto a master                                                                button had been used for corneal
+made of a silicon substrate and                                                              transplantation, the remaining
+microstructure, and the cured                                                                corneoscelral rim was transferred in
+PDMS is then peeled off from the                                                             Optisol-GS and transported at 4 °C
+master. To encapsulate cells with                                                            to the laboratory. The corneoscleral
+molding, the membrane is                                                                     tissue was rinsed three times with
+immersed in a cell-suspended                                                                 PBS and the CEC were isolated by
+polymer solution and then removed                                                            enzymatic digestion.
+after solidification of the solution.
+Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell       Adapted from: Zhang Z, Niu G, Choi JS, Giegengack M, Atala A, Soker S. Bioengineered multilayered
+3D encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem   human corneas from discarded human corneal tissue. Biomedical Materials (Bristol, England).
+Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8                           2015(10): 035012. PMID 26106974 DOI: 10.1088/1748-6041/10/3/035012
+         The polymer passive
+                         solutionvoice
+                                  is                                                                                passive
+                                                                                             Immediately after the central   voice
+                                                                                                                           corneal
+         poured onto a master                                                                button had been used for corneal
+made of a silicon substrate and                                                              transplantation, the remaining
+microstructure, and the cured                                                                corneoscelral rim was transferred in
+PDMS is then peeled off from the                                                             Optisol-GS and transported at 4 °C
+master. To encapsulate cells with                                                            to the laboratory. The corneoscleral
+molding, the membrane is                                                                     tissue was rinsed three times with
+immersed in a cell-suspended                                                                 PBS and the CEC were isolated by
+polymer solution and then removed                                                            enzymatic digestion.
+after solidification of the solution.
+Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell       Adapted from: Zhang Z, Niu G, Choi JS, Giegengack M, Atala A, Soker S. Bioengineered multilayered
+3D encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem   human corneas from discarded human corneal tissue. Biomedical Materials (Bristol, England).
+Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8                           2015(10): 035012. PMID 26106974 DOI: 10.1088/1748-6041/10/3/035012
+         The polymer present
+                         solutiontense
+                                  is                                                                                  pastcorneal
+                                                                                             Immediately after the central tense
+         poured onto a master                                                                button had been used for corneal
+made of a silicon substrate and                                                              transplantation, the remaining
+microstructure, and the cured                                                                corneoscelral rim was transferred in
+PDMS is then peeled off from the                                                             Optisol-GS and transported at 4 °C
+master. To encapsulate cells with                                                            to the laboratory. The corneoscleral
+molding, the membrane is                                                                     tissue was rinsed three times with
+immersed in a cell-suspended                                                                 PBS and the CEC were isolated by
+polymer solution and then removed                                                            enzymatic digestion.
+after solidification of the solution.
+Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell       Adapted from: Zhang Z, Niu G, Choi JS, Giegengack M, Atala A, Soker S. Bioengineered multilayered
+3D encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem   human corneas from discarded human corneal tissue. Biomedical Materials (Bristol, England).
+Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8                           2015(10): 035012. PMID 26106974 DOI: 10.1088/1748-6041/10/3/035012
+                          Description
+         The polymer solution     is                                                                                    Narration
+                                                                                             Immediately after the central corneal
+         poured onto a master                                                                button had been used for corneal
+made of a silicon substrate and                                                              transplantation, the remaining
+microstructure, and the cured                                                                corneoscelral rim was transferred in
+PDMS is then peeled off from the                                                             Optisol-GS and transported at 4 °C
+master. To encapsulate cells with                                                            to the laboratory. The corneoscleral
+molding, the membrane is                                                                     tissue was rinsed three times with
+immersed in a cell-suspended                                                                 PBS and the CEC were isolated by
+polymer solution and then removed                                                            enzymatic digestion.
+after solidification of the solution.
+Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell       Adapted from: Zhang Z, Niu G, Choi JS, Giegengack M, Atala A, Soker S. Bioengineered multilayered
+3D encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem   human corneas from discarded human corneal tissue. Biomedical Materials (Bristol, England).
+Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8                           2015(10): 035012. PMID 26106974 DOI: 10.1088/1748-6041/10/3/035012
+                          Description
+         The polymer solution     is                                                                                     Narration
+                                                                                             Using this technology, Yao et al.
+         poured onto a master                                                                produced alginate microspheres for
+made of a silicon substrate and                                                              rat adipose-derived stem cells
+microstructure, and the cured                                                                (rADSCs). The rADSC-laden
+PDMS is then peeled off from the                                                             microspheres were formed by
+master. To encapsulate cells with                                                            dropping the cell-suspended alginate
+molding, the membrane is                                                                     solution into a calcium chloride
+immersed in a cell-suspended                                                                 solution. The authors considered four
+polymer solution and then removed                                                            parameters such as ...
+after solidification of the solution.
+Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell       Adapted from: Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell 3D
+3D encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem   encapsulation technologies for biomimetic microenvironment in tissue regeneration. Stem Cell
+Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8                           Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8
+Process
+Instruction: to direct how to do somethingHow-to
+                                             step by manual
+                                                     step
+     Imperative sentence: do + something
+                            Common
+Description: to explain how to        practicestep by
+                                do something     description
+                                                       step
+     Oral: do; you + do; you+ can; we + can present tense
+     Written: third person; passive voice, inanimate subject
+Narration: to report how something was done step by step
+                               Report on a specific study
+                                               past tense
+          Process/Procedure
+          Instruction             Description                 Narration
+Purpose Follow the actions      Explain in general       Tell what happened
+Sentenc                      (You/We) (can) do (sth.).     Sb. did (sth.)
+             Do (sth.).
+e                                 Sth. is done.            Sth. was done
+Subject        (you)                 you/we                   we/they
+                                Inanimate subject        Inanimate subject
+Tense                                Present                   Past
+Media         How-to               News report              News report
+            User Manual             Text book            Experiment report
+

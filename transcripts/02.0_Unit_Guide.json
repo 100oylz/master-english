@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 10000
+			},
+			"text": " [MUSIC]"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,080",
+				"to": "00:00:26,160"
+			},
+			"offsets": {
+				"from": 20080,
+				"to": 26160
+			},
+			"text": " The first step for communication is to present yourself as a professional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,160",
+				"to": "00:00:31,360"
+			},
+			"offsets": {
+				"from": 26160,
+				"to": 31360
+			},
+			"text": " The secret is one word, appropriateness."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,360",
+				"to": "00:00:36,480"
+			},
+			"offsets": {
+				"from": 31360,
+				"to": 36480
+			},
+			"text": " In this unit, we'll analyze some self-introduction samples,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,480",
+				"to": "00:00:43,200"
+			},
+			"offsets": {
+				"from": 36480,
+				"to": 43200
+			},
+			"text": " and see what is an appropriate self-introduction for a formal occasion."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,200",
+				"to": "00:00:48,080"
+			},
+			"offsets": {
+				"from": 43200,
+				"to": 48080
+			},
+			"text": " We will also learn how to write a professional personal bio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,080",
+				"to": "00:00:51,360"
+			},
+			"offsets": {
+				"from": 48080,
+				"to": 51360
+			},
+			"text": " Then, we'll discuss something interesting."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,360",
+				"to": "00:00:56,480"
+			},
+			"offsets": {
+				"from": 51360,
+				"to": 56480
+			},
+			"text": " What's behind the name? How to spell a Chinese name in English"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,480",
+				"to": "00:01:00,640"
+			},
+			"offsets": {
+				"from": 56480,
+				"to": 60640
+			},
+			"text": " is not as simple as it appears."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,640",
+				"to": "00:01:06,080"
+			},
+			"offsets": {
+				"from": 60640,
+				"to": 66080
+			},
+			"text": " We'll check the common practice of romanizing Chinese names,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,080",
+				"to": "00:01:11,840"
+			},
+			"offsets": {
+				"from": 66080,
+				"to": 71840
+			},
+			"text": " and we will also discuss whether we should put a Chinese family name"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,840",
+				"to": "00:01:18,240"
+			},
+			"offsets": {
+				"from": 71840,
+				"to": 78240
+			},
+			"text": " after the given name in a Western way when we communicate in English."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,360",
+				"to": "00:01:31,360"
+			},
+			"offsets": {
+				"from": 81360,
+				"to": 91360
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

@@ -1,0 +1,56 @@
+ In our study on the data commentary part in Hynan and Jiang's famous paper, have you
+ noticed the two sentences about the first-person pronouns?
+ The first one is in the interpretation of table four.
+ First-person fill in applied linguistics and rows in the other disciplines.
+ The second sentence is from the detailed commentary.
+ First-person pronouns account for much of the increase in informal features with 45
+ overall growth during the period.
+ Have you noticed the tenses used for these two sentences?
+ Fill, rows, and here, account.
+ Why do they have different tenses?
+ The first sentence is about what happened in the past.
+ This study collected journal papers in four disciplines, published in the year 1965, 1985,
+ and 2015.
+ This sentence describes the changes shown in those papers published in those years.
+ There were more uses, there were less uses.
+ Something happened in the past, so past tense is used.
+ The second sentence is quite different.
+ Whenever you turn on the paper and check the numbers, you can see the data collected.
+ And if you do the calculation, you can always have this 45% contributed by first-person pronouns.
+ This is something generally true, no matter in the past or present or future.
+ These two sentences show the meanings of different tenses in English.
+ Past tense, here, past simple, implies that this something happened in the past.
+ We don't know if it happened again, but it did happen at least once in the past.
+ On the contrary, present simple means that something happens regularly.
+ It happened in the past, it happens now, and it might happen in the future.
+ Both present simple and past simple are commonly used in data reporting.
+ Past tense is widely used to report the findings.
+ That is observed directly, especially in experiment reports.
+ For example, this is the direct observation of the data, a result the authors got directly
+ from the data observed.
+ And here is another example.
+ Results showed, vowel violation invoked, no such effort was found.
+ These past tense here indicates that these words are about specific experiment.
+ And this is the objective description of what we found in this specific experiment we did.
+ When the authors chose to say result showed that, instead of result showed that, they
+ showed their cautious attitude towards their interpretation, because they didn't report
+ it as something that is generally true in the past and present and the future.
+ They just reported what they observed at that time.
+ Present simple is often used to talk about the general truth, like table 1 shows as a
+ figure 2 indicates, because the figures and tables are always there whenever we take out
+ the paper.
+ Present simple is also often used for our interpretations, especially when we explain
+ the significance of the results.
+ We read this sentence just now, and we can find more sentences like this in the same
+ section from this paper.
+ Suggests is more pronounced, seems.
+ This present tense also implies that the authors believe that though this research was done
+ in the past, the finding is still true at present, and probably will be true in the future.
+ We may also combine the two tenses in one sentence in our report.
+ We use past tense to report the direct finding and present tense to offer our interpretation,
+ like this.
+ Because no enzymatic activity was detected in the absence of magnesium, our results indicate
+ that magnesium is absolutely required.
+ So to sum up, when reporting data, usually past simple is used to report the direct observations,
+ especially the result of the experiment.
+ And present simple is used to interpret the findings.

@@ -1,0 +1,703 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14280
+			},
+			"text": " In our communication, we often meet numbers."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,280",
+				"to": "00:00:22,640"
+			},
+			"offsets": {
+				"from": 14280,
+				"to": 22640
+			},
+			"text": " For example, in a report about university professors' attitudes on technology, we can"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,640",
+				"to": "00:00:30,120"
+			},
+			"offsets": {
+				"from": 22640,
+				"to": 30120
+			},
+			"text": " see the percentages, 30%, 42%, and 39%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,120",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 30120,
+				"to": 33680
+			},
+			"text": " These are the data reported."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,680",
+				"to": "00:00:36,920"
+			},
+			"offsets": {
+				"from": 33680,
+				"to": 36920
+			},
+			"text": " Is data reporting this simple?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,920",
+				"to": "00:00:41,920"
+			},
+			"offsets": {
+				"from": 36920,
+				"to": 41920
+			},
+			"text": " We just list out the numbers, not necessarily."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,920",
+				"to": "00:00:46,160"
+			},
+			"offsets": {
+				"from": 41920,
+				"to": 46160
+			},
+			"text": " First, we need to study the word data."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,160",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 46160,
+				"to": 51960
+			},
+			"text": " Actually, this simple word is not as simple as it looks."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,960",
+				"to": "00:00:58,800"
+			},
+			"offsets": {
+				"from": 51960,
+				"to": 58800
+			},
+			"text": " For example, shall we say the data is or the data are?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,800",
+				"to": "00:01:07,560"
+			},
+			"offsets": {
+				"from": 58800,
+				"to": 67560
+			},
+			"text": " When we have a lot of numbers to report, shall we say this data or this data is?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,560",
+				"to": "00:01:13,560"
+			},
+			"offsets": {
+				"from": 67560,
+				"to": 73560
+			},
+			"text": " Don't feel ashamed if you are not sure about the answer to these questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,560",
+				"to": "00:01:15,760"
+			},
+			"offsets": {
+				"from": 73560,
+				"to": 75760
+			},
+			"text": " You are not alone."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,760",
+				"to": "00:01:20,960"
+			},
+			"offsets": {
+				"from": 75760,
+				"to": 80960
+			},
+			"text": " A lot of questions about data are asked online."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,960",
+				"to": "00:01:28,420"
+			},
+			"offsets": {
+				"from": 80960,
+				"to": 88420
+			},
+			"text": " When I was at college, a typical dictionary definition of data was the Latin plural form"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,420",
+				"to": "00:01:30,480"
+			},
+			"offsets": {
+				"from": 88420,
+				"to": 90480
+			},
+			"text": " of data."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,480",
+				"to": "00:01:37,960"
+			},
+			"offsets": {
+				"from": 90480,
+				"to": 97960
+			},
+			"text": " But nowadays, with the development of data science, and probably because many computer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,960",
+				"to": "00:01:47,080"
+			},
+			"offsets": {
+				"from": 97960,
+				"to": 107080
+			},
+			"text": " engineers are not native speakers of English, the usage of the word data is changing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,080",
+				"to": "00:01:57,600"
+			},
+			"offsets": {
+				"from": 107080,
+				"to": 117600
+			},
+			"text": " Now, even the Cambridge dictionary explains data as information, especially facts or numbers,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,600",
+				"to": "00:02:06,840"
+			},
+			"offsets": {
+				"from": 117600,
+				"to": 126840
+			},
+			"text": " collected to be examined and considered and used to help decision making, or information"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,840",
+				"to": "00:02:13,680"
+			},
+			"offsets": {
+				"from": 126840,
+				"to": 133680
+			},
+			"text": " in an electronic form that can be stored and used by a computer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,680",
+				"to": "00:02:20,880"
+			},
+			"offsets": {
+				"from": 133680,
+				"to": 140880
+			},
+			"text": " The Cambridge dictionary gives out on its website two examples."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,880",
+				"to": "00:02:26,400"
+			},
+			"offsets": {
+				"from": 140880,
+				"to": 146400
+			},
+			"text": " The data was or collected by various researchers."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,400",
+				"to": "00:02:35,280"
+			},
+			"offsets": {
+				"from": 146400,
+				"to": 155280
+			},
+			"text": " Now, the data is or being transferred from magnetic tape to hard disk."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,280",
+				"to": "00:02:45,680"
+			},
+			"offsets": {
+				"from": 155280,
+				"to": 165680
+			},
+			"text": " So, we can use data as a mass long, or we can use data as a plural form of datum."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,680",
+				"to": "00:02:50,160"
+			},
+			"offsets": {
+				"from": 165680,
+				"to": 170160
+			},
+			"text": " Both usage are quite popular."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,160",
+				"to": "00:02:55,720"
+			},
+			"offsets": {
+				"from": 170160,
+				"to": 175720
+			},
+			"text": " The Oxford dictionary explains the usage of data this way."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,720",
+				"to": "00:03:04,840"
+			},
+			"offsets": {
+				"from": 175720,
+				"to": 184840
+			},
+			"text": " In Latin, data is a plural of datum, and historically and in specialized scientific fields, it is"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,840",
+				"to": "00:03:13,840"
+			},
+			"offsets": {
+				"from": 184840,
+				"to": 193840
+			},
+			"text": " also treated as a plural in English, taking a plural verb, as in, the data were collected"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,840",
+				"to": "00:03:16,280"
+			},
+			"offsets": {
+				"from": 193840,
+				"to": 196280
+			},
+			"text": " and classified."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,280",
+				"to": "00:03:24,520"
+			},
+			"offsets": {
+				"from": 196280,
+				"to": 204520
+			},
+			"text": " In modern long scientific use, however, it is generally not treated as a plural."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,520",
+				"to": "00:03:32,640"
+			},
+			"offsets": {
+				"from": 204520,
+				"to": 212640
+			},
+			"text": " Instead, it is treated as a mass long, similar to a word like information, which takes a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,640",
+				"to": "00:03:35,400"
+			},
+			"offsets": {
+				"from": 212640,
+				"to": 215400
+			},
+			"text": " singular verb."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,400",
+				"to": "00:03:43,400"
+			},
+			"offsets": {
+				"from": 215400,
+				"to": 223400
+			},
+			"text": " Synthesis such as \"data was collected over a number of years\" are now widely accepted"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,400",
+				"to": "00:03:45,800"
+			},
+			"offsets": {
+				"from": 223400,
+				"to": 225800
+			},
+			"text": " in standard English."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,800",
+				"to": "00:03:49,640"
+			},
+			"offsets": {
+				"from": 225800,
+				"to": 229640
+			},
+			"text": " Now, the next question."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,640",
+				"to": "00:03:53,280"
+			},
+			"offsets": {
+				"from": 229640,
+				"to": 233280
+			},
+			"text": " What kind of information can be called data?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,280",
+				"to": "00:03:57,040"
+			},
+			"offsets": {
+				"from": 233280,
+				"to": 237040
+			},
+			"text": " What forms does data take?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,040",
+				"to": "00:04:04,640"
+			},
+			"offsets": {
+				"from": 237040,
+				"to": 244640
+			},
+			"text": " Data is translated into 数据 in Chinese, does that mean the word \"data\" only refers"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,640",
+				"to": "00:04:06,280"
+			},
+			"offsets": {
+				"from": 244640,
+				"to": 246280
+			},
+			"text": " to numbers?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,280",
+				"to": "00:04:08,400"
+			},
+			"offsets": {
+				"from": 246280,
+				"to": 248400
+			},
+			"text": " Surely not."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,400",
+				"to": "00:04:18,320"
+			},
+			"offsets": {
+				"from": 248400,
+				"to": 258320
+			},
+			"text": " Texts, images, audios, videos, all these can be regarded as data, and new forms of data"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,320",
+				"to": "00:04:21,520"
+			},
+			"offsets": {
+				"from": 258320,
+				"to": 261520
+			},
+			"text": " are being developed all the time."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,520",
+				"to": "00:04:25,480"
+			},
+			"offsets": {
+				"from": 261520,
+				"to": 265480
+			},
+			"text": " Then, how is data presented?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,480",
+				"to": "00:04:30,640"
+			},
+			"offsets": {
+				"from": 265480,
+				"to": 270640
+			},
+			"text": " The most traditional form of data presentation might be tables."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,640",
+				"to": "00:04:34,480"
+			},
+			"offsets": {
+				"from": 270640,
+				"to": 274480
+			},
+			"text": " Look at the example here."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,480",
+				"to": "00:04:42,080"
+			},
+			"offsets": {
+				"from": 274480,
+				"to": 282080
+			},
+			"text": " If we have to present everything in the table with plain texts, think about how many words"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,080",
+				"to": "00:04:49,360"
+			},
+			"offsets": {
+				"from": 282080,
+				"to": 289360
+			},
+			"text": " we need to use, and how difficult it is for our audience to extract the information they"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,360",
+				"to": "00:04:52,040"
+			},
+			"offsets": {
+				"from": 289360,
+				"to": 292040
+			},
+			"text": " need."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,040",
+				"to": "00:04:59,440"
+			},
+			"offsets": {
+				"from": 292040,
+				"to": 299440
+			},
+			"text": " Articles present data directly, especially numbers and texts."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,440",
+				"to": "00:05:06,560"
+			},
+			"offsets": {
+				"from": 299440,
+				"to": 306560
+			},
+			"text": " But usually a table cannot show the relationship between data clearly."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,560",
+				"to": "00:05:14,160"
+			},
+			"offsets": {
+				"from": 306560,
+				"to": 314160
+			},
+			"text": " This is why we often see these kinds of diagrams in articles and presentations."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,160",
+				"to": "00:05:23,560"
+			},
+			"offsets": {
+				"from": 314160,
+				"to": 323560
+			},
+			"text": " We can use bar graphs, line graphs, pie charts, or many other forms of charts, or illustrations,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,560",
+				"to": "00:05:26,640"
+			},
+			"offsets": {
+				"from": 323560,
+				"to": 326640
+			},
+			"text": " or maps."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:26,640",
+				"to": "00:05:34,120"
+			},
+			"offsets": {
+				"from": 326640,
+				"to": 334120
+			},
+			"text": " Please note that in academic papers, usually we label all of them as figures."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,120",
+				"to": "00:05:38,840"
+			},
+			"offsets": {
+				"from": 334120,
+				"to": 338840
+			},
+			"text": " Figure 1, figure 2, and here figure 4."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,840",
+				"to": "00:05:48,320"
+			},
+			"offsets": {
+				"from": 338840,
+				"to": 348320
+			},
+			"text": " So, to sum up, data is now often used as a mass long, which refers to facts and statistics"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,320",
+				"to": "00:05:53,720"
+			},
+			"offsets": {
+				"from": 348320,
+				"to": 353720
+			},
+			"text": " collected together for reference or analysis."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,720",
+				"to": "00:05:58,720"
+			},
+			"offsets": {
+				"from": 353720,
+				"to": 358720
+			},
+			"text": " Data can be in the form of numbers, texts, or images."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:58,720",
+				"to": "00:06:06,040"
+			},
+			"offsets": {
+				"from": 358720,
+				"to": 366040
+			},
+			"text": " We often have a visual display to present data, like tables and figures, which can convey"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,040",
+				"to": "00:06:14,080"
+			},
+			"offsets": {
+				"from": 366040,
+				"to": 374080
+			},
+			"text": " lots of information and give our audience a relatively more complete picture of the data"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,080",
+				"to": "00:06:15,680"
+			},
+			"offsets": {
+				"from": 374080,
+				"to": 375680
+			},
+			"text": " we analyze."
+		}
+	]
+}

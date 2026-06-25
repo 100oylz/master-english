@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " (upbeat music)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,820",
+				"to": "00:00:25,820"
+			},
+			"offsets": {
+				"from": 20820,
+				"to": 25820
+			},
+			"text": " From this unit, we'll focus more on the language itself."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,600",
+				"to": "00:00:29,420"
+			},
+			"offsets": {
+				"from": 26600,
+				"to": 29420
+			},
+			"text": " First, about how to define something."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,200",
+				"to": "00:00:32,800"
+			},
+			"offsets": {
+				"from": 30200,
+				"to": 32800
+			},
+			"text": " We will learn how to define something"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,800",
+				"to": "00:00:37,040"
+			},
+			"offsets": {
+				"from": 32800,
+				"to": 37040
+			},
+			"text": " with a one sentence formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,040",
+				"to": "00:00:39,800"
+			},
+			"offsets": {
+				"from": 37040,
+				"to": 39800
+			},
+			"text": " Then, the techniques we can use"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,800",
+				"to": "00:00:42,280"
+			},
+			"offsets": {
+				"from": 39800,
+				"to": 42280
+			},
+			"text": " to extend the formal definition"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,280",
+				"to": "00:00:45,140"
+			},
+			"offsets": {
+				"from": 42280,
+				"to": 45140
+			},
+			"text": " into a more detailed introduction."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,080",
+				"to": "00:00:50,240"
+			},
+			"offsets": {
+				"from": 46080,
+				"to": 50240
+			},
+			"text": " In the last part, we will analyze some samples"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,240",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 50240,
+				"to": 53120
+			},
+			"text": " to show how definitions are used"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,120",
+				"to": "00:00:55,160"
+			},
+			"offsets": {
+				"from": 53120,
+				"to": 55160
+			},
+			"text": " in professional communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:10,000"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 70000
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

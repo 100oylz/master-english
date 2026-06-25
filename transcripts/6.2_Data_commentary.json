@@ -1,0 +1,1121 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17280
+			},
+			"text": " The major purpose of a data report is to present the results of research, which is often seen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,280",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 17280,
+				"to": 22300
+			},
+			"text": " in the section about result and a discussion in the research paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,300",
+				"to": "00:00:30,960"
+			},
+			"offsets": {
+				"from": 22300,
+				"to": 30960
+			},
+			"text": " When we write or present about our research, or when we cite data from other studies, usually"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,960",
+				"to": "00:00:38,680"
+			},
+			"offsets": {
+				"from": 30960,
+				"to": 38680
+			},
+			"text": " the audience won't expect us to show them the raw data, instead, they would expect us"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,680",
+				"to": "00:00:47,240"
+			},
+			"offsets": {
+				"from": 38680,
+				"to": 47240
+			},
+			"text": " to analyze the data, to interpret data, and to comment on the data, instead of just repeat"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,240",
+				"to": "00:00:53,140"
+			},
+			"offsets": {
+				"from": 47240,
+				"to": 53140
+			},
+			"text": " what is already represented in the visual display with words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,140",
+				"to": "00:00:58,400"
+			},
+			"offsets": {
+				"from": 53140,
+				"to": 58400
+			},
+			"text": " This is why data reporting is often called data-accommentary."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,400",
+				"to": "00:01:07,760"
+			},
+			"offsets": {
+				"from": 58400,
+				"to": 67760
+			},
+			"text": " In other words, what the audience expects is our findings, our interpretations, instead"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,760",
+				"to": "00:01:12,040"
+			},
+			"offsets": {
+				"from": 67760,
+				"to": 72040
+			},
+			"text": " of a display of raw data."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,040",
+				"to": "00:01:17,480"
+			},
+			"offsets": {
+				"from": 72040,
+				"to": 77480
+			},
+			"text": " A commentary starts from the selection of the data to report."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,480",
+				"to": "00:01:26,040"
+			},
+			"offsets": {
+				"from": 77480,
+				"to": 86040
+			},
+			"text": " It's impossible and unnecessary to report all the data, so we need to shift our focus"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,040",
+				"to": "00:01:30,920"
+			},
+			"offsets": {
+				"from": 86040,
+				"to": 90920
+			},
+			"text": " from data to findings when we report."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,920",
+				"to": "00:01:38,280"
+			},
+			"offsets": {
+				"from": 90920,
+				"to": 98280
+			},
+			"text": " What we have found out and which set of data leads to that finding."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,280",
+				"to": "00:01:46,320"
+			},
+			"offsets": {
+				"from": 98280,
+				"to": 106320
+			},
+			"text": " And we need to separate more important findings from less important ones and focus on the"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,320",
+				"to": "00:01:50,600"
+			},
+			"offsets": {
+				"from": 106320,
+				"to": 110600
+			},
+			"text": " important ones in our report."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,600",
+				"to": "00:01:57,360"
+			},
+			"offsets": {
+				"from": 110600,
+				"to": 117360
+			},
+			"text": " Let's take this famous paper on academic writing style as an example."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,360",
+				"to": "00:02:04,300"
+			},
+			"offsets": {
+				"from": 117360,
+				"to": 124300
+			},
+			"text": " In this study, Hainan and Zhang wanted to find out if our writing style is becoming"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,300",
+				"to": "00:02:12,840"
+			},
+			"offsets": {
+				"from": 124300,
+				"to": 132840
+			},
+			"text": " more informal, so they collected papers from leading journals in four disciplines at three"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,840",
+				"to": "00:02:16,280"
+			},
+			"offsets": {
+				"from": 132840,
+				"to": 136280
+			},
+			"text": " periods over the past years."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,280",
+				"to": "00:02:27,920"
+			},
+			"offsets": {
+				"from": 136280,
+				"to": 147920
+			},
+			"text": " In 1965, 1985, and 2015, they studied the use of 10 features of informality."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,920",
+				"to": "00:02:35,520"
+			},
+			"offsets": {
+				"from": 147920,
+				"to": 155520
+			},
+			"text": " This is data they obtained after a series of analysis."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,520",
+				"to": "00:02:39,480"
+			},
+			"offsets": {
+				"from": 155520,
+				"to": 159480
+			},
+			"text": " Can you find out what this table actually shows?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,480",
+				"to": "00:02:47,440"
+			},
+			"offsets": {
+				"from": 159480,
+				"to": 167440
+			},
+			"text": " It would not be easy for readers to figure out what these numbers stand for."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,440",
+				"to": "00:02:50,560"
+			},
+			"offsets": {
+				"from": 167440,
+				"to": 170560
+			},
+			"text": " Don't you think so?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,560",
+				"to": "00:02:55,640"
+			},
+			"offsets": {
+				"from": 170560,
+				"to": 175640
+			},
+			"text": " Presenting data is only the first step of data reporting."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,640",
+				"to": "00:03:01,300"
+			},
+			"offsets": {
+				"from": 175640,
+				"to": 181300
+			},
+			"text": " Readers need to do more to help the audience get their message."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,300",
+				"to": "00:03:10,000"
+			},
+			"offsets": {
+				"from": 181300,
+				"to": 190000
+			},
+			"text": " So, right after the table, Hainan and Zhang offered their commentary and shared with us"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,000",
+				"to": "00:03:13,040"
+			},
+			"offsets": {
+				"from": 190000,
+				"to": 193040
+			},
+			"text": " their interpretation of the data."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,040",
+				"to": "00:03:16,400"
+			},
+			"offsets": {
+				"from": 193040,
+				"to": 196400
+			},
+			"text": " Let's read this text part."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,400",
+				"to": "00:03:25,520"
+			},
+			"offsets": {
+				"from": 196400,
+				"to": 205520
+			},
+			"text": " First, the commentary draws our attention to the highlighted data they want us to focus."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,520",
+				"to": "00:03:33,120"
+			},
+			"offsets": {
+				"from": 205520,
+				"to": 213120
+			},
+			"text": " Article four shows that the overall figures are largely influenced by the frequencies"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,120",
+				"to": "00:03:35,880"
+			},
+			"offsets": {
+				"from": 213120,
+				"to": 215880
+			},
+			"text": " of three main features."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,880",
+				"to": "00:03:43,840"
+			},
+			"offsets": {
+				"from": 215880,
+				"to": 223840
+			},
+			"text": " First person prolongs, that is, we and I, and here, two more features."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,840",
+				"to": "00:03:52,120"
+			},
+			"offsets": {
+				"from": 223840,
+				"to": 232120
+			},
+			"text": " With this and this much further behind, this is the summary of the table, and also the"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,120",
+				"to": "00:04:00,280"
+			},
+			"offsets": {
+				"from": 232120,
+				"to": 240280
+			},
+			"text": " first finding they would like to report, the three major factors that contribute to the"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,280",
+				"to": "00:04:04,880"
+			},
+			"offsets": {
+				"from": 240280,
+				"to": 244880
+			},
+			"text": " change of the writing styles over time."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,880",
+				"to": "00:04:13,520"
+			},
+			"offsets": {
+				"from": 244880,
+				"to": 253520
+			},
+			"text": " The table also shows that informal features are not changing in a single direction, nor"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,520",
+				"to": "00:04:19,120"
+			},
+			"offsets": {
+				"from": 253520,
+				"to": 259120
+			},
+			"text": " behaving in uniform ways, either across time or disciplines."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,120",
+				"to": "00:04:26,800"
+			},
+			"offsets": {
+				"from": 259120,
+				"to": 266800
+			},
+			"text": " This is the second interpretation of the data in the table, their second finding."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,800",
+				"to": "00:04:36,120"
+			},
+			"offsets": {
+				"from": 266800,
+				"to": 276120
+			},
+			"text": " Here, the authors try to identify a pattern for the change, but they found it quite complicated."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,120",
+				"to": "00:04:40,120"
+			},
+			"offsets": {
+				"from": 276120,
+				"to": 280120
+			},
+			"text": " So, more explanation is followed."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,120",
+				"to": "00:04:47,200"
+			},
+			"offsets": {
+				"from": 280120,
+				"to": 287200
+			},
+			"text": " No specific number is mentioned, but they describe the rises and falls of the features"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,200",
+				"to": "00:04:53,600"
+			},
+			"offsets": {
+				"from": 287200,
+				"to": 293600
+			},
+			"text": " in different fields over time with words, and end the power of wave."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,600",
+				"to": "00:04:59,640"
+			},
+			"offsets": {
+				"from": 293600,
+				"to": 299640
+			},
+			"text": " In the next section, we discuss these trends in more detail."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,640",
+				"to": "00:05:08,480"
+			},
+			"offsets": {
+				"from": 299640,
+				"to": 308480
+			},
+			"text": " In the next section, the authors made a detailed description on the three main features mentioned,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,480",
+				"to": "00:05:14,920"
+			},
+			"offsets": {
+				"from": 308480,
+				"to": 314920
+			},
+			"text": " and one more feature that the authors found interesting."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,920",
+				"to": "00:05:22,000"
+			},
+			"offsets": {
+				"from": 314920,
+				"to": 322000
+			},
+			"text": " Among the 10 features they studied, Hainan and Zhang only chose four to report and comment"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,000",
+				"to": "00:05:23,880"
+			},
+			"offsets": {
+				"from": 322000,
+				"to": 323880
+			},
+			"text": " in detail."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,880",
+				"to": "00:05:25,840"
+			},
+			"offsets": {
+				"from": 323880,
+				"to": 325840
+			},
+			"text": " Why?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,840",
+				"to": "00:05:32,720"
+			},
+			"offsets": {
+				"from": 325840,
+				"to": 332720
+			},
+			"text": " Because after their analysis, they found that the findings about these four features are"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,720",
+				"to": "00:05:38,280"
+			},
+			"offsets": {
+				"from": 332720,
+				"to": 338280
+			},
+			"text": " worth sharing in the limited space of the paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,280",
+				"to": "00:05:42,640"
+			},
+			"offsets": {
+				"from": 338280,
+				"to": 342640
+			},
+			"text": " They chose the most important findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,640",
+				"to": "00:05:47,160"
+			},
+			"offsets": {
+				"from": 342640,
+				"to": 347160
+			},
+			"text": " Then in their report, they highlighted the findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,160",
+				"to": "00:05:52,240"
+			},
+			"offsets": {
+				"from": 347160,
+				"to": 352240
+			},
+			"text": " They told us why these findings are worth our attention."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:52,240",
+				"to": "00:05:58,160"
+			},
+			"offsets": {
+				"from": 352240,
+				"to": 358160
+			},
+			"text": " They analyzed the findings with the support of the relevant data."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:58,160",
+				"to": "00:06:03,600"
+			},
+			"offsets": {
+				"from": 358160,
+				"to": 363600
+			},
+			"text": " And they tried to interpret the findings and comment on them."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,600",
+				"to": "00:06:10,720"
+			},
+			"offsets": {
+				"from": 363600,
+				"to": 370720
+			},
+			"text": " They even cite other studies to show the value of the finding."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,720",
+				"to": "00:06:15,760"
+			},
+			"offsets": {
+				"from": 370720,
+				"to": 375760
+			},
+			"text": " And they try to explain the cause for the phenomena."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,760",
+				"to": "00:06:24,960"
+			},
+			"offsets": {
+				"from": 375760,
+				"to": 384960
+			},
+			"text": " Let's study the commentary on one of the major features in detail and learn how to comment"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:24,960",
+				"to": "00:06:27,720"
+			},
+			"offsets": {
+				"from": 384960,
+				"to": 387720
+			},
+			"text": " in the data report."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:27,720",
+				"to": "00:06:35,400"
+			},
+			"offsets": {
+				"from": 387720,
+				"to": 395400
+			},
+			"text": " First person problem, that is the use of VNI, in the three years studied."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,400",
+				"to": "00:06:42,880"
+			},
+			"offsets": {
+				"from": 395400,
+				"to": 402880
+			},
+			"text": " We have learned in our study of Table 4, interpretation two pieces of information about the use of"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,880",
+				"to": "00:06:45,440"
+			},
+			"offsets": {
+				"from": 402880,
+				"to": 405440
+			},
+			"text": " first person prolongs."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:45,440",
+				"to": "00:06:53,800"
+			},
+			"offsets": {
+				"from": 405440,
+				"to": 413800
+			},
+			"text": " It is a major contributor to the overall change, and its use, fail in applied linguistics and"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,800",
+				"to": "00:06:57,680"
+			},
+			"offsets": {
+				"from": 413800,
+				"to": 417680
+			},
+			"text": " roles in other disciplines."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,680",
+				"to": "00:07:04,360"
+			},
+			"offsets": {
+				"from": 417680,
+				"to": 424360
+			},
+			"text": " Now in the detailed discussion, a specific percentage is given."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,360",
+				"to": "00:07:12,120"
+			},
+			"offsets": {
+				"from": 424360,
+				"to": 432120
+			},
+			"text": " First person prolongs often considered the defining marker of informality, account for"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:12,120",
+				"to": "00:07:23,040"
+			},
+			"offsets": {
+				"from": 432120,
+				"to": 443040
+			},
+			"text": " much of the increase in informal features with 45% overall growth during the period."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:23,040",
+				"to": "00:07:30,700"
+			},
+			"offsets": {
+				"from": 443040,
+				"to": 450700
+			},
+			"text": " So in general, the use of first person prolongs has increased by 45%."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,700",
+				"to": "00:07:35,840"
+			},
+			"offsets": {
+				"from": 450700,
+				"to": 455840
+			},
+			"text": " This is an outstanding number that is worth our noticing."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,840",
+				"to": "00:07:45,480"
+			},
+			"offsets": {
+				"from": 455840,
+				"to": 465480
+			},
+			"text": " Is it possible that this number is due to poor research design or wrong analysis?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,480",
+				"to": "00:07:54,840"
+			},
+			"offsets": {
+				"from": 465480,
+				"to": 474840
+			},
+			"text": " Heinan and Jiang cited other studies to show that this increase does exist."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:54,840",
+				"to": "00:08:02,560"
+			},
+			"offsets": {
+				"from": 474840,
+				"to": 482560
+			},
+			"text": " This phenomenon has also been noted by this study found a decline in the use of passive"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,560",
+				"to": "00:08:04,280"
+			},
+			"offsets": {
+				"from": 482560,
+				"to": 484280
+			},
+			"text": " voice."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,280",
+				"to": "00:08:12,280"
+			},
+			"offsets": {
+				"from": 484280,
+				"to": 492280
+			},
+			"text": " This reduction means there are more active voices, so more first person prolongs."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:12,280",
+				"to": "00:08:20,920"
+			},
+			"offsets": {
+				"from": 492280,
+				"to": 500920
+			},
+			"text": " Then, two more studies found that this drop of passive voice, which implies more use of"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:20,920",
+				"to": "00:08:29,640"
+			},
+			"offsets": {
+				"from": 500920,
+				"to": 509640
+			},
+			"text": " first person prolongs, is more pronounced, that is, more cases found."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,640",
+				"to": "00:08:36,680"
+			},
+			"offsets": {
+				"from": 509640,
+				"to": 516680
+			},
+			"text": " In the second part of the century, that is, in the recent decades."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,680",
+				"to": "00:08:44,380"
+			},
+			"offsets": {
+				"from": 516680,
+				"to": 524380
+			},
+			"text": " And this drop seems to be a more general trend in all types of writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:44,380",
+				"to": "00:08:51,380"
+			},
+			"offsets": {
+				"from": 524380,
+				"to": 531380
+			},
+			"text": " So there does exist such a rise of first person prolongs."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:51,380",
+				"to": "00:08:53,040"
+			},
+			"offsets": {
+				"from": 531380,
+				"to": 533040
+			},
+			"text": " But why?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:53,040",
+				"to": "00:09:00,200"
+			},
+			"offsets": {
+				"from": 533040,
+				"to": 540200
+			},
+			"text": " The authors knew the audience would ask this question, so they tried to explain the reason"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:00,200",
+				"to": "00:09:03,160"
+			},
+			"offsets": {
+				"from": 540200,
+				"to": 543160
+			},
+			"text": " for this phenomenon."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:03,160",
+				"to": "00:09:14,200"
+			},
+			"offsets": {
+				"from": 543160,
+				"to": 554200
+			},
+			"text": " This increase may be related to their explanation that more non-native speakers wrote in English"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:14,200",
+				"to": "00:09:19,560"
+			},
+			"offsets": {
+				"from": 554200,
+				"to": 559560
+			},
+			"text": " and they didn't know how to write properly."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:19,560",
+				"to": "00:09:26,040"
+			},
+			"offsets": {
+				"from": 559560,
+				"to": 566040
+			},
+			"text": " To support their claim, they gave out a result in applied linguistics."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:26,040",
+				"to": "00:09:33,840"
+			},
+			"offsets": {
+				"from": 566040,
+				"to": 573840
+			},
+			"text": " The authors in the field of applied linguistics are usually linguists, that is, experts who"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,840",
+				"to": "00:09:36,260"
+			},
+			"offsets": {
+				"from": 573840,
+				"to": 576260
+			},
+			"text": " study languages."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:36,260",
+				"to": "00:09:43,320"
+			},
+			"offsets": {
+				"from": 576260,
+				"to": 583320
+			},
+			"text": " So it is natural to assume that they have good writing abilities."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:43,320",
+				"to": "00:09:52,980"
+			},
+			"offsets": {
+				"from": 583320,
+				"to": 592980
+			},
+			"text": " This result shows that the linguists use of first person prolongs declined over the years."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:52,980",
+				"to": "00:10:02,800"
+			},
+			"offsets": {
+				"from": 592980,
+				"to": 602800
+			},
+			"text": " From the example, we can see that data commentary doesn't only mean giving out our own interpretation."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:02,800",
+				"to": "00:10:13,280"
+			},
+			"offsets": {
+				"from": 602800,
+				"to": 613280
+			},
+			"text": " We need to show that our interpretation is based on concrete evidences and strong logic."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:13,280",
+				"to": "00:10:20,920"
+			},
+			"offsets": {
+				"from": 613280,
+				"to": 620920
+			},
+			"text": " So to report data we find in the research, we need to focus on the commentary part."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,920",
+				"to": "00:10:29,360"
+			},
+			"offsets": {
+				"from": 620920,
+				"to": 629360
+			},
+			"text": " First, report the findings based on data analysis instead of data itself."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:29,360",
+				"to": "00:10:37,720"
+			},
+			"offsets": {
+				"from": 629360,
+				"to": 637720
+			},
+			"text": " We need to be clear about the findings we get based on the data and presently important"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:37,720",
+				"to": "00:10:46,120"
+			},
+			"offsets": {
+				"from": 637720,
+				"to": 646120
+			},
+			"text": " findings one by one with the supporting data displayed in tables or figures."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:46,120",
+				"to": "00:10:54,200"
+			},
+			"offsets": {
+				"from": 646120,
+				"to": 654200
+			},
+			"text": " Then we need to interpret the significant findings with more explanations."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:54,200",
+				"to": "00:11:00,520"
+			},
+			"offsets": {
+				"from": 654200,
+				"to": 660520
+			},
+			"text": " Results from other studies can be cited to support our interpretation."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:00,520",
+				"to": "00:11:07,120"
+			},
+			"offsets": {
+				"from": 660520,
+				"to": 667120
+			},
+			"text": " And usually, the reasons or the implications for the findings are offered."
+		}
+	]
+}

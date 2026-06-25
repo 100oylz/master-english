@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,480"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18480
+			},
+			"text": " to avoid plagiarism we need to cite properly but what are the reliable sources to cite we often"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,480",
+				"to": "00:00:26,720"
+			},
+			"offsets": {
+				"from": 18480,
+				"to": 26720
+			},
+			"text": " hear people say that the internet says can we use the internet as a source in our academic"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,720",
+				"to": "00:00:34,720"
+			},
+			"offsets": {
+				"from": 26720,
+				"to": 34720
+			},
+			"text": " communication you may see that this is the silly question it's something like according to books"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,840",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 35840,
+				"to": 43600
+			},
+			"text": " when we cite we can't just mention the source in this vague way we need to give out the specific"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:52,880"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 52880
+			},
+			"text": " source of the information say a certain website now the next question is can we see according to"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,880",
+				"to": "00:01:03,680"
+			},
+			"offsets": {
+				"from": 52880,
+				"to": 63680
+			},
+			"text": " Baidu.com the answer is also no because Baidu.com is just a search engine it might need you to a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,680",
+				"to": "00:01:12,400"
+			},
+			"offsets": {
+				"from": 63680,
+				"to": 72400
+			},
+			"text": " specific website with the information you want but Baidu.com itself is usually not a source of"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,400",
+				"to": "00:01:24,400"
+			},
+			"offsets": {
+				"from": 72400,
+				"to": 84400
+			},
+			"text": " information then can we say Baidu.com defines something as something well Baidu.com is a website"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,400",
+				"to": "00:01:32,320"
+			},
+			"offsets": {
+				"from": 84400,
+				"to": 92320
+			},
+			"text": " which contains specific information if a middle school student cites it in the writing we might"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,320",
+				"to": "00:01:40,880"
+			},
+			"offsets": {
+				"from": 92320,
+				"to": 100880
+			},
+			"text": " accept it but a college student or graduate student is supposed to be a young professional"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,840",
+				"to": "00:01:51,440"
+			},
+			"offsets": {
+				"from": 101840,
+				"to": 111440
+			},
+			"text": " for professional websites like Baidu Baike are not accepted as a reliable source because the"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,440",
+				"to": "00:02:01,280"
+			},
+			"offsets": {
+				"from": 111440,
+				"to": 121280
+			},
+			"text": " information there can be contributed and edited by everyone which means the information might be"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,280",
+				"to": "00:02:12,800"
+			},
+			"offsets": {
+				"from": 121280,
+				"to": 132800
+			},
+			"text": " completely wrong in these websites the keyword we are talking about here is credibility your source"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,800",
+				"to": "00:02:21,920"
+			},
+			"offsets": {
+				"from": 132800,
+				"to": 141920
+			},
+			"text": " have to be credible what you cite shows how professional you are and how credible your words"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,920",
+				"to": "00:02:31,440"
+			},
+			"offsets": {
+				"from": 141920,
+				"to": 151440
+			},
+			"text": " are then what are the reliable sources there are three questions we need to ask when we evaluate"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,440",
+				"to": "00:02:41,280"
+			},
+			"offsets": {
+				"from": 151440,
+				"to": 161280
+			},
+			"text": " the credibility of a source who is the author where is it published when is it published"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,800",
+				"to": "00:02:52,480"
+			},
+			"offsets": {
+				"from": 162800,
+				"to": 172480
+			},
+			"text": " first about the author is the author an expert in the field what instruction does the author work"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,480",
+				"to": "00:03:03,920"
+			},
+			"offsets": {
+				"from": 172480,
+				"to": 183920
+			},
+			"text": " for is it a prestigious one have other credible people referenced the author's work then about"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,920",
+				"to": "00:03:15,440"
+			},
+			"offsets": {
+				"from": 183920,
+				"to": 195440
+			},
+			"text": " the publisher is a publisher a recognized one or a prestigious one or is it a predatory publisher"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,160",
+				"to": "00:03:21,520"
+			},
+			"offsets": {
+				"from": 196160,
+				"to": 201520
+			},
+			"text": " who cares only about the money it collects instead of the content quality"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,440",
+				"to": "00:03:29,760"
+			},
+			"offsets": {
+				"from": 203440,
+				"to": 209760
+			},
+			"text": " is the publisher affiliated to a prestigious institution or organization"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,440",
+				"to": "00:03:38,880"
+			},
+			"offsets": {
+				"from": 211440,
+				"to": 218880
+			},
+			"text": " does the publisher take responsibility for the content if the source is a website"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,520",
+				"to": "00:03:48,640"
+			},
+			"offsets": {
+				"from": 219520,
+				"to": 228640
+			},
+			"text": " we can ask is it an official website of a government office or the website of a recognized"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,640",
+				"to": "00:03:59,840"
+			},
+			"offsets": {
+				"from": 228640,
+				"to": 239840
+			},
+			"text": " organization if it's a journal we can ask is it peer reviewed and when is the source published"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,840",
+				"to": "00:04:07,920"
+			},
+			"offsets": {
+				"from": 239840,
+				"to": 247920
+			},
+			"text": " is important too the most current information usually has more value than outdated news"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,520",
+				"to": "00:04:18,800"
+			},
+			"offsets": {
+				"from": 249520,
+				"to": 258800
+			},
+			"text": " so what is a reliable source a reliable source has a high credibility with expert authors"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,680",
+				"to": "00:04:28,080"
+			},
+			"offsets": {
+				"from": 259680,
+				"to": 268080
+			},
+			"text": " published in the recognized journal or website and provides up-to-date information in the field"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,080",
+				"to": "00:04:37,760"
+			},
+			"offsets": {
+				"from": 270080,
+				"to": 277760
+			},
+			"text": " we shall also be aware of the possible bias a reliable source cannot be biased"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,960",
+				"to": "00:04:45,760"
+			},
+			"offsets": {
+				"from": 278960,
+				"to": 285760
+			},
+			"text": " we should check if our source of information contains biased and emotional language"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,120",
+				"to": "00:04:56,000"
+			},
+			"offsets": {
+				"from": 287120,
+				"to": 296000
+			},
+			"text": " and whether it provides data accurate and verifiable and the claims this source makes"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,560",
+				"to": "00:05:08,000"
+			},
+			"offsets": {
+				"from": 296560,
+				"to": 308000
+			},
+			"text": " should be based on comprehensive study"
+		}
+	]
+}

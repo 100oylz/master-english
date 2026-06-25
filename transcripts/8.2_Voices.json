@@ -1,0 +1,483 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17080
+			},
+			"text": " Communication in the professional field is basically a VC-IC game."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,080",
+				"to": "00:00:25,120"
+			},
+			"offsets": {
+				"from": 17080,
+				"to": 25120
+			},
+			"text": " When we report our project, we voice out our view with description of our deeds and our"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,120",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 25120,
+				"to": 28680
+			},
+			"text": " explanations and comments."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,680",
+				"to": "00:00:32,120"
+			},
+			"offsets": {
+				"from": 28680,
+				"to": 32120
+			},
+			"text": " We also include others' voices."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,120",
+				"to": "00:00:39,200"
+			},
+			"offsets": {
+				"from": 32120,
+				"to": 39200
+			},
+			"text": " We draw on a range of sources to support our words to show the connection between our"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,200",
+				"to": "00:00:43,760"
+			},
+			"offsets": {
+				"from": 39200,
+				"to": 43760
+			},
+			"text": " work and the work of the others."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,760",
+				"to": "00:00:51,920"
+			},
+			"offsets": {
+				"from": 43760,
+				"to": 51920
+			},
+			"text": " But we shall be really careful not to mix our voice and others' voices."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,920",
+				"to": "00:00:59,260"
+			},
+			"offsets": {
+				"from": 51920,
+				"to": 59260
+			},
+			"text": " The term \"academic voice\" is often used to tell which part are our thoughts and deeds"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,260",
+				"to": "00:01:05,280"
+			},
+			"offsets": {
+				"from": 59260,
+				"to": 65280
+			},
+			"text": " and which part are contributed by others."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,280",
+				"to": "00:01:12,240"
+			},
+			"offsets": {
+				"from": 65280,
+				"to": 72240
+			},
+			"text": " We are two ways to weave another voice into our writing or speaking."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,240",
+				"to": "00:01:16,640"
+			},
+			"offsets": {
+				"from": 72240,
+				"to": 76640
+			},
+			"text": " Direct quotation and indirect quotation."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,640",
+				"to": "00:01:20,760"
+			},
+			"offsets": {
+				"from": 76640,
+				"to": 80760
+			},
+			"text": " Here we can see three sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,760",
+				"to": "00:01:28,200"
+			},
+			"offsets": {
+				"from": 80760,
+				"to": 88200
+			},
+			"text": " The quotation marks in sentence one shows that this is the direct quotation, that is,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,200",
+				"to": "00:01:34,420"
+			},
+			"offsets": {
+				"from": 88200,
+				"to": 94420
+			},
+			"text": " you quote the exact words from the original source."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,420",
+				"to": "00:01:42,520"
+			},
+			"offsets": {
+				"from": 94420,
+				"to": 102520
+			},
+			"text": " Direct quotations are often used in discussions about theories and widely adopted in social"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,520",
+				"to": "00:01:45,800"
+			},
+			"offsets": {
+				"from": 102520,
+				"to": 105800
+			},
+			"text": " sciences."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,800",
+				"to": "00:01:54,760"
+			},
+			"offsets": {
+				"from": 105800,
+				"to": 114760
+			},
+			"text": " Direct quotations, as the word shows, do not copy the exact words from the original."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,760",
+				"to": "00:02:02,400"
+			},
+			"offsets": {
+				"from": 114760,
+				"to": 122400
+			},
+			"text": " You might express the same idea with different words, which is called paraphrase, or you can"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,400",
+				"to": "00:02:07,720"
+			},
+			"offsets": {
+				"from": 122400,
+				"to": 127720
+			},
+			"text": " sum up the main idea with your own words."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,720",
+				"to": "00:02:15,360"
+			},
+			"offsets": {
+				"from": 127720,
+				"to": 135360
+			},
+			"text": " A paraphrase is a re-statement of another person's idea in one's own words."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,360",
+				"to": "00:02:21,840"
+			},
+			"offsets": {
+				"from": 135360,
+				"to": 141840
+			},
+			"text": " The two key words for paraphrasing are same and different."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,840",
+				"to": "00:02:29,640"
+			},
+			"offsets": {
+				"from": 141840,
+				"to": 149640
+			},
+			"text": " Your words shall keep the same meaning, but the expression should be different."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,640",
+				"to": "00:02:37,920"
+			},
+			"offsets": {
+				"from": 149640,
+				"to": 157920
+			},
+			"text": " With same meaning, we mean all main ideas and important details should be kept."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,920",
+				"to": "00:02:45,520"
+			},
+			"offsets": {
+				"from": 157920,
+				"to": 165520
+			},
+			"text": " No new idea or fact should be added, and there should be no distorted message."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,520",
+				"to": "00:02:53,160"
+			},
+			"offsets": {
+				"from": 165520,
+				"to": 173160
+			},
+			"text": " In other words, we shall be logical to the original source."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,160",
+				"to": "00:02:59,920"
+			},
+			"offsets": {
+				"from": 173160,
+				"to": 179920
+			},
+			"text": " Different expression means that we shall use different words and different sentence structures."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,920",
+				"to": "00:03:08,800"
+			},
+			"offsets": {
+				"from": 179920,
+				"to": 188800
+			},
+			"text": " There is no specific requirement of the number of words you can take from the original."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,800",
+				"to": "00:03:16,000"
+			},
+			"offsets": {
+				"from": 188800,
+				"to": 196000
+			},
+			"text": " But in practice, try to make sure that, with your paraphrase, you don't have more than"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,000",
+				"to": "00:03:20,200"
+			},
+			"offsets": {
+				"from": 196000,
+				"to": 200200
+			},
+			"text": " five words in the row from the original."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,200",
+				"to": "00:03:30,400"
+			},
+			"offsets": {
+				"from": 200200,
+				"to": 210400
+			},
+			"text": " In other words, try to make sure your paraphrase is different enough to be your own."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,400",
+				"to": "00:03:36,480"
+			},
+			"offsets": {
+				"from": 210400,
+				"to": 216480
+			},
+			"text": " A summary is a much shorter version of a longer original source."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,480",
+				"to": "00:03:45,640"
+			},
+			"offsets": {
+				"from": 216480,
+				"to": 225640
+			},
+			"text": " We try to keep only the most important messages, or the messages we want to use for our work."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,640",
+				"to": "00:03:52,760"
+			},
+			"offsets": {
+				"from": 225640,
+				"to": 232760
+			},
+			"text": " With a more concise expression, how can we achieve that?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,760",
+				"to": "00:03:58,000"
+			},
+			"offsets": {
+				"from": 232760,
+				"to": 238000
+			},
+			"text": " First, a summary is more focused."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,000",
+				"to": "00:04:07,720"
+			},
+			"offsets": {
+				"from": 238000,
+				"to": 247720
+			},
+			"text": " We exclude the details and only keep the most relevant, and more concise language."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,720",
+				"to": "00:04:11,640"
+			},
+			"offsets": {
+				"from": 247720,
+				"to": 251640
+			},
+			"text": " The sentences are shorter and more accurate."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,640",
+				"to": "00:04:21,560"
+			},
+			"offsets": {
+				"from": 251640,
+				"to": 261560
+			},
+			"text": " In academic papers or technical reports, sometimes we sum up a full article into a keyword or"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,560",
+				"to": "00:04:23,560"
+			},
+			"offsets": {
+				"from": 261560,
+				"to": 263560
+			},
+			"text": " sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,560",
+				"to": "00:04:29,520"
+			},
+			"offsets": {
+				"from": 263560,
+				"to": 269520
+			},
+			"text": " Of course, a clear note of the source is the most important."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,520",
+				"to": "00:04:38,160"
+			},
+			"offsets": {
+				"from": 269520,
+				"to": 278160
+			},
+			"text": " No matter we use a paraphrase or a summary or a direct quote, to give out what they say"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,160",
+				"to": "00:04:42,040"
+			},
+			"offsets": {
+				"from": 278160,
+				"to": 282040
+			},
+			"text": " to support or explain what we say."
+		}
+	]
+}

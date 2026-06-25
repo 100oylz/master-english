@@ -1,0 +1,38 @@
+ A definition is a statement that explains the meaning of a word or phrase, or a description
+ of the features and the limits of something.
+ A definition is a commonly used skill in technical communication.
+ A definition is an answer to this question, what is something, like what is engineering,
+ what is a computer, or what is ECE?
+ Why do we define, in technical communication, definitions are usually given to introduce
+ something new.
+ A definition helps us to get the nature of a new term, or a new equipment, or a new
+ concept efficiently.
+ A definition also helps to stress the nature of something, or some specific features it
+ has.
+ Sometimes we define to exclude ambiguity and reduce weakness, to make sure that all parties
+ concerned are on the same page, sharing the same understanding of the term defined.
+ Let's take as an example this CNN News report on a Ma Zhang competition.
+ The anchors have to define Ma Zhang in the beginning of the report so that the American
+ audience would have an idea about what it is.
+ Ma Zhang is the Chinese game which is hugely popular throughout Asia.
+ Ma Zhang is a Chinese game that is hugely popular throughout Asia.
+ This sentence is a typical formal definition.
+ Let's analyze its structure.
+ First, a term to be defined, Ma Zhang, followed by a link verb is, the word game might be
+ the most important part of this formal definition.
+ It is a category that the defined term falls into.
+ It shows the nature of the term, Ma Zhang is a game.
+ The other words before and after the category word describe the typical features this term
+ has.
+ This analysis gives us a formula for a formal definition, a term, is, are, means, etc. feature,
+ category, feature.
+ We can use this formula to define almost everything.
+ For example, engineering is a branch of science and technology concerned with the design,
+ building, and use of engines, machines, and structures.
+ Engineering is an application of science and math to solve problems.
+ Engineering is the process of envisioning, inventing, creating, and building the world
+ around us.
+ Can you find out the category word in each definition, branch, application, and a process?
+ Can you figure out the slight differences between the three definitions?
+ The different choices of category word and features show the different understandings
+ of engineering by the three definition writers.

@@ -1,0 +1,69 @@
+ Now that we have learnt the formula of a formal definition, can you tell if these five sentences
+ are good formal definitions or not?
+ Are they all real written definitions?
+ Let's check them one by one.
+ One, a burglar is a person who burglars something.
+ Yes, a burglar is a person.
+ The category word is perfect.
+ But does a feature part give you any information?
+ We often define teacher as a person who teaches.
+ And we define an actor as a person who acts.
+ Because everyone knows teach and act.
+ But here, I'm quite sure that most of our audience do not know the word burgle.
+ So, it makes no sense to define burglar this way.
+ Our definition should not contain any confusing terms.
+ We need to explain the verb burgle and the change of sentence like this.
+ A burglar is a person who breaks into your house and takes your things away without your permission.
+ Does this sound much better?
+ Two, a puppy is a young animal.
+ Yes, a puppy is an animal. But animal is such a big category.
+ Is it a young lion or rabbit?
+ Can we be a little bit less generic and more specific?
+ Will you choose the word for the category?
+ Make sure it is narrow enough to show a specific group.
+ Here, we can replace animal with dog.
+ A puppy is a young dog.
+ The third sentence.
+ A supermarket is a place that sells a wide variety of food.
+ First, the category.
+ Do we have a better word for place?
+ How about shop, store, or even market?
+ But this is not the biggest problem of this definition.
+ A supermarket doesn't only sell food.
+ It sells a variety of goods like grocery and home appliances.
+ When we describe a feature, we shall make sure this feature is accurate.
+ It should not be misleading.
+ We can improve this definition this way.
+ A supermarket is a store which sells a wide variety of products,
+ including food and household goods.
+ Now, our category word is more specific.
+ And we have more accurate description of the features.
+ Or we can make the feature part more distinctive.
+ A supermarket is a self-service store.
+ In the supermarket, you help yourself.
+ Which sells a wide variety of products, including food and household goods?
+ Four, a university is where we study.
+ It's true, isn't it?
+ A university is where we study.
+ But do we only study in the university?
+ We can study in the elementary school, middle school, or high school too.
+ Or we might study at home, in the library, or even on the beach.
+ So what exactly is a university?
+ We need a category word here to reflect its nature.
+ And we need more distinctive features.
+ How about this?
+ A university is an educational institution.
+ Where students study for academic degrees.
+ Now, the last sentence.
+ A soul is a cutting tool.
+ I'm quite sure you have found the problem.
+ A knife is a cutting tool.
+ An axe is a cutting tool.
+ We need to describe some distinctive features this cutting tool has.
+ So that we can tell the difference between this cutting tool and others.
+ Probably we can say, a soul is a cutting tool which has a blade with sharp teeth along one edge.
+ When we write a formal definition, we should first find out the proper category word,
+ which shows the nature of the term defined.
+ And which is as narrow and specific as possible.
+ We should also provide enough details to show how it is different from other items in the same category.
+ That is, we should describe some distinctive features and make sure the information about the feature is accurate enough.

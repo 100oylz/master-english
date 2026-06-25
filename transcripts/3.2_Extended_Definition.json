@@ -1,0 +1,802 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17880
+			},
+			"text": " A formal definition is usually a one sentence definition, which gives the most basic information"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:21,320"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 21320
+			},
+			"text": " about what we try to define."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,320",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 21320,
+				"to": 27760
+			},
+			"text": " If we want to have more information, we need to extend this formal definition, providing"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,760",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 27760,
+				"to": 32860
+			},
+			"text": " more descriptions and more explanations."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:39,360"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 39360
+			},
+			"text": " For example, this CNN news report doesn't only give a formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,360",
+				"to": "00:00:44,480"
+			},
+			"offsets": {
+				"from": 39360,
+				"to": 44480
+			},
+			"text": " Mahjong is the Chinese game, which is hugely popular throughout Asia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,480",
+				"to": "00:00:50,440"
+			},
+			"offsets": {
+				"from": 44480,
+				"to": 50440
+			},
+			"text": " It extends the definition and gives more information about Mahjong."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,440",
+				"to": "00:00:54,200"
+			},
+			"offsets": {
+				"from": 50440,
+				"to": 54200
+			},
+			"text": " What techniques can you use to extend the definition?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,200",
+				"to": "00:00:57,040"
+			},
+			"offsets": {
+				"from": 54200,
+				"to": 57040
+			},
+			"text": " Let's have a look."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,040",
+				"to": "00:01:01,140"
+			},
+			"offsets": {
+				"from": 57040,
+				"to": 61140
+			},
+			"text": " First, let's focus on these two sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,140",
+				"to": "00:01:04,440"
+			},
+			"offsets": {
+				"from": 61140,
+				"to": 64440
+			},
+			"text": " Like poker, it's a game of skill, luck, endurance."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,440",
+				"to": "00:01:10,280"
+			},
+			"offsets": {
+				"from": 64440,
+				"to": 70280
+			},
+			"text": " Like poker, it's a game of skill, luck, endurance, and…"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,280",
+				"to": "00:01:12,720"
+			},
+			"offsets": {
+				"from": 70280,
+				"to": 72720
+			},
+			"text": " The aim of this game is something like Jin Rummy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,720",
+				"to": "00:01:16,160"
+			},
+			"offsets": {
+				"from": 72720,
+				"to": 76160
+			},
+			"text": " The aim of this game is something like Jin Rummy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,160",
+				"to": "00:01:23,160"
+			},
+			"offsets": {
+				"from": 76160,
+				"to": 83160
+			},
+			"text": " Jin Rummy is a popular poker game, a card game played by many people."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,160",
+				"to": "00:01:26,840"
+			},
+			"offsets": {
+				"from": 83160,
+				"to": 86840
+			},
+			"text": " Like poker, something like…"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,840",
+				"to": "00:01:28,800"
+			},
+			"offsets": {
+				"from": 86840,
+				"to": 88800
+			},
+			"text": " What's this?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,800",
+				"to": "00:01:30,040"
+			},
+			"offsets": {
+				"from": 88800,
+				"to": 90040
+			},
+			"text": " Comparison."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,040",
+				"to": "00:01:37,240"
+			},
+			"offsets": {
+				"from": 90040,
+				"to": 97240
+			},
+			"text": " The reporter compares Mahjong, something new, to card games, which the American audience"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,240",
+				"to": "00:01:40,120"
+			},
+			"offsets": {
+				"from": 97240,
+				"to": 100120
+			},
+			"text": " are more familiar with."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,120",
+				"to": "00:01:47,920"
+			},
+			"offsets": {
+				"from": 100120,
+				"to": 107920
+			},
+			"text": " This comparison shows the similarities between Mahjong and the card games, and helps the audience"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,920",
+				"to": "00:01:51,840"
+			},
+			"offsets": {
+				"from": 107920,
+				"to": 111840
+			},
+			"text": " to understand this new game."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,840",
+				"to": "00:01:59,680"
+			},
+			"offsets": {
+				"from": 111840,
+				"to": 119680
+			},
+			"text": " We can also point out the differences between the two items, with words like unlike or on"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,680",
+				"to": "00:02:01,720"
+			},
+			"offsets": {
+				"from": 119680,
+				"to": 121720
+			},
+			"text": " the contrary."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,720",
+				"to": "00:02:08,040"
+			},
+			"offsets": {
+				"from": 121720,
+				"to": 128040
+			},
+			"text": " This contrast gives the audience a better idea too."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,040",
+				"to": "00:02:11,960"
+			},
+			"offsets": {
+				"from": 128040,
+				"to": 131960
+			},
+			"text": " The report offers more information about Mahjong."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,960",
+				"to": "00:02:14,680"
+			},
+			"offsets": {
+				"from": 131960,
+				"to": 134680
+			},
+			"text": " You're trying to collect different combinations of tiles."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,680",
+				"to": "00:02:17,480"
+			},
+			"offsets": {
+				"from": 134680,
+				"to": 137480
+			},
+			"text": " For example, here we have a pair."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,480",
+				"to": "00:02:22,260"
+			},
+			"offsets": {
+				"from": 137480,
+				"to": 142260
+			},
+			"text": " Three of a kind is called a 'pong', four of a kind is a 'kong'."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,260",
+				"to": "00:02:26,360"
+			},
+			"offsets": {
+				"from": 142260,
+				"to": 146360
+			},
+			"text": " You're trying to collect different combinations of tiles."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,360",
+				"to": "00:02:29,040"
+			},
+			"offsets": {
+				"from": 146360,
+				"to": 149040
+			},
+			"text": " For example, here we have a pair."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,040",
+				"to": "00:02:35,080"
+			},
+			"offsets": {
+				"from": 149040,
+				"to": 155080
+			},
+			"text": " Three of a kind is called a 'pong', four of a kind is a 'kong'."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,080",
+				"to": "00:02:38,320"
+			},
+			"offsets": {
+				"from": 155080,
+				"to": 158320
+			},
+			"text": " What technique is used here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,320",
+				"to": "00:02:42,520"
+			},
+			"offsets": {
+				"from": 158320,
+				"to": 162520
+			},
+			"text": " For example, giving an example."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,520",
+				"to": "00:02:50,160"
+			},
+			"offsets": {
+				"from": 162520,
+				"to": 170160
+			},
+			"text": " And here, the report lists out the different combinations, pair, 'pong', 'kong'."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,160",
+				"to": "00:02:53,120"
+			},
+			"offsets": {
+				"from": 170160,
+				"to": 173120
+			},
+			"text": " This is called classification."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,120",
+				"to": "00:02:58,520"
+			},
+			"offsets": {
+				"from": 173120,
+				"to": 178520
+			},
+			"text": " You classify different situations into different groups."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,520",
+				"to": "00:03:02,800"
+			},
+			"offsets": {
+				"from": 178520,
+				"to": 182800
+			},
+			"text": " We can also describe with more details like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,800",
+				"to": "00:03:10,280"
+			},
+			"offsets": {
+				"from": 182800,
+				"to": 190280
+			},
+			"text": " Out of hundreds of hopefuls, it came down to four players, 136 tiles, hours of tension."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,280",
+				"to": "00:03:20,760"
+			},
+			"offsets": {
+				"from": 190280,
+				"to": 200760
+			},
+			"text": " Out of hundreds of hopefuls, it came down to four players, 136 tiles, hours of tension."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,760",
+				"to": "00:03:28,200"
+			},
+			"offsets": {
+				"from": 200760,
+				"to": 208200
+			},
+			"text": " From this sample, we can see that extended definition can start with a formal definition,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,200",
+				"to": "00:03:34,200"
+			},
+			"offsets": {
+				"from": 208200,
+				"to": 214200
+			},
+			"text": " then more explanation and description are provided."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,200",
+				"to": "00:03:41,960"
+			},
+			"offsets": {
+				"from": 214200,
+				"to": 221960
+			},
+			"text": " Some techniques like comparison contrast, examples, and classification are often used"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,960",
+				"to": "00:03:45,880"
+			},
+			"offsets": {
+				"from": 221960,
+				"to": 225880
+			},
+			"text": " to improve the effect of the explanation."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,880",
+				"to": "00:03:48,680"
+			},
+			"offsets": {
+				"from": 225880,
+				"to": 228680
+			},
+			"text": " More detailed description helps too."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,680",
+				"to": "00:03:53,000"
+			},
+			"offsets": {
+				"from": 228680,
+				"to": 233000
+			},
+			"text": " Actually, there are more techniques we can use."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,000",
+				"to": "00:03:59,800"
+			},
+			"offsets": {
+				"from": 233000,
+				"to": 239800
+			},
+			"text": " We can explain the course-effect relationship, and we can describe the origin and the development"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,800",
+				"to": "00:04:01,800"
+			},
+			"offsets": {
+				"from": 239800,
+				"to": 241800
+			},
+			"text": " of the item."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,800",
+				"to": "00:04:06,200"
+			},
+			"offsets": {
+				"from": 241800,
+				"to": 246200
+			},
+			"text": " Therefore, we can describe its function and impact."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,200",
+				"to": "00:04:08,720"
+			},
+			"offsets": {
+				"from": 246200,
+				"to": 248720
+			},
+			"text": " What other techniques do you know?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,720",
+				"to": "00:04:16,960"
+			},
+			"offsets": {
+				"from": 248720,
+				"to": 256960
+			},
+			"text": " Now, let's analyze another sample definition, and see how this definition is extended."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,960",
+				"to": "00:04:20,520"
+			},
+			"offsets": {
+				"from": 256960,
+				"to": 260520
+			},
+			"text": " What techniques can you identify?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,520",
+				"to": "00:04:28,280"
+			},
+			"offsets": {
+				"from": 260520,
+				"to": 268280
+			},
+			"text": " In this CBSN interview, the woman also gives an extended definition of mahjong."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,280",
+				"to": "00:04:31,480"
+			},
+			"offsets": {
+				"from": 268280,
+				"to": 271480
+			},
+			"text": " She starts with a formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,480",
+				"to": "00:04:36,320"
+			},
+			"offsets": {
+				"from": 271480,
+				"to": 276320
+			},
+			"text": " Mahjong is a national pastime for all Chinese people everywhere."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,320",
+				"to": "00:04:43,320"
+			},
+			"offsets": {
+				"from": 276320,
+				"to": 283320
+			},
+			"text": " Mahjong is a pastime, a national pastime, and for all Chinese people, no matter where"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,320",
+				"to": "00:04:45,320"
+			},
+			"offsets": {
+				"from": 283320,
+				"to": 285320
+			},
+			"text": " they are."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,320",
+				"to": "00:04:48,520"
+			},
+			"offsets": {
+				"from": 285320,
+				"to": 288520
+			},
+			"text": " Then a description of this function."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,520",
+				"to": "00:04:51,000"
+			},
+			"offsets": {
+				"from": 288520,
+				"to": 291000
+			},
+			"text": " It's a game that brings families together."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,000",
+				"to": "00:04:53,760"
+			},
+			"offsets": {
+				"from": 291000,
+				"to": 293760
+			},
+			"text": " It brings feminists together."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,760",
+				"to": "00:04:56,080"
+			},
+			"offsets": {
+				"from": 293760,
+				"to": 296080
+			},
+			"text": " And it's influence."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,080",
+				"to": "00:04:58,880"
+			},
+			"offsets": {
+				"from": 296080,
+				"to": 298880
+			},
+			"text": " It's also a game that touches all sectors of society."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,880",
+				"to": "00:05:03,680"
+			},
+			"offsets": {
+				"from": 298880,
+				"to": 303680
+			},
+			"text": " It touches all factors of the society."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,680",
+				"to": "00:05:08,760"
+			},
+			"offsets": {
+				"from": 303680,
+				"to": 308760
+			},
+			"text": " To explain this, examples are listed."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,760",
+				"to": "00:05:13,840"
+			},
+			"offsets": {
+				"from": 308760,
+				"to": 313840
+			},
+			"text": " Blue-collar workers play the game, but you also hear these stories like in Les Caution"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,840",
+				"to": "00:05:20,760"
+			},
+			"offsets": {
+				"from": 313840,
+				"to": 320760
+			},
+			"text": " of women who wear their best diamonds so that when they shuffle the tiles, they glitter."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,760",
+				"to": "00:05:25,920"
+			},
+			"offsets": {
+				"from": 320760,
+				"to": 325920
+			},
+			"text": " Blue-collar workers add a movie scene."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,920",
+				"to": "00:05:30,480"
+			},
+			"offsets": {
+				"from": 325920,
+				"to": 330480
+			},
+			"text": " What techniques have you identified in this sample?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,480",
+				"to": "00:05:38,640"
+			},
+			"offsets": {
+				"from": 330480,
+				"to": 338640
+			},
+			"text": " At least we can say a formal definition, followed by descriptions of its function and impact,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,640",
+				"to": "00:05:41,480"
+			},
+			"offsets": {
+				"from": 338640,
+				"to": 341480
+			},
+			"text": " which are explained by examples."
+		}
+	]
+}

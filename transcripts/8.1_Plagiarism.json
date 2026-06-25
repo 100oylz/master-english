@@ -1,0 +1,1088 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18320
+			},
+			"text": " Pleasure rhythm is the reuse of someone else's prior processes, results, or words, without"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,320",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 18320,
+				"to": 24720
+			},
+			"text": " explicitly acknowledging the original author and the source."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,720",
+				"to": "00:00:31,720"
+			},
+			"offsets": {
+				"from": 24720,
+				"to": 31720
+			},
+			"text": " Pleasure rhythm is a cheating behavior, an unbearable misconduct in the academia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,720",
+				"to": "00:00:42,640"
+			},
+			"offsets": {
+				"from": 31720,
+				"to": 42640
+			},
+			"text": " For example, IEEE warns that pleasure rhythm in any form at any level is unacceptable and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,640",
+				"to": "00:00:51,840"
+			},
+			"offsets": {
+				"from": 42640,
+				"to": 51840
+			},
+			"text": " is considered a serious breach of professional conduct with potentially severe ethical and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,840",
+				"to": "00:00:55,160"
+			},
+			"offsets": {
+				"from": 51840,
+				"to": 55160
+			},
+			"text": " legal consequences."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,160",
+				"to": "00:01:04,920"
+			},
+			"offsets": {
+				"from": 55160,
+				"to": 64920
+			},
+			"text": " Once you are labeled with \"pleasure risk\", your academia career is completely ruined."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,920",
+				"to": "00:01:10,720"
+			},
+			"offsets": {
+				"from": 64920,
+				"to": 70720
+			},
+			"text": " IEEE identifies five levels of pleasure rhythm."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,720",
+				"to": "00:01:18,520"
+			},
+			"offsets": {
+				"from": 70720,
+				"to": 78520
+			},
+			"text": " Level one to level three are violations with different portions of uncredited verbatim"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,520",
+				"to": "00:01:20,040"
+			},
+			"offsets": {
+				"from": 78520,
+				"to": 80040
+			},
+			"text": " copying."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,040",
+				"to": "00:01:27,880"
+			},
+			"offsets": {
+				"from": 80040,
+				"to": 87880
+			},
+			"text": " That is, you copy the exact words from other authors, but you don't tell your audience"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,880",
+				"to": "00:01:32,760"
+			},
+			"offsets": {
+				"from": 87880,
+				"to": 92760
+			},
+			"text": " that they are from those authors."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,760",
+				"to": "00:01:37,680"
+			},
+			"offsets": {
+				"from": 92760,
+				"to": 97680
+			},
+			"text": " From less than 20% to a full article."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,680",
+				"to": "00:01:42,600"
+			},
+			"offsets": {
+				"from": 97680,
+				"to": 102600
+			},
+			"text": " Level one is the most extreme case of pleasure rhythm."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,600",
+				"to": "00:01:49,840"
+			},
+			"offsets": {
+				"from": 102600,
+				"to": 109840
+			},
+			"text": " That is, you copy a whole article without changing a single word."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,840",
+				"to": "00:01:57,120"
+			},
+			"offsets": {
+				"from": 109840,
+				"to": 117120
+			},
+			"text": " The only exception is that you replace the author's name with your own name."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,120",
+				"to": "00:02:04,920"
+			},
+			"offsets": {
+				"from": 117120,
+				"to": 124920
+			},
+			"text": " Level three has up to 20% of an article copied from other sources."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,920",
+				"to": "00:02:14,200"
+			},
+			"offsets": {
+				"from": 124920,
+				"to": 134200
+			},
+			"text": " No matter how little the proportion is, this uncredited verbatim copying is undoubtedly"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,200",
+				"to": "00:02:16,640"
+			},
+			"offsets": {
+				"from": 134200,
+				"to": 136640
+			},
+			"text": " a theft."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,640",
+				"to": "00:02:24,880"
+			},
+			"offsets": {
+				"from": 136640,
+				"to": 144880
+			},
+			"text": " Once you are caught with this, your reputation in the field would be severely damaged and"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,880",
+				"to": "00:02:29,600"
+			},
+			"offsets": {
+				"from": 144880,
+				"to": 149600
+			},
+			"text": " your image as a professional will be killed."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,600",
+				"to": "00:02:36,000"
+			},
+			"offsets": {
+				"from": 149600,
+				"to": 156000
+			},
+			"text": " Then, what if we do not copy the exact words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,000",
+				"to": "00:02:43,600"
+			},
+			"offsets": {
+				"from": 156000,
+				"to": 163600
+			},
+			"text": " We change a few words and phrases, or we rearrange the original sentence order?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,600",
+				"to": "00:02:50,400"
+			},
+			"offsets": {
+				"from": 163600,
+				"to": 170400
+			},
+			"text": " Well, this kind of change is called improper paraphrasing."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,400",
+				"to": "00:02:58,680"
+			},
+			"offsets": {
+				"from": 170400,
+				"to": 178680
+			},
+			"text": " If you don't credit the original author of the idea, the theory, or the research method,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,680",
+				"to": "00:03:02,040"
+			},
+			"offsets": {
+				"from": 178680,
+				"to": 182040
+			},
+			"text": " this is also called pleasure rhythm."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,040",
+				"to": "00:03:09,880"
+			},
+			"offsets": {
+				"from": 182040,
+				"to": 189880
+			},
+			"text": " You might ask, \"If I tell my audience where the words are originally from, then there"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,880",
+				"to": "00:03:12,080"
+			},
+			"offsets": {
+				"from": 189880,
+				"to": 192080
+			},
+			"text": " will be no problem?\""
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,080",
+				"to": "00:03:21,360"
+			},
+			"offsets": {
+				"from": 192080,
+				"to": 201360
+			},
+			"text": " Well, level five is for this situation, \"credited verbatim copying.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,360",
+				"to": "00:03:28,480"
+			},
+			"offsets": {
+				"from": 201360,
+				"to": 208480
+			},
+			"text": " You copy the words, you tell us who said them, then there will be no problem."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,480",
+				"to": "00:03:30,360"
+			},
+			"offsets": {
+				"from": 208480,
+				"to": 210360
+			},
+			"text": " Not necessarily."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,360",
+				"to": "00:03:39,280"
+			},
+			"offsets": {
+				"from": 210360,
+				"to": 219280
+			},
+			"text": " First, it depends on how much of the article is borrowed from another article."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,280",
+				"to": "00:03:49,120"
+			},
+			"offsets": {
+				"from": 219280,
+				"to": 229120
+			},
+			"text": " Second, do you mark out clearly which words are the copied ones and which are not?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,120",
+				"to": "00:03:55,800"
+			},
+			"offsets": {
+				"from": 229120,
+				"to": 235800
+			},
+			"text": " For example, do you put the original words between quotation marks?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,800",
+				"to": "00:04:05,800"
+			},
+			"offsets": {
+				"from": 235800,
+				"to": 245800
+			},
+			"text": " IEEE shows zero tolerance to pleasure rhythm, and it says, \"It is important for all IEEE"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,800",
+				"to": "00:04:14,360"
+			},
+			"offsets": {
+				"from": 245800,
+				"to": 254360
+			},
+			"text": " authors to recognize that pleasure rhythm in any form at any level is unacceptable and"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,360",
+				"to": "00:04:22,920"
+			},
+			"offsets": {
+				"from": 254360,
+				"to": 262920
+			},
+			"text": " is considered a serious breach of professional conduct with potentially severe ethical and"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,920",
+				"to": "00:04:26,560"
+			},
+			"offsets": {
+				"from": 262920,
+				"to": 266560
+			},
+			"text": " illegal consequences.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,560",
+				"to": "00:04:34,080"
+			},
+			"offsets": {
+				"from": 266560,
+				"to": 274080
+			},
+			"text": " Finding against pleasure rhythm seems to be a tough job, especially for Chinese."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,080",
+				"to": "00:04:39,760"
+			},
+			"offsets": {
+				"from": 274080,
+				"to": 279760
+			},
+			"text": " You might have heard a lot of reports on academic misconducts."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,760",
+				"to": "00:04:45,320"
+			},
+			"offsets": {
+				"from": 279760,
+				"to": 285320
+			},
+			"text": " Many of them are about Chinese students and scholars."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,320",
+				"to": "00:04:53,400"
+			},
+			"offsets": {
+				"from": 285320,
+				"to": 293400
+			},
+			"text": " Does that mean that Chinese students and researchers have a lower moral standard?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,400",
+				"to": "00:04:56,640"
+			},
+			"offsets": {
+				"from": 293400,
+				"to": 296640
+			},
+			"text": " Not necessarily true."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,640",
+				"to": "00:04:59,120"
+			},
+			"offsets": {
+				"from": 296640,
+				"to": 299120
+			},
+			"text": " We cannot deny that."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,120",
+				"to": "00:05:03,200"
+			},
+			"offsets": {
+				"from": 299120,
+				"to": 303200
+			},
+			"text": " Some people would like to cheat no matter how."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,200",
+				"to": "00:05:09,800"
+			},
+			"offsets": {
+				"from": 303200,
+				"to": 309800
+			},
+			"text": " But there are many cases of unintentional pleasure rhythm, too."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,800",
+				"to": "00:05:18,840"
+			},
+			"offsets": {
+				"from": 309800,
+				"to": 318840
+			},
+			"text": " It seems that Chinese students might need more deliberate effort to avoid being regarded"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,840",
+				"to": "00:05:21,320"
+			},
+			"offsets": {
+				"from": 318840,
+				"to": 321320
+			},
+			"text": " as a pleaserist."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,320",
+				"to": "00:05:31,000"
+			},
+			"offsets": {
+				"from": 321320,
+				"to": 331000
+			},
+			"text": " Because in Chinese culture, we have a different tradition about how to use sources."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,000",
+				"to": "00:05:39,040"
+			},
+			"offsets": {
+				"from": 331000,
+				"to": 339040
+			},
+			"text": " If you grew up in China, try to recall how you learned the Chinese language at school,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,040",
+				"to": "00:05:43,280"
+			},
+			"offsets": {
+				"from": 339040,
+				"to": 343280
+			},
+			"text": " especially classical Chinese or old Chinese."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,280",
+				"to": "00:05:51,560"
+			},
+			"offsets": {
+				"from": 343280,
+				"to": 351560
+			},
+			"text": " I guess you are quite familiar with these kind of notes in course books and in reference"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,560",
+				"to": "00:05:52,560"
+			},
+			"offsets": {
+				"from": 351560,
+				"to": 352560
+			},
+			"text": " books."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:52,560",
+				"to": "00:06:00,560"
+			},
+			"offsets": {
+				"from": 352560,
+				"to": 360560
+			},
+			"text": " For example, if you do not know what Babemi and Dilu refer to, your teacher would not"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,560",
+				"to": "00:06:04,520"
+			},
+			"offsets": {
+				"from": 360560,
+				"to": 364520
+			},
+			"text": " say, \"The author didn't cite properly.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:06:04,520",
+				"to": "00:06:09,920"
+			},
+			"offsets": {
+				"from": 364520,
+				"to": 369920
+			},
+			"text": " On the contrary, you will be blamed."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,920",
+				"to": "00:06:14,840"
+			},
+			"offsets": {
+				"from": 369920,
+				"to": 374840
+			},
+			"text": " How could it be possible that you didn't know that?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,840",
+				"to": "00:06:21,280"
+			},
+			"offsets": {
+				"from": 374840,
+				"to": 381280
+			},
+			"text": " This mentioning of source information is actually citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:21,280",
+				"to": "00:06:29,200"
+			},
+			"offsets": {
+				"from": 381280,
+				"to": 389200
+			},
+			"text": " But in Chinese tradition, it is the reader's responsibility to identify the sources."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:29,200",
+				"to": "00:06:31,680"
+			},
+			"offsets": {
+				"from": 389200,
+				"to": 391680
+			},
+			"text": " Why do I say so?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,680",
+				"to": "00:06:39,720"
+			},
+			"offsets": {
+				"from": 391680,
+				"to": 399720
+			},
+			"text": " For a long time in Chinese history, there was only a short list of classics that all"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,720",
+				"to": "00:06:44,760"
+			},
+			"offsets": {
+				"from": 399720,
+				"to": 404760
+			},
+			"text": " intellectuals were supposed to be familiar with."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,760",
+				"to": "00:06:52,000"
+			},
+			"offsets": {
+				"from": 404760,
+				"to": 412000
+			},
+			"text": " Almost all important tests for promotion were based on the books in the list."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:52,000",
+				"to": "00:07:00,520"
+			},
+			"offsets": {
+				"from": 412000,
+				"to": 420520
+			},
+			"text": " If something from these classics was mentioned, but you didn't know it, you would be laughed"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,520",
+				"to": "00:07:02,280"
+			},
+			"offsets": {
+				"from": 420520,
+				"to": 422280
+			},
+			"text": " at."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,280",
+				"to": "00:07:09,680"
+			},
+			"offsets": {
+				"from": 422280,
+				"to": 429680
+			},
+			"text": " People would say that you were not qualified to be a reader of the article."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,680",
+				"to": "00:07:16,320"
+			},
+			"offsets": {
+				"from": 429680,
+				"to": 436320
+			},
+			"text": " Unfortunately, we don't follow this Chinese tradition in international academic communication"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:16,320",
+				"to": "00:07:22,480"
+			},
+			"offsets": {
+				"from": 436320,
+				"to": 442480
+			},
+			"text": " now, especially in the field of science and technology."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:22,480",
+				"to": "00:07:32,700"
+			},
+			"offsets": {
+				"from": 442480,
+				"to": 452700
+			},
+			"text": " The current practice is highly author-responsible, that is, the author is responsible to mark"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,700",
+				"to": "00:07:39,920"
+			},
+			"offsets": {
+				"from": 452700,
+				"to": 459920
+			},
+			"text": " out a citation and provide the source of information."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,920",
+				"to": "00:07:46,640"
+			},
+			"offsets": {
+				"from": 459920,
+				"to": 466640
+			},
+			"text": " Chinese students are not alone in this issue of different citation culture."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,640",
+				"to": "00:07:53,400"
+			},
+			"offsets": {
+				"from": 466640,
+				"to": 473400
+			},
+			"text": " People from different countries, including those in the western culture, have noticed"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:53,400",
+				"to": "00:07:55,400"
+			},
+			"offsets": {
+				"from": 473400,
+				"to": 475400
+			},
+			"text": " the problem."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,400",
+				"to": "00:08:02,920"
+			},
+			"offsets": {
+				"from": 475400,
+				"to": 482920
+			},
+			"text": " For example, this is an article published on the Miami student, a newspaper written by"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,920",
+				"to": "00:08:08,760"
+			},
+			"offsets": {
+				"from": 482920,
+				"to": 488760
+			},
+			"text": " the student body of Miami University of Ohio."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,760",
+				"to": "00:08:15,680"
+			},
+			"offsets": {
+				"from": 488760,
+				"to": 495680
+			},
+			"text": " It talks about how academic dishonesty cases don't tell the full story."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,680",
+				"to": "00:08:24,880"
+			},
+			"offsets": {
+				"from": 495680,
+				"to": 504880
+			},
+			"text": " In the article, Carol O'Lawson, the director of Miami's American culture and English program,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,880",
+				"to": "00:08:32,520"
+			},
+			"offsets": {
+				"from": 504880,
+				"to": 512520
+			},
+			"text": " explains, \"An academic integrity policy is completely based on our culture."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,520",
+				"to": "00:08:36,080"
+			},
+			"offsets": {
+				"from": 512520,
+				"to": 516080
+			},
+			"text": " It's not universal."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,080",
+				"to": "00:08:41,880"
+			},
+			"offsets": {
+				"from": 516080,
+				"to": 521880
+			},
+			"text": " And what we do doesn't exist in other countries."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:41,880",
+				"to": "00:08:49,280"
+			},
+			"offsets": {
+				"from": 521880,
+				"to": 529280
+			},
+			"text": " And how we interpret it is completely based on our own culture."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,280",
+				"to": "00:08:56,000"
+			},
+			"offsets": {
+				"from": 529280,
+				"to": 536000
+			},
+			"text": " Coming into a new place and having to catch up really quickly on something literally that's"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,000",
+				"to": "00:09:00,160"
+			},
+			"offsets": {
+				"from": 536000,
+				"to": 540160
+			},
+			"text": " so foreign is definitely a challenge.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:09:00,160",
+				"to": "00:09:04,520"
+			},
+			"offsets": {
+				"from": 540160,
+				"to": 544520
+			},
+			"text": " Now, let's think about this."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,520",
+				"to": "00:09:08,400"
+			},
+			"offsets": {
+				"from": 544520,
+				"to": 548400
+			},
+			"text": " China is growing very quickly now."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,400",
+				"to": "00:09:16,880"
+			},
+			"offsets": {
+				"from": 548400,
+				"to": 556880
+			},
+			"text": " If China has become strong enough, will there be a shift back to the Chinese tradition?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,880",
+				"to": "00:09:23,400"
+			},
+			"offsets": {
+				"from": 556880,
+				"to": 563400
+			},
+			"text": " That is, the readers are responsible for the sources of information cited in an article."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:23,400",
+				"to": "00:09:33,800"
+			},
+			"offsets": {
+				"from": 563400,
+				"to": 573800
+			},
+			"text": " The answer is definitely no, because the old Chinese tradition is based on a limited database."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,800",
+				"to": "00:09:41,360"
+			},
+			"offsets": {
+				"from": 573800,
+				"to": 581360
+			},
+			"text": " Nowadays, we have so much information created in every discipline, every day."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:41,360",
+				"to": "00:09:51,200"
+			},
+			"offsets": {
+				"from": 581360,
+				"to": 591200
+			},
+			"text": " It's impossible to know everything, even in one field, not to mention the whole world."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:51,200",
+				"to": "00:09:59,680"
+			},
+			"offsets": {
+				"from": 591200,
+				"to": 599680
+			},
+			"text": " Plagiarism is a serious breach of professional conduct with potentially severe ethical and"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:59,680",
+				"to": "00:10:01,800"
+			},
+			"offsets": {
+				"from": 599680,
+				"to": 601800
+			},
+			"text": " legal consequences."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,800",
+				"to": "00:10:13,200"
+			},
+			"offsets": {
+				"from": 601800,
+				"to": 613200
+			},
+			"text": " First, we should raise our awareness on the issue and make sure that we never do it intentionally."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:13,200",
+				"to": "00:10:20,680"
+			},
+			"offsets": {
+				"from": 613200,
+				"to": 620680
+			},
+			"text": " At the same time, we should learn the rules and principles of citation and make sure that"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,680",
+				"to": "00:10:24,440"
+			},
+			"offsets": {
+				"from": 620680,
+				"to": 624440
+			},
+			"text": " no accidental plagiarism would happen."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:24,440",
+				"to": "00:10:32,680"
+			},
+			"offsets": {
+				"from": 624440,
+				"to": 632680
+			},
+			"text": " All in all, we should keep this in our mind zero tolerance for the misconduct."
+		}
+	]
+}

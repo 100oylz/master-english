@@ -1,0 +1,670 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18080
+			},
+			"text": " We have read some texture descriptions of a simple device and a more complicated mechanism"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,080",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 18080,
+				"to": 20400
+			},
+			"text": " in this unit."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,400",
+				"to": "00:00:27,160"
+			},
+			"offsets": {
+				"from": 20400,
+				"to": 27160
+			},
+			"text": " But in our technical manuals, in our papers, we don't need detailed texture descriptions"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,160",
+				"to": "00:00:29,120"
+			},
+			"offsets": {
+				"from": 27160,
+				"to": 29120
+			},
+			"text": " very often."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,120",
+				"to": "00:00:39,040"
+			},
+			"offsets": {
+				"from": 29120,
+				"to": 39040
+			},
+			"text": " Mostly, we have illustrations like this, or a list of specifications like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,040",
+				"to": "00:00:46,920"
+			},
+			"offsets": {
+				"from": 39040,
+				"to": 46920
+			},
+			"text": " For example, in a paper about 3D bioprinting of tissues and organs, three printers are"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,920",
+				"to": "00:00:48,680"
+			},
+			"offsets": {
+				"from": 46920,
+				"to": 48680
+			},
+			"text": " mentioned."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,680",
+				"to": "00:00:55,360"
+			},
+			"offsets": {
+				"from": 48680,
+				"to": 55360
+			},
+			"text": " In order to describe the printers in a clear and concise way, the author gives out the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,360",
+				"to": "00:00:59,600"
+			},
+			"offsets": {
+				"from": 55360,
+				"to": 59600
+			},
+			"text": " illustrations of the three printers."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:06,040"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 66040
+			},
+			"text": " What can the illustrations show about the device, and what message have to be conveyed"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,040",
+				"to": "00:01:07,040"
+			},
+			"offsets": {
+				"from": 66040,
+				"to": 67040
+			},
+			"text": " with words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,040",
+				"to": "00:01:16,720"
+			},
+			"offsets": {
+				"from": 67040,
+				"to": 76720
+			},
+			"text": " Let's take C as an example, and try to find out the answers to these questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,720",
+				"to": "00:01:25,240"
+			},
+			"offsets": {
+				"from": 76720,
+				"to": 85240
+			},
+			"text": " As we can see from the illustration, the structure of the bioprinter is clearly presented."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,240",
+				"to": "00:01:33,480"
+			},
+			"offsets": {
+				"from": 85240,
+				"to": 93480
+			},
+			"text": " After a short study on the illustration, my understanding of a laser-assisted bioprinter"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,480",
+				"to": "00:01:35,840"
+			},
+			"offsets": {
+				"from": 93480,
+				"to": 95840
+			},
+			"text": " is like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,840",
+				"to": "00:01:46,240"
+			},
+			"offsets": {
+				"from": 95840,
+				"to": 106240
+			},
+			"text": " It consists of two layers, a donor slide, here slide, and a piece of glass, an energy-absorbing"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,240",
+				"to": "00:01:49,640"
+			},
+			"offsets": {
+				"from": 106240,
+				"to": 109640
+			},
+			"text": " layer under the donor slide."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,640",
+				"to": "00:01:57,880"
+			},
+			"offsets": {
+				"from": 109640,
+				"to": 117880
+			},
+			"text": " And this printer generates laser pauses so that cells would be printed out."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,880",
+				"to": "00:01:58,880"
+			},
+			"offsets": {
+				"from": 117880,
+				"to": 118880
+			},
+			"text": " Is this correct?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,880",
+				"to": "00:02:06,360"
+			},
+			"offsets": {
+				"from": 118880,
+				"to": 126360
+			},
+			"text": " Let's read the texture description that goes together with the figure."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,360",
+				"to": "00:02:08,040"
+			},
+			"offsets": {
+				"from": 126360,
+				"to": 128040
+			},
+			"text": " Figure 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,040",
+				"to": "00:02:16,960"
+			},
+			"offsets": {
+				"from": 128040,
+				"to": 136960
+			},
+			"text": " Components of inkjet, micro extrusion, and laser-assisted bioprinters."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,960",
+				"to": "00:02:23,800"
+			},
+			"offsets": {
+				"from": 136960,
+				"to": 143800
+			},
+			"text": " Does it only list out the components, which are already shown in the illustration?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,800",
+				"to": "00:02:28,760"
+			},
+			"offsets": {
+				"from": 143800,
+				"to": 148760
+			},
+			"text": " Let's read the words about C."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,760",
+				"to": "00:02:40,920"
+			},
+			"offsets": {
+				"from": 148760,
+				"to": 160920
+			},
+			"text": " C. Laser-assisted printers use lasers focused on an absorbing substrate to generate pressures"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,920",
+				"to": "00:02:49,000"
+			},
+			"offsets": {
+				"from": 160920,
+				"to": 169000
+			},
+			"text": " that propel cell-containing materials onto a collector substrate."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,000",
+				"to": "00:02:51,920"
+			},
+			"offsets": {
+				"from": 169000,
+				"to": 171920
+			},
+			"text": " Use 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,920",
+				"to": "00:02:59,040"
+			},
+			"offsets": {
+				"from": 171920,
+				"to": 179040
+			},
+			"text": " This texture part does not repeat what is shown in the illustration with words."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,040",
+				"to": "00:03:02,760"
+			},
+			"offsets": {
+				"from": 179040,
+				"to": 182760
+			},
+			"text": " It explains how the printer works."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,760",
+				"to": "00:03:12,120"
+			},
+			"offsets": {
+				"from": 182760,
+				"to": 192120
+			},
+			"text": " The lasers focus on the point, on the absorbing layer, and generates pressures."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,120",
+				"to": "00:03:20,960"
+			},
+			"offsets": {
+				"from": 192120,
+				"to": 200960
+			},
+			"text": " Then the pressures would push cells out, thus printing cells on the collector."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,960",
+				"to": "00:03:28,720"
+			},
+			"offsets": {
+				"from": 200960,
+				"to": 208720
+			},
+			"text": " So we can see that in our device description, we can use illustrations to show the physical"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,720",
+				"to": "00:03:38,560"
+			},
+			"offsets": {
+				"from": 208720,
+				"to": 218560
+			},
+			"text": " structure of the device with its components marked out and connections shown."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,560",
+				"to": "00:03:45,160"
+			},
+			"offsets": {
+				"from": 218560,
+				"to": 225160
+			},
+			"text": " We can also mark out some physical features like size and material."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,160",
+				"to": "00:03:53,720"
+			},
+			"offsets": {
+				"from": 225160,
+				"to": 233720
+			},
+			"text": " The accompanying text doesn't need to repeat what is clearly shown in the illustrations."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,720",
+				"to": "00:04:02,480"
+			},
+			"offsets": {
+				"from": 233720,
+				"to": 242480
+			},
+			"text": " This part can focus on what can not be shown in a drawing, like the function of each component"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,480",
+				"to": "00:04:06,960"
+			},
+			"offsets": {
+				"from": 242480,
+				"to": 246960
+			},
+			"text": " and the dynamic interaction between the components."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,960",
+				"to": "00:04:12,680"
+			},
+			"offsets": {
+				"from": 246960,
+				"to": 252680
+			},
+			"text": " Does this mean that this unit is not of much use?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,680",
+				"to": "00:04:15,280"
+			},
+			"offsets": {
+				"from": 252680,
+				"to": 255280
+			},
+			"text": " Not necessarily true."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,280",
+				"to": "00:04:23,320"
+			},
+			"offsets": {
+				"from": 255280,
+				"to": 263320
+			},
+			"text": " Sometimes, if we need to introduce a new device, even with the illustration, more detailed"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,320",
+				"to": "00:04:26,720"
+			},
+			"offsets": {
+				"from": 263320,
+				"to": 266720
+			},
+			"text": " texture description is needed."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,720",
+				"to": "00:04:31,320"
+			},
+			"offsets": {
+				"from": 266720,
+				"to": 271320
+			},
+			"text": " This paper is a typical example."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,320",
+				"to": "00:04:35,360"
+			},
+			"offsets": {
+				"from": 271320,
+				"to": 275360
+			},
+			"text": " We can see the components of this bioprinter."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,360",
+				"to": "00:04:39,480"
+			},
+			"offsets": {
+				"from": 275360,
+				"to": 279480
+			},
+			"text": " We can see how a component is constructed."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,480",
+				"to": "00:04:47,640"
+			},
+			"offsets": {
+				"from": 279480,
+				"to": 287640
+			},
+			"text": " The donor layer is composed of two layers, one on the top, one on the bottom."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,640",
+				"to": "00:04:50,320"
+			},
+			"offsets": {
+				"from": 287640,
+				"to": 290320
+			},
+			"text": " And here, how it works."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,320",
+				"to": "00:04:53,120"
+			},
+			"offsets": {
+				"from": 290320,
+				"to": 293120
+			},
+			"text": " Then evaluation."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,120",
+				"to": "00:05:03,440"
+			},
+			"offsets": {
+				"from": 293120,
+				"to": 303440
+			},
+			"text": " The advantage of this technology, it is possible to do something, and it is able to use different"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,440",
+				"to": "00:05:06,480"
+			},
+			"offsets": {
+				"from": 303440,
+				"to": 306480
+			},
+			"text": " kinds of bioink."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,480",
+				"to": "00:05:11,240"
+			},
+			"offsets": {
+				"from": 306480,
+				"to": 311240
+			},
+			"text": " Does this paragraph repeat the information presented by the illustration?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,240",
+				"to": "00:05:17,000"
+			},
+			"offsets": {
+				"from": 311240,
+				"to": 317000
+			},
+			"text": " Yes, but this is just the starting point of the description."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,000",
+				"to": "00:05:25,640"
+			},
+			"offsets": {
+				"from": 317000,
+				"to": 325640
+			},
+			"text": " Much more details are given to help the audience build up a more clear picture of the printer."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,640",
+				"to": "00:05:36,680"
+			},
+			"offsets": {
+				"from": 325640,
+				"to": 336680
+			},
+			"text": " How the donor layer is constructed, what materials can be used, how it works, and then an evaluation"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,680",
+				"to": "00:05:39,120"
+			},
+			"offsets": {
+				"from": 336680,
+				"to": 339120
+			},
+			"text": " is offered."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,120",
+				"to": "00:05:47,080"
+			},
+			"offsets": {
+				"from": 339120,
+				"to": 347080
+			},
+			"text": " All this information can never be displayed by an illustration."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,080",
+				"to": "00:05:54,520"
+			},
+			"offsets": {
+				"from": 347080,
+				"to": 354520
+			},
+			"text": " So when we describe a device, we should take advantage of different media."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,520",
+				"to": "00:06:02,000"
+			},
+			"offsets": {
+				"from": 354520,
+				"to": 362000
+			},
+			"text": " We can use a visual display, an illustration, or even a video to show the physical structures"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,000",
+				"to": "00:06:12,160"
+			},
+			"offsets": {
+				"from": 362000,
+				"to": 372160
+			},
+			"text": " and features, and we can use words to describe the function, the interactions, and the evaluations."
+		}
+	]
+}

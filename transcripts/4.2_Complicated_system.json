@@ -1,0 +1,835 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18640
+			},
+			"text": " When we describe a simple device, usually we answer these five questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,640",
+				"to": "00:00:25,640"
+			},
+			"offsets": {
+				"from": 18640,
+				"to": 25640
+			},
+			"text": " Let's try to use these five questions as a guide and see if we can describe a more"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,640",
+				"to": "00:00:28,440"
+			},
+			"offsets": {
+				"from": 25640,
+				"to": 28440
+			},
+			"text": " complicated system this way."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,440",
+				"to": "00:00:38,440"
+			},
+			"offsets": {
+				"from": 28440,
+				"to": 38440
+			},
+			"text": " Here is an example of a more complicated system - a special restaurant called Roller Coaster Restaurant."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,440",
+				"to": "00:00:41,440"
+			},
+			"offsets": {
+				"from": 38440,
+				"to": 41440
+			},
+			"text": " What is a Roller Coaster Restaurant?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:48,440"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 48440
+			},
+			"text": " Let's watch a promotion video first and get some idea about it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:57,440"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 57440
+			},
+			"text": " Hello, my name is Craig Seathouse and I'm the restaurant manager at the brand-new Roller Coaster Restaurant at the Orton Terrace Resort."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,440",
+				"to": "00:01:04,440"
+			},
+			"offsets": {
+				"from": 57440,
+				"to": 64440
+			},
+			"text": " The restaurant offers you a unique dining experience set below a vast Roller Coaster track."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,440",
+				"to": "00:01:09,440"
+			},
+			"offsets": {
+				"from": 64440,
+				"to": 69440
+			},
+			"text": " On arrival at the restaurant, you'll be greeted by one of our fantastic hosts."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,440",
+				"to": "00:01:13,440"
+			},
+			"offsets": {
+				"from": 69440,
+				"to": 73440
+			},
+			"text": " They will talk you through the full interactive experience."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,440",
+				"to": "00:01:19,440"
+			},
+			"offsets": {
+				"from": 73440,
+				"to": 79440
+			},
+			"text": " You order via brand-new tablet which gives you access to a premium menu."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,440",
+				"to": "00:01:26,440"
+			},
+			"offsets": {
+				"from": 79440,
+				"to": 86440
+			},
+			"text": " Then you will be able to watch as your food loops its way down our tracks direct to your table."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,440",
+				"to": "00:01:32,440"
+			},
+			"offsets": {
+				"from": 86440,
+				"to": 92440
+			},
+			"text": " So there is a rigorous process to the assembly so it's a little bit more detailed than perhaps in a normal restaurant."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,440",
+				"to": "00:01:40,440"
+			},
+			"offsets": {
+				"from": 92440,
+				"to": 100440
+			},
+			"text": " First, we cook the food and then there's a process where it needs to go into the stainless steel pot, into the dispatch area and then launch down our track."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,440",
+				"to": "00:01:55,440"
+			},
+			"offsets": {
+				"from": 105440,
+				"to": 115440
+			},
+			"text": " In the promotion video, the restaurant is introduced from the manager's perspective to customers in order to attract more business."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,440",
+				"to": "00:02:06,440"
+			},
+			"offsets": {
+				"from": 115440,
+				"to": 126440
+			},
+			"text": " What makes the restaurant impressive is its Roller Coaster tracks and the different dining experience."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,440",
+				"to": "00:02:16,440"
+			},
+			"offsets": {
+				"from": 126440,
+				"to": 136440
+			},
+			"text": " As the manager says, the restaurant offers a unique dining experience serving on a vast Roller Coaster track"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,440",
+				"to": "00:02:26,440"
+			},
+			"offsets": {
+				"from": 136440,
+				"to": 146440
+			},
+			"text": " and you order via a brand-new tablet which gives you access to a premium menu."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,440",
+				"to": "00:02:35,440"
+			},
+			"offsets": {
+				"from": 146440,
+				"to": 155440
+			},
+			"text": " Then you will be able to watch as your food loops its way down our tracks direct to your table."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,440",
+				"to": "00:02:43,440"
+			},
+			"offsets": {
+				"from": 155440,
+				"to": 163440
+			},
+			"text": " So we can see that it is a system behind that makes the restaurant unique."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,440",
+				"to": "00:02:54,440"
+			},
+			"offsets": {
+				"from": 163440,
+				"to": 174440
+			},
+			"text": " From a technical point of view, if we take the restaurant as a system or a mechanism, how can we describe it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,440",
+				"to": "00:02:57,440"
+			},
+			"offsets": {
+				"from": 174440,
+				"to": 177440
+			},
+			"text": " What is a Roller Coaster restaurant?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,440",
+				"to": "00:03:08,440"
+			},
+			"offsets": {
+				"from": 177440,
+				"to": 188440
+			},
+			"text": " From the perspective of technical design, the restaurant is a system which makes orders and delivers food."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,440",
+				"to": "00:03:19,440"
+			},
+			"offsets": {
+				"from": 188440,
+				"to": 199440
+			},
+			"text": " But the most distinctive feature or the selling point as we can see from this video is the track network."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,440",
+				"to": "00:03:27,440"
+			},
+			"offsets": {
+				"from": 199440,
+				"to": 207440
+			},
+			"text": " So we can highlight this feature in the definition and answer this first question."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,440",
+				"to": "00:03:39,440"
+			},
+			"offsets": {
+				"from": 207440,
+				"to": 219440
+			},
+			"text": " A Roller Coaster restaurant is a restaurant where food is delivered by way of Roller Coaster tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,440",
+				"to": "00:03:44,440"
+			},
+			"offsets": {
+				"from": 219440,
+				"to": 224440
+			},
+			"text": " Then the next question. How is it structured?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,440",
+				"to": "00:03:58,440"
+			},
+			"offsets": {
+				"from": 224440,
+				"to": 238440
+			},
+			"text": " Two systems are involved in the operation of this restaurant. The restaurant system consists of two parts, a food ordering system and a delivery system."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,440",
+				"to": "00:04:06,440"
+			},
+			"offsets": {
+				"from": 238440,
+				"to": 246440
+			},
+			"text": " Since each system is a complete one with many components that interacts with each other dynamically,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,440",
+				"to": "00:04:16,440"
+			},
+			"offsets": {
+				"from": 246440,
+				"to": 256440
+			},
+			"text": " we can answer these two questions together for each system and we can combine the two questions into one."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,440",
+				"to": "00:04:23,440"
+			},
+			"offsets": {
+				"from": 256440,
+				"to": 263440
+			},
+			"text": " What are the features and functions of each part?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,440",
+				"to": "00:04:36,440"
+			},
+			"offsets": {
+				"from": 263440,
+				"to": 276440
+			},
+			"text": " First, the ordering system. The video says you order via a brand new tablet which gives you access to a premium menu."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,440",
+				"to": "00:04:45,440"
+			},
+			"offsets": {
+				"from": 276440,
+				"to": 285440
+			},
+			"text": " Then you will be able to watch as your food loops its way down our tracks direct to your table."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,440",
+				"to": "00:04:56,440"
+			},
+			"offsets": {
+				"from": 285440,
+				"to": 296440
+			},
+			"text": " The ordering system is mostly a software thing. So we don't need to describe the physical features like size or texture."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,440",
+				"to": "00:05:00,440"
+			},
+			"offsets": {
+				"from": 296440,
+				"to": 300440
+			},
+			"text": " We can just focus on how it works."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,440",
+				"to": "00:05:10,440"
+			},
+			"offsets": {
+				"from": 300440,
+				"to": 310440
+			},
+			"text": " Have you noticed the word \"you\" in this video? A typical oral style which sounds very personal."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,440",
+				"to": "00:05:17,440"
+			},
+			"offsets": {
+				"from": 310440,
+				"to": 317440
+			},
+			"text": " In our report about the system, we need to be more formal like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,440",
+				"to": "00:05:25,440"
+			},
+			"offsets": {
+				"from": 317440,
+				"to": 325440
+			},
+			"text": " The ordering system is a computer network which connects the table and the kitchen."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,440",
+				"to": "00:05:32,440"
+			},
+			"offsets": {
+				"from": 325440,
+				"to": 332440
+			},
+			"text": " Customers browse the menu on a tablet and select the dishes."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,440",
+				"to": "00:05:38,440"
+			},
+			"offsets": {
+				"from": 332440,
+				"to": 338440
+			},
+			"text": " The orders are sent to the kitchen and set the chef's emotion."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,440",
+				"to": "00:05:45,440"
+			},
+			"offsets": {
+				"from": 338440,
+				"to": 345440
+			},
+			"text": " We use things as subjects. The ordering system, the orders."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,440",
+				"to": "00:05:55,440"
+			},
+			"offsets": {
+				"from": 345440,
+				"to": 355440
+			},
+			"text": " And here, customers do all the actions. Our description reads more objective."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,440",
+				"to": "00:06:04,440"
+			},
+			"offsets": {
+				"from": 355440,
+				"to": 364440
+			},
+			"text": " Unlike the ordering system, the delivery system is a mechanical one, a network of real tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:04,440",
+				"to": "00:06:09,440"
+			},
+			"offsets": {
+				"from": 364440,
+				"to": 369440
+			},
+			"text": " So there should be some words about the physical features."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,440",
+				"to": "00:06:14,440"
+			},
+			"offsets": {
+				"from": 369440,
+				"to": 374440
+			},
+			"text": " First, a definition for the delivery system as a whole."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,440",
+				"to": "00:06:20,440"
+			},
+			"offsets": {
+				"from": 374440,
+				"to": 380440
+			},
+			"text": " The delivery system is a network of real tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:20,440",
+				"to": "00:06:35,440"
+			},
+			"offsets": {
+				"from": 380440,
+				"to": 395440
+			},
+			"text": " As is shown in the illustration, the most distinctive feature of the system might be the shape of the tracks and how they connect the kitchen and the tables."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,440",
+				"to": "00:06:44,440"
+			},
+			"offsets": {
+				"from": 395440,
+				"to": 404440
+			},
+			"text": " Unlike the ordering system, the delivery system is a mechanical one, a network of real tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,440",
+				"to": "00:06:50,440"
+			},
+			"offsets": {
+				"from": 404440,
+				"to": 410440
+			},
+			"text": " So there should be some words about the physical features."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:50,440",
+				"to": "00:06:54,440"
+			},
+			"offsets": {
+				"from": 410440,
+				"to": 414440
+			},
+			"text": " First, a definition for the delivery system as a whole."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,440",
+				"to": "00:07:00,440"
+			},
+			"offsets": {
+				"from": 414440,
+				"to": 420440
+			},
+			"text": " The delivery system is a network of real tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,440",
+				"to": "00:07:08,440"
+			},
+			"offsets": {
+				"from": 420440,
+				"to": 428440
+			},
+			"text": " Then, some words about the feature, which connects each table to the kitchen above."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:08,440",
+				"to": "00:07:14,440"
+			},
+			"offsets": {
+				"from": 428440,
+				"to": 434440
+			},
+			"text": " Then, more information about how this system is structured."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,440",
+				"to": "00:07:24,440"
+			},
+			"offsets": {
+				"from": 434440,
+				"to": 444440
+			},
+			"text": " In a roller coaster restaurant, the kitchen is installed high above, right beneath the roof,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,440",
+				"to": "00:07:35,440"
+			},
+			"offsets": {
+				"from": 444440,
+				"to": 455440
+			},
+			"text": " so that the dishes can fly along the metal tracks then to the tables, propelled by gravity."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,440",
+				"to": "00:07:40,440"
+			},
+			"offsets": {
+				"from": 455440,
+				"to": 460440
+			},
+			"text": " And then, more details about how this system works."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:40,440",
+				"to": "00:07:48,440"
+			},
+			"offsets": {
+				"from": 460440,
+				"to": 468440
+			},
+			"text": " For a safe and smooth glide, the dishes are put into a specially designed pot."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,440",
+				"to": "00:07:57,440"
+			},
+			"offsets": {
+				"from": 468440,
+				"to": 477440
+			},
+			"text": " The metal tracks are curved into spirals so that the pot with the dish can slide down at a reasonable speed"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,440",
+				"to": "00:08:05,440"
+			},
+			"offsets": {
+				"from": 477440,
+				"to": 485440
+			},
+			"text": " and come to a slow stop on wheels snanted upwards at a table."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:05,440",
+				"to": "00:08:14,440"
+			},
+			"offsets": {
+				"from": 485440,
+				"to": 494440
+			},
+			"text": " So, to sum up, when we describe a complicated mechanism, we can use these questions as a guide."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,440",
+				"to": "00:08:21,440"
+			},
+			"offsets": {
+				"from": 494440,
+				"to": 501440
+			},
+			"text": " Let's put the answers together and we can have a description like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:21,440",
+				"to": "00:08:30,440"
+			},
+			"offsets": {
+				"from": 501440,
+				"to": 510440
+			},
+			"text": " A roller coaster restaurant is a restaurant where food is delivered by way of roller coaster tracks."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:30,440",
+				"to": "00:08:38,440"
+			},
+			"offsets": {
+				"from": 510440,
+				"to": 518440
+			},
+			"text": " The restaurant consists of two parts, a food ordering system and a delivery system."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,440",
+				"to": "00:08:45,440"
+			},
+			"offsets": {
+				"from": 518440,
+				"to": 525440
+			},
+			"text": " The ordering system is a computer network, which connects the tables and the kitchen."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,440",
+				"to": "00:08:51,440"
+			},
+			"offsets": {
+				"from": 525440,
+				"to": 531440
+			},
+			"text": " Customers browse the menu on the tablet and select the dishes."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:51,440",
+				"to": "00:08:57,440"
+			},
+			"offsets": {
+				"from": 531440,
+				"to": 537440
+			},
+			"text": " The orders are sent to the kitchen and set the chef's emotion."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:57,440",
+				"to": "00:09:05,440"
+			},
+			"offsets": {
+				"from": 537440,
+				"to": 545440
+			},
+			"text": " The delivery system is a network of real tracks, which connects each table to the kitchen above."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:05,440",
+				"to": "00:09:22,440"
+			},
+			"offsets": {
+				"from": 545440,
+				"to": 562440
+			},
+			"text": " In the roller coaster restaurant, the kitchen is installed high above, right beneath the roof, so that the dishes can slide down the metal tracks down to a table, propelled by gravity."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:22,440",
+				"to": "00:09:29,440"
+			},
+			"offsets": {
+				"from": 562440,
+				"to": 569440
+			},
+			"text": " For a safe and smooth glide, the dishes are put into a specially designed pot."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:29,440",
+				"to": "00:09:44,440"
+			},
+			"offsets": {
+				"from": 569440,
+				"to": 584440
+			},
+			"text": " The metal tracks are curved into spirals so that a pot with a dish can slide down at a reasonable speed and come to a slow stop on wheels snanted upwards at a table."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:44,440",
+				"to": "00:09:55,440"
+			},
+			"offsets": {
+				"from": 584440,
+				"to": 595440
+			},
+			"text": " Is this a complete report? Probably not, because a technical report usually has two more questions to answer."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:55,440",
+				"to": "00:10:00,440"
+			},
+			"offsets": {
+				"from": 595440,
+				"to": 600440
+			},
+			"text": " Why is it needed and how is it evaluated?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:00,440",
+				"to": "00:10:13,440"
+			},
+			"offsets": {
+				"from": 600440,
+				"to": 613440
+			},
+			"text": " Your answers to these two questions serve as an introduction and ending to this description, and turn it into a complete report."
+		}
+	]
+}

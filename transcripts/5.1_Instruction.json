@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18360
+			},
+			"text": " A process is a series of steps carried out in a definite order."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,360",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 18360,
+				"to": 25160
+			},
+			"text": " Our most familiar process explanation might be the how-to instructions."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,160",
+				"to": "00:00:33,160"
+			},
+			"offsets": {
+				"from": 25160,
+				"to": 33160
+			},
+			"text": " For example, here we have instructions on how to hand wash with soap and water."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,160",
+				"to": "00:00:37,280"
+			},
+			"offsets": {
+				"from": 33160,
+				"to": 37280
+			},
+			"text": " This video shows a process step by step."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,280",
+				"to": "00:00:49,280"
+			},
+			"offsets": {
+				"from": 37280,
+				"to": 49280
+			},
+			"text": " Let's watch the video and find out what we should do."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,280",
+				"to": "00:00:52,720"
+			},
+			"offsets": {
+				"from": 49280,
+				"to": 52720
+			},
+			"text": " Hand washing should take you about one minute."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,720",
+				"to": "00:00:58,040"
+			},
+			"offsets": {
+				"from": 52720,
+				"to": 58040
+			},
+			"text": " Choose a timer or count from 1 to 10 in each of the following steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,040",
+				"to": "00:01:03,280"
+			},
+			"offsets": {
+				"from": 58040,
+				"to": 63280
+			},
+			"text": " Wet hands with water and apply enough soap to cover all surfaces of the hands."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,280",
+				"to": "00:01:08,440"
+			},
+			"offsets": {
+				"from": 63280,
+				"to": 68440
+			},
+			"text": " Let the water run smoothly to avoid touching the tap later on."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,440",
+				"to": "00:01:14,320"
+			},
+			"offsets": {
+				"from": 68440,
+				"to": 74320
+			},
+			"text": " Rub hands palm to palm to obtain a good quantity of foam, then rub right palm over the back"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,320",
+				"to": "00:01:19,200"
+			},
+			"offsets": {
+				"from": 74320,
+				"to": 79200
+			},
+			"text": " of left hand with interlaced fingers and vice versa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,200",
+				"to": "00:01:24,560"
+			},
+			"offsets": {
+				"from": 79200,
+				"to": 84560
+			},
+			"text": " Rub again palm to palm with fingers interlaced."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,560",
+				"to": "00:01:29,840"
+			},
+			"offsets": {
+				"from": 84560,
+				"to": 89840
+			},
+			"text": " Rub the back of your fingers to opposing palms with fingers interlocked, repeating this action"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,840",
+				"to": "00:01:32,720"
+			},
+			"offsets": {
+				"from": 89840,
+				"to": 92720
+			},
+			"text": " for each hand."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,720",
+				"to": "00:01:39,560"
+			},
+			"offsets": {
+				"from": 92720,
+				"to": 99560
+			},
+			"text": " Rub rotationally left thumb clasped in right palm and vice versa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,560",
+				"to": "00:01:44,560"
+			},
+			"offsets": {
+				"from": 99560,
+				"to": 104560
+			},
+			"text": " To clean the tips of the fingers, rub rotationally backwards and forwards with clasped fingers"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,560",
+				"to": "00:01:47,720"
+			},
+			"offsets": {
+				"from": 104560,
+				"to": 107720
+			},
+			"text": " of right hand in left palm and vice versa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,720",
+				"to": "00:01:53,800"
+			},
+			"offsets": {
+				"from": 107720,
+				"to": 113800
+			},
+			"text": " Rinse hands thoroughly with running water."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,800",
+				"to": "00:01:57,600"
+			},
+			"offsets": {
+				"from": 113800,
+				"to": 117600
+			},
+			"text": " Dry hands thoroughly with a single use towel."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,600",
+				"to": "00:02:01,800"
+			},
+			"offsets": {
+				"from": 117600,
+				"to": 121800
+			},
+			"text": " If the tap is not elbow operated, use this towel to turn off the tap without touching"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,800",
+				"to": "00:02:03,400"
+			},
+			"offsets": {
+				"from": 121800,
+				"to": 123400
+			},
+			"text": " it directly."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,400",
+				"to": "00:02:11,360"
+			},
+			"offsets": {
+				"from": 123400,
+				"to": 131360
+			},
+			"text": " Your hands are now clean and safe."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,360",
+				"to": "00:02:19,440"
+			},
+			"offsets": {
+				"from": 131360,
+				"to": 139440
+			},
+			"text": " Hearing the blanks with the words you hear from the video, quite easy, isn't it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,440",
+				"to": "00:02:27,760"
+			},
+			"offsets": {
+				"from": 139440,
+				"to": 147760
+			},
+			"text": " Use, can't, wet, apply, let, rub, rinse, dry and use."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,760",
+				"to": "00:02:29,600"
+			},
+			"offsets": {
+				"from": 147760,
+				"to": 149600
+			},
+			"text": " What do they have in common?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,600",
+				"to": "00:02:39,160"
+			},
+			"offsets": {
+				"from": 149600,
+				"to": 159160
+			},
+			"text": " Yes, they are all verbs, and they all introduce an imperative sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,160",
+				"to": "00:02:47,200"
+			},
+			"offsets": {
+				"from": 159160,
+				"to": 167200
+			},
+			"text": " Imperative sentences are widely used in process explanation, especially in instructions."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,200",
+				"to": "00:02:55,360"
+			},
+			"offsets": {
+				"from": 167200,
+				"to": 175360
+			},
+			"text": " This sentence structure puts the emphasis on the verb in the beginning of the sentence"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,360",
+				"to": "00:02:59,600"
+			},
+			"offsets": {
+				"from": 175360,
+				"to": 179600
+			},
+			"text": " and clearly shows the actions to take."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,600",
+				"to": "00:03:09,480"
+			},
+			"offsets": {
+				"from": 179600,
+				"to": 189480
+			},
+			"text": " Or, we might say, an imperative sentence shows the actions we expect our audience to take."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,480",
+				"to": "00:03:16,440"
+			},
+			"offsets": {
+				"from": 189480,
+				"to": 196440
+			},
+			"text": " From this typical example, we can see that when we try to direct how to do something"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,440",
+				"to": "00:03:25,800"
+			},
+			"offsets": {
+				"from": 196440,
+				"to": 205800
+			},
+			"text": " step by step, that is, when we try to explain a process and the instruction, imperative sentences,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,800",
+				"to": "00:03:32,880"
+			},
+			"offsets": {
+				"from": 205800,
+				"to": 212880
+			},
+			"text": " that is, do something, is the most commonly used language structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,880",
+				"to": "00:03:39,680"
+			},
+			"offsets": {
+				"from": 212880,
+				"to": 219680
+			},
+			"text": " We imagine that we are talking directly to the audience, and we expect the audience to"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,680",
+				"to": "00:03:43,760"
+			},
+			"offsets": {
+				"from": 219680,
+				"to": 223760
+			},
+			"text": " follow us, to repeat the actions."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,760",
+				"to": "00:03:52,320"
+			},
+			"offsets": {
+				"from": 223760,
+				"to": 232320
+			},
+			"text": " We provide specific and detailed directions, so the whole process can be completed step"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,320",
+				"to": "00:03:53,320"
+			},
+			"offsets": {
+				"from": 232320,
+				"to": 233320
+			},
+			"text": " by step."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,320",
+				"to": "00:03:58,560"
+			},
+			"offsets": {
+				"from": 233320,
+				"to": 238560
+			},
+			"text": " Where do we often see this kind of instruction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,560",
+				"to": "00:04:03,000"
+			},
+			"offsets": {
+				"from": 238560,
+				"to": 243000
+			},
+			"text": " In how-to texts and videos, and user manuals."
+		}
+	]
+}

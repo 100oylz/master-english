@@ -1,0 +1,648 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:16,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 16040
+			},
+			"text": " In our study on the data commentary part in Hynan and Jiang's famous paper, have you"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,040",
+				"to": "00:00:21,760"
+			},
+			"offsets": {
+				"from": 16040,
+				"to": 21760
+			},
+			"text": " noticed the two sentences about the first-person pronouns?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,760",
+				"to": "00:00:27,820"
+			},
+			"offsets": {
+				"from": 21760,
+				"to": 27820
+			},
+			"text": " The first one is in the interpretation of table four."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,820",
+				"to": "00:00:35,380"
+			},
+			"offsets": {
+				"from": 27820,
+				"to": 35380
+			},
+			"text": " First-person fill in applied linguistics and rows in the other disciplines."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,380",
+				"to": "00:00:40,280"
+			},
+			"offsets": {
+				"from": 35380,
+				"to": 40280
+			},
+			"text": " The second sentence is from the detailed commentary."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,280",
+				"to": "00:00:48,440"
+			},
+			"offsets": {
+				"from": 40280,
+				"to": 48440
+			},
+			"text": " First-person pronouns account for much of the increase in informal features with 45"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:53,080"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 53080
+			},
+			"text": " overall growth during the period."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:57,840"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 57840
+			},
+			"text": " Have you noticed the tenses used for these two sentences?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,840",
+				"to": "00:01:03,340"
+			},
+			"offsets": {
+				"from": 57840,
+				"to": 63340
+			},
+			"text": " Fill, rows, and here, account."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,340",
+				"to": "00:01:06,340"
+			},
+			"offsets": {
+				"from": 63340,
+				"to": 66340
+			},
+			"text": " Why do they have different tenses?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,340",
+				"to": "00:01:11,100"
+			},
+			"offsets": {
+				"from": 66340,
+				"to": 71100
+			},
+			"text": " The first sentence is about what happened in the past."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,100",
+				"to": "00:01:20,360"
+			},
+			"offsets": {
+				"from": 71100,
+				"to": 80360
+			},
+			"text": " This study collected journal papers in four disciplines, published in the year 1965, 1985,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,360",
+				"to": "00:01:22,860"
+			},
+			"offsets": {
+				"from": 80360,
+				"to": 82860
+			},
+			"text": " and 2015."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,860",
+				"to": "00:01:32,060"
+			},
+			"offsets": {
+				"from": 82860,
+				"to": 92060
+			},
+			"text": " This sentence describes the changes shown in those papers published in those years."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,060",
+				"to": "00:01:36,860"
+			},
+			"offsets": {
+				"from": 92060,
+				"to": 96860
+			},
+			"text": " There were more uses, there were less uses."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,860",
+				"to": "00:01:43,500"
+			},
+			"offsets": {
+				"from": 96860,
+				"to": 103500
+			},
+			"text": " Something happened in the past, so past tense is used."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,500",
+				"to": "00:01:47,300"
+			},
+			"offsets": {
+				"from": 103500,
+				"to": 107300
+			},
+			"text": " The second sentence is quite different."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,300",
+				"to": "00:01:55,920"
+			},
+			"offsets": {
+				"from": 107300,
+				"to": 115920
+			},
+			"text": " Whenever you turn on the paper and check the numbers, you can see the data collected."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,920",
+				"to": "00:02:06,100"
+			},
+			"offsets": {
+				"from": 115920,
+				"to": 126100
+			},
+			"text": " And if you do the calculation, you can always have this 45% contributed by first-person pronouns."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,100",
+				"to": "00:02:13,980"
+			},
+			"offsets": {
+				"from": 126100,
+				"to": 133980
+			},
+			"text": " This is something generally true, no matter in the past or present or future."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,980",
+				"to": "00:02:20,500"
+			},
+			"offsets": {
+				"from": 133980,
+				"to": 140500
+			},
+			"text": " These two sentences show the meanings of different tenses in English."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,500",
+				"to": "00:02:29,500"
+			},
+			"offsets": {
+				"from": 140500,
+				"to": 149500
+			},
+			"text": " Past tense, here, past simple, implies that this something happened in the past."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,500",
+				"to": "00:02:39,580"
+			},
+			"offsets": {
+				"from": 149500,
+				"to": 159580
+			},
+			"text": " We don't know if it happened again, but it did happen at least once in the past."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,580",
+				"to": "00:02:46,260"
+			},
+			"offsets": {
+				"from": 159580,
+				"to": 166260
+			},
+			"text": " On the contrary, present simple means that something happens regularly."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,260",
+				"to": "00:02:55,460"
+			},
+			"offsets": {
+				"from": 166260,
+				"to": 175460
+			},
+			"text": " It happened in the past, it happens now, and it might happen in the future."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,460",
+				"to": "00:03:02,660"
+			},
+			"offsets": {
+				"from": 175460,
+				"to": 182660
+			},
+			"text": " Both present simple and past simple are commonly used in data reporting."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,660",
+				"to": "00:03:08,220"
+			},
+			"offsets": {
+				"from": 182660,
+				"to": 188220
+			},
+			"text": " Past tense is widely used to report the findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,220",
+				"to": "00:03:15,180"
+			},
+			"offsets": {
+				"from": 188220,
+				"to": 195180
+			},
+			"text": " That is observed directly, especially in experiment reports."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,180",
+				"to": "00:03:22,980"
+			},
+			"offsets": {
+				"from": 195180,
+				"to": 202980
+			},
+			"text": " For example, this is the direct observation of the data, a result the authors got directly"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,980",
+				"to": "00:03:25,940"
+			},
+			"offsets": {
+				"from": 202980,
+				"to": 205940
+			},
+			"text": " from the data observed."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,940",
+				"to": "00:03:29,180"
+			},
+			"offsets": {
+				"from": 205940,
+				"to": 209180
+			},
+			"text": " And here is another example."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,180",
+				"to": "00:03:37,860"
+			},
+			"offsets": {
+				"from": 209180,
+				"to": 217860
+			},
+			"text": " Results showed, vowel violation invoked, no such effort was found."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,860",
+				"to": "00:03:45,860"
+			},
+			"offsets": {
+				"from": 217860,
+				"to": 225860
+			},
+			"text": " These past tense here indicates that these words are about specific experiment."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,860",
+				"to": "00:03:54,980"
+			},
+			"offsets": {
+				"from": 225860,
+				"to": 234980
+			},
+			"text": " And this is the objective description of what we found in this specific experiment we did."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,980",
+				"to": "00:04:03,220"
+			},
+			"offsets": {
+				"from": 234980,
+				"to": 243220
+			},
+			"text": " When the authors chose to say result showed that, instead of result showed that, they"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,220",
+				"to": "00:04:10,660"
+			},
+			"offsets": {
+				"from": 243220,
+				"to": 250660
+			},
+			"text": " showed their cautious attitude towards their interpretation, because they didn't report"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,660",
+				"to": "00:04:18,180"
+			},
+			"offsets": {
+				"from": 250660,
+				"to": 258180
+			},
+			"text": " it as something that is generally true in the past and present and the future."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,180",
+				"to": "00:04:24,580"
+			},
+			"offsets": {
+				"from": 258180,
+				"to": 264580
+			},
+			"text": " They just reported what they observed at that time."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,580",
+				"to": "00:04:32,380"
+			},
+			"offsets": {
+				"from": 264580,
+				"to": 272380
+			},
+			"text": " Present simple is often used to talk about the general truth, like table 1 shows as a"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,380",
+				"to": "00:04:41,580"
+			},
+			"offsets": {
+				"from": 272380,
+				"to": 281580
+			},
+			"text": " figure 2 indicates, because the figures and tables are always there whenever we take out"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,580",
+				"to": "00:04:43,780"
+			},
+			"offsets": {
+				"from": 281580,
+				"to": 283780
+			},
+			"text": " the paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,780",
+				"to": "00:04:50,660"
+			},
+			"offsets": {
+				"from": 283780,
+				"to": 290660
+			},
+			"text": " Present simple is also often used for our interpretations, especially when we explain"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,660",
+				"to": "00:04:54,100"
+			},
+			"offsets": {
+				"from": 290660,
+				"to": 294100
+			},
+			"text": " the significance of the results."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,100",
+				"to": "00:05:01,340"
+			},
+			"offsets": {
+				"from": 294100,
+				"to": 301340
+			},
+			"text": " We read this sentence just now, and we can find more sentences like this in the same"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,340",
+				"to": "00:05:04,180"
+			},
+			"offsets": {
+				"from": 301340,
+				"to": 304180
+			},
+			"text": " section from this paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,180",
+				"to": "00:05:10,980"
+			},
+			"offsets": {
+				"from": 304180,
+				"to": 310980
+			},
+			"text": " Suggests is more pronounced, seems."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,980",
+				"to": "00:05:18,220"
+			},
+			"offsets": {
+				"from": 310980,
+				"to": 318220
+			},
+			"text": " This present tense also implies that the authors believe that though this research was done"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,220",
+				"to": "00:05:29,460"
+			},
+			"offsets": {
+				"from": 318220,
+				"to": 329460
+			},
+			"text": " in the past, the finding is still true at present, and probably will be true in the future."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,460",
+				"to": "00:05:36,780"
+			},
+			"offsets": {
+				"from": 329460,
+				"to": 336780
+			},
+			"text": " We may also combine the two tenses in one sentence in our report."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,780",
+				"to": "00:05:44,340"
+			},
+			"offsets": {
+				"from": 336780,
+				"to": 344340
+			},
+			"text": " We use past tense to report the direct finding and present tense to offer our interpretation,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,340",
+				"to": "00:05:46,260"
+			},
+			"offsets": {
+				"from": 344340,
+				"to": 346260
+			},
+			"text": " like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:46,260",
+				"to": "00:05:54,980"
+			},
+			"offsets": {
+				"from": 346260,
+				"to": 354980
+			},
+			"text": " Because no enzymatic activity was detected in the absence of magnesium, our results indicate"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,980",
+				"to": "00:06:02,340"
+			},
+			"offsets": {
+				"from": 354980,
+				"to": 362340
+			},
+			"text": " that magnesium is absolutely required."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,340",
+				"to": "00:06:11,860"
+			},
+			"offsets": {
+				"from": 362340,
+				"to": 371860
+			},
+			"text": " So to sum up, when reporting data, usually past simple is used to report the direct observations,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:11,860",
+				"to": "00:06:15,620"
+			},
+			"offsets": {
+				"from": 371860,
+				"to": 375620
+			},
+			"text": " especially the result of the experiment."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,620",
+				"to": "00:06:27,500"
+			},
+			"offsets": {
+				"from": 375620,
+				"to": 387500
+			},
+			"text": " And present simple is used to interpret the findings."
+		}
+	]
+}

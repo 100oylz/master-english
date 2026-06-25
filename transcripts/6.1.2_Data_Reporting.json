@@ -1,0 +1,1044 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:18,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 18200
+			},
+			"text": " We often use tables and figures to present data, but the table or figure alone cannot"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,200",
+				"to": "00:00:21,600"
+			},
+			"offsets": {
+				"from": 18200,
+				"to": 21600
+			},
+			"text": " make a complete data report."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,600",
+				"to": "00:00:29,480"
+			},
+			"offsets": {
+				"from": 21600,
+				"to": 29480
+			},
+			"text": " We can't expect our audience to interpret tables or the figures themselves."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,480",
+				"to": "00:00:38,560"
+			},
+			"offsets": {
+				"from": 29480,
+				"to": 38560
+			},
+			"text": " Your summaries and explanations are also needed to communicate information to our audience."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,560",
+				"to": "00:00:44,560"
+			},
+			"offsets": {
+				"from": 38560,
+				"to": 44560
+			},
+			"text": " That is, we need to report data with words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,560",
+				"to": "00:00:47,640"
+			},
+			"offsets": {
+				"from": 44560,
+				"to": 47640
+			},
+			"text": " How do we report data with words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,640",
+				"to": "00:00:55,280"
+			},
+			"offsets": {
+				"from": 47640,
+				"to": 55280
+			},
+			"text": " If we just want to cite something from a study to support our claim, we only need a sentence"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,280",
+				"to": "00:00:57,160"
+			},
+			"offsets": {
+				"from": 55280,
+				"to": 57160
+			},
+			"text": " or two."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,160",
+				"to": "00:01:00,040"
+			},
+			"offsets": {
+				"from": 57160,
+				"to": 60040
+			},
+			"text": " Here is an example."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,040",
+				"to": "00:01:05,520"
+			},
+			"offsets": {
+				"from": 60040,
+				"to": 65520
+			},
+			"text": " According to this survey, this is the source of data."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,520",
+				"to": "00:01:08,200"
+			},
+			"offsets": {
+				"from": 65520,
+				"to": 68200
+			},
+			"text": " 54%."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,200",
+				"to": "00:01:14,360"
+			},
+			"offsets": {
+				"from": 68200,
+				"to": 74360
+			},
+			"text": " This percentage is the data we want our audience to notice."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,360",
+				"to": "00:01:18,360"
+			},
+			"offsets": {
+				"from": 74360,
+				"to": 78360
+			},
+			"text": " Here, we have another percentage to report."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,360",
+				"to": "00:01:21,320"
+			},
+			"offsets": {
+				"from": 78360,
+				"to": 81320
+			},
+			"text": " Then, another survey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,320",
+				"to": "00:01:25,760"
+			},
+			"offsets": {
+				"from": 81320,
+				"to": 85760
+			},
+			"text": " This is the source, this is the percentage."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,760",
+				"to": "00:01:33,840"
+			},
+			"offsets": {
+				"from": 85760,
+				"to": 93840
+			},
+			"text": " This sample paragraph shows how we cite data from studies to support our claim."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,840",
+				"to": "00:01:42,600"
+			},
+			"offsets": {
+				"from": 93840,
+				"to": 102600
+			},
+			"text": " We give out the source of data, and then the specific data would like our audience to notice."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,600",
+				"to": "00:01:49,760"
+			},
+			"offsets": {
+				"from": 102600,
+				"to": 109760
+			},
+			"text": " Our data report in words usually interacts with tables and figures."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,760",
+				"to": "00:01:52,480"
+			},
+			"offsets": {
+				"from": 109760,
+				"to": 112480
+			},
+			"text": " Let's look at this example."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,480",
+				"to": "00:02:00,480"
+			},
+			"offsets": {
+				"from": 112480,
+				"to": 120480
+			},
+			"text": " In 2013, 30% of instructors said they had taught an online course."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,480",
+				"to": "00:02:09,320"
+			},
+			"offsets": {
+				"from": 120480,
+				"to": 129320
+			},
+			"text": " In this year's survey, 42% reported that they had taught a fully online course for credit"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,320",
+				"to": "00:02:13,960"
+			},
+			"offsets": {
+				"from": 129320,
+				"to": 133960
+			},
+			"text": " up from 39 in 2016."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,960",
+				"to": "00:02:17,760"
+			},
+			"offsets": {
+				"from": 133960,
+				"to": 137760
+			},
+			"text": " As seen in the graphic below."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,760",
+				"to": "00:02:26,400"
+			},
+			"offsets": {
+				"from": 137760,
+				"to": 146400
+			},
+			"text": " In this figure, we can see a lot of data, but the paragraph only mentions 3 percentages."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,400",
+				"to": "00:02:33,280"
+			},
+			"offsets": {
+				"from": 146400,
+				"to": 153280
+			},
+			"text": " Why didn't the authors mention all the numbers marked out in the chart?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,280",
+				"to": "00:02:42,720"
+			},
+			"offsets": {
+				"from": 153280,
+				"to": 162720
+			},
+			"text": " Well, if a table or figure presents a whole picture of all the relevant data, the function"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,720",
+				"to": "00:02:50,640"
+			},
+			"offsets": {
+				"from": 162720,
+				"to": 170640
+			},
+			"text": " of words is to highlight the data we want our audience to pay attention to."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,640",
+				"to": "00:02:59,280"
+			},
+			"offsets": {
+				"from": 170640,
+				"to": 179280
+			},
+			"text": " In this example, the three highlighted percentages show an obvious increase."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,280",
+				"to": "00:03:06,880"
+			},
+			"offsets": {
+				"from": 179280,
+				"to": 186880
+			},
+			"text": " This example doesn't mention the source of data, but it gives out the location of data"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,880",
+				"to": "00:03:10,200"
+			},
+			"offsets": {
+				"from": 186880,
+				"to": 190200
+			},
+			"text": " in the graphic below."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,200",
+				"to": "00:03:16,200"
+			},
+			"offsets": {
+				"from": 190200,
+				"to": 196200
+			},
+			"text": " If the audience wants to know more about the data, this is where to go."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,200",
+				"to": "00:03:19,640"
+			},
+			"offsets": {
+				"from": 196200,
+				"to": 199640
+			},
+			"text": " Let's study another example."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,640",
+				"to": "00:03:23,500"
+			},
+			"offsets": {
+				"from": 199640,
+				"to": 203500
+			},
+			"text": " In this example, we can see a figure."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,500",
+				"to": "00:03:30,120"
+			},
+			"offsets": {
+				"from": 203500,
+				"to": 210120
+			},
+			"text": " We can find the source of data, but do we have data reported in words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,120",
+				"to": "00:03:35,280"
+			},
+			"offsets": {
+				"from": 210120,
+				"to": 215280
+			},
+			"text": " Let's read it together."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,280",
+				"to": "00:03:42,800"
+			},
+			"offsets": {
+				"from": 215280,
+				"to": 222800
+			},
+			"text": " David Deming of Harvard University has shown that the labor market is already rewarding"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,800",
+				"to": "00:03:48,760"
+			},
+			"offsets": {
+				"from": 222800,
+				"to": 228760
+			},
+			"text": " people in occupations that require social skills."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,760",
+				"to": "00:03:58,320"
+			},
+			"offsets": {
+				"from": 228760,
+				"to": 238320
+			},
+			"text": " Since 1980, growth in employment and pay has been fastest in professions across the income"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,320",
+				"to": "00:04:05,200"
+			},
+			"offsets": {
+				"from": 238320,
+				"to": 245200
+			},
+			"text": " scale that put a high premium on social skills."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,200",
+				"to": "00:04:13,160"
+			},
+			"offsets": {
+				"from": 245200,
+				"to": 253160
+			},
+			"text": " We can't see any numbers mentioned, but here, a trend is identified."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,160",
+				"to": "00:04:15,520"
+			},
+			"offsets": {
+				"from": 253160,
+				"to": 255520
+			},
+			"text": " Why do we need to report data?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,520",
+				"to": "00:04:22,000"
+			},
+			"offsets": {
+				"from": 255520,
+				"to": 262000
+			},
+			"text": " Usually, we don't talk about data just for the sake of data itself."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,000",
+				"to": "00:04:29,360"
+			},
+			"offsets": {
+				"from": 262000,
+				"to": 269360
+			},
+			"text": " We talk about data because we'd like to share the findings of our analysis."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,360",
+				"to": "00:04:34,520"
+			},
+			"offsets": {
+				"from": 269360,
+				"to": 274520
+			},
+			"text": " A trend, a pattern, an implication."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,520",
+				"to": "00:04:41,880"
+			},
+			"offsets": {
+				"from": 274520,
+				"to": 281880
+			},
+			"text": " This example also shows where to get the detailed data information."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,880",
+				"to": "00:04:49,440"
+			},
+			"offsets": {
+				"from": 281880,
+				"to": 289440
+			},
+			"text": " From three examples, we can see that when we cite data from a study, only a sentence"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,440",
+				"to": "00:04:52,040"
+			},
+			"offsets": {
+				"from": 289440,
+				"to": 292040
+			},
+			"text": " or two would be enough."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,040",
+				"to": "00:05:00,840"
+			},
+			"offsets": {
+				"from": 292040,
+				"to": 300840
+			},
+			"text": " Usually, we need to give out the source of data, the data we want our audience to notice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,840",
+				"to": "00:05:04,520"
+			},
+			"offsets": {
+				"from": 300840,
+				"to": 304520
+			},
+			"text": " and the interpretation of the data."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,520",
+				"to": "00:05:09,920"
+			},
+			"offsets": {
+				"from": 304520,
+				"to": 309920
+			},
+			"text": " Then, how do we report data in our own study?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,920",
+				"to": "00:05:16,160"
+			},
+			"offsets": {
+				"from": 309920,
+				"to": 316160
+			},
+			"text": " When we need to report data for our own study, there would be much more data."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,160",
+				"to": "00:05:19,400"
+			},
+			"offsets": {
+				"from": 316160,
+				"to": 319400
+			},
+			"text": " Then, what should we do?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,400",
+				"to": "00:05:28,880"
+			},
+			"offsets": {
+				"from": 319400,
+				"to": 328880
+			},
+			"text": " Swills and FIG proposes a data commentary method, which combines a table or a figure"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,880",
+				"to": "00:05:32,400"
+			},
+			"offsets": {
+				"from": 328880,
+				"to": 332400
+			},
+			"text": " with text explanation."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,400",
+				"to": "00:05:41,200"
+			},
+			"offsets": {
+				"from": 332400,
+				"to": 341200
+			},
+			"text": " In the chapter entitled \"Data Commentary\", Swills and FIG give some examples about how"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,200",
+				"to": "00:05:44,560"
+			},
+			"offsets": {
+				"from": 341200,
+				"to": 344560
+			},
+			"text": " to report data with a table."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,560",
+				"to": "00:05:49,600"
+			},
+			"offsets": {
+				"from": 344560,
+				"to": 349600
+			},
+			"text": " Let's read the example in detail."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,600",
+				"to": "00:05:57,720"
+			},
+			"offsets": {
+				"from": 349600,
+				"to": 357720
+			},
+			"text": " According to Swills and FIG, a data commentary usually starts with a sentence, which contains"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,720",
+				"to": "00:06:04,320"
+			},
+			"offsets": {
+				"from": 357720,
+				"to": 364320
+			},
+			"text": " a location element, and a brief summary of the visual display."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:04,320",
+				"to": "00:06:13,440"
+			},
+			"offsets": {
+				"from": 364320,
+				"to": 373440
+			},
+			"text": " This summary sentence is followed by an important finding of the data analysis, the most common"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,440",
+				"to": "00:06:16,720"
+			},
+			"offsets": {
+				"from": 373440,
+				"to": 376720
+			},
+			"text": " online misbehavior."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:16,720",
+				"to": "00:06:25,080"
+			},
+			"offsets": {
+				"from": 376720,
+				"to": 385080
+			},
+			"text": " A highlighting statement, as can be seen, connects the comment with the table."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,080",
+				"to": "00:06:34,800"
+			},
+			"offsets": {
+				"from": 385080,
+				"to": 394800
+			},
+			"text": " The detail of the data, just over 3 out of 4 students, supports this highlighted message."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:34,800",
+				"to": "00:06:40,520"
+			},
+			"offsets": {
+				"from": 394800,
+				"to": 400520
+			},
+			"text": " Then the author's interpretation of this piece of data is offered."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,520",
+				"to": "00:06:48,720"
+			},
+			"offsets": {
+				"from": 400520,
+				"to": 408720
+			},
+			"text": " This very high percentage of misbehavior is especially alarming."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,720",
+				"to": "00:06:57,000"
+			},
+			"offsets": {
+				"from": 408720,
+				"to": 417000
+			},
+			"text": " This implication is followed by an attempted explanation since more findings are found"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,000",
+				"to": "00:06:59,800"
+			},
+			"offsets": {
+				"from": 417000,
+				"to": 419800
+			},
+			"text": " based on this table."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:59,800",
+				"to": "00:07:11,520"
+			},
+			"offsets": {
+				"from": 419800,
+				"to": 431520
+			},
+			"text": " Another notable result is that the least frequently reported misbehavior were then the interpretation."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,520",
+				"to": "00:07:20,720"
+			},
+			"offsets": {
+				"from": 431520,
+				"to": 440720
+			},
+			"text": " A pattern is recognized, and a guess of the reason, and here in the end, a prediction."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,720",
+				"to": "00:07:28,720"
+			},
+			"offsets": {
+				"from": 440720,
+				"to": 448720
+			},
+			"text": " As we can see from the example, data reporting is usually a combination of visual displays"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,720",
+				"to": "00:07:31,440"
+			},
+			"offsets": {
+				"from": 448720,
+				"to": 451440
+			},
+			"text": " and text messages."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:31,440",
+				"to": "00:07:37,200"
+			},
+			"offsets": {
+				"from": 451440,
+				"to": 457200
+			},
+			"text": " For the text part, usually these are the major elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:37,200",
+				"to": "00:07:42,080"
+			},
+			"offsets": {
+				"from": 457200,
+				"to": 462080
+			},
+			"text": " 1. Location of the visual display concerned."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:42,080",
+				"to": "00:07:49,880"
+			},
+			"offsets": {
+				"from": 462080,
+				"to": 469880
+			},
+			"text": " This tells our audience where to find a complete set of data with more details."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:49,880",
+				"to": "00:07:55,440"
+			},
+			"offsets": {
+				"from": 469880,
+				"to": 475440
+			},
+			"text": " 2. A summary of the major message conveyed."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,440",
+				"to": "00:08:03,000"
+			},
+			"offsets": {
+				"from": 475440,
+				"to": 483000
+			},
+			"text": " This shows what the data is mainly about and provides a context for the discussion in the"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,000",
+				"to": "00:08:04,880"
+			},
+			"offsets": {
+				"from": 483000,
+				"to": 484880
+			},
+			"text": " data report."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,880",
+				"to": "00:08:08,720"
+			},
+			"offsets": {
+				"from": 484880,
+				"to": 488720
+			},
+			"text": " 3. Highlighted data."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,720",
+				"to": "00:08:12,160"
+			},
+			"offsets": {
+				"from": 488720,
+				"to": 492160
+			},
+			"text": " What do we want our audience to notice?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:12,160",
+				"to": "00:08:15,960"
+			},
+			"offsets": {
+				"from": 492160,
+				"to": 495960
+			},
+			"text": " Why it is worth our noticing?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,960",
+				"to": "00:08:18,840"
+			},
+			"offsets": {
+				"from": 495960,
+				"to": 498840
+			},
+			"text": " 4. Interpretation."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:18,840",
+				"to": "00:08:27,040"
+			},
+			"offsets": {
+				"from": 498840,
+				"to": 507040
+			},
+			"text": " A trend we found, a pattern we identified, an explanation of the possible cause, a prediction"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,040",
+				"to": "00:08:28,680"
+			},
+			"offsets": {
+				"from": 507040,
+				"to": 508680
+			},
+			"text": " for the future."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:28,680",
+				"to": "00:08:36,560"
+			},
+			"offsets": {
+				"from": 508680,
+				"to": 516560
+			},
+			"text": " Anything we believe that is important and interesting about the data."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,560",
+				"to": "00:08:45,200"
+			},
+			"offsets": {
+				"from": 516560,
+				"to": 525200
+			},
+			"text": " It has to be pointed out that we don't need to use all the elements in every data reporting."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,200",
+				"to": "00:08:51,360"
+			},
+			"offsets": {
+				"from": 525200,
+				"to": 531360
+			},
+			"text": " In this example, we can only see highlights and location."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:51,360",
+				"to": "00:08:59,080"
+			},
+			"offsets": {
+				"from": 531360,
+				"to": 539080
+			},
+			"text": " In this example, we can find source, summary, location, and highlights."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:59,080",
+				"to": "00:09:03,560"
+			},
+			"offsets": {
+				"from": 539080,
+				"to": 543560
+			},
+			"text": " In the end, some tips for data reporting."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:03,560",
+				"to": "00:09:08,320"
+			},
+			"offsets": {
+				"from": 543560,
+				"to": 548320
+			},
+			"text": " Do not simply repeat all the details in words."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,320",
+				"to": "00:09:16,560"
+			},
+			"offsets": {
+				"from": 548320,
+				"to": 556560
+			},
+			"text": " Attempt to cover all the information, or claim more than is reasonable or defensible."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,560",
+				"to": "00:09:23,920"
+			},
+			"offsets": {
+				"from": 556560,
+				"to": 563920
+			},
+			"text": " Instead, try to spot trends or regularities in the data."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:23,920",
+				"to": "00:09:29,920"
+			},
+			"offsets": {
+				"from": 563920,
+				"to": 569920
+			},
+			"text": " Separate more important findings from less important ones."
+		}
+	]
+}

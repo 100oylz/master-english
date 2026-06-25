@@ -1,0 +1,58 @@
+ We have read some texture descriptions of a simple device and a more complicated mechanism
+ in this unit.
+ But in our technical manuals, in our papers, we don't need detailed texture descriptions
+ very often.
+ Mostly, we have illustrations like this, or a list of specifications like this.
+ For example, in a paper about 3D bioprinting of tissues and organs, three printers are
+ mentioned.
+ In order to describe the printers in a clear and concise way, the author gives out the
+ illustrations of the three printers.
+ What can the illustrations show about the device, and what message have to be conveyed
+ with words?
+ Let's take C as an example, and try to find out the answers to these questions.
+ As we can see from the illustration, the structure of the bioprinter is clearly presented.
+ After a short study on the illustration, my understanding of a laser-assisted bioprinter
+ is like this.
+ It consists of two layers, a donor slide, here slide, and a piece of glass, an energy-absorbing
+ layer under the donor slide.
+ And this printer generates laser pauses so that cells would be printed out.
+ Is this correct?
+ Let's read the texture description that goes together with the figure.
+ Figure 2.
+ Components of inkjet, micro extrusion, and laser-assisted bioprinters.
+ Does it only list out the components, which are already shown in the illustration?
+ Let's read the words about C.
+ C. Laser-assisted printers use lasers focused on an absorbing substrate to generate pressures
+ that propel cell-containing materials onto a collector substrate.
+ Use 2.
+ This texture part does not repeat what is shown in the illustration with words.
+ It explains how the printer works.
+ The lasers focus on the point, on the absorbing layer, and generates pressures.
+ Then the pressures would push cells out, thus printing cells on the collector.
+ So we can see that in our device description, we can use illustrations to show the physical
+ structure of the device with its components marked out and connections shown.
+ We can also mark out some physical features like size and material.
+ The accompanying text doesn't need to repeat what is clearly shown in the illustrations.
+ This part can focus on what can not be shown in a drawing, like the function of each component
+ and the dynamic interaction between the components.
+ Does this mean that this unit is not of much use?
+ Not necessarily true.
+ Sometimes, if we need to introduce a new device, even with the illustration, more detailed
+ texture description is needed.
+ This paper is a typical example.
+ We can see the components of this bioprinter.
+ We can see how a component is constructed.
+ The donor layer is composed of two layers, one on the top, one on the bottom.
+ And here, how it works.
+ Then evaluation.
+ The advantage of this technology, it is possible to do something, and it is able to use different
+ kinds of bioink.
+ Does this paragraph repeat the information presented by the illustration?
+ Yes, but this is just the starting point of the description.
+ Much more details are given to help the audience build up a more clear picture of the printer.
+ How the donor layer is constructed, what materials can be used, how it works, and then an evaluation
+ is offered.
+ All this information can never be displayed by an illustration.
+ So when we describe a device, we should take advantage of different media.
+ We can use a visual display, an illustration, or even a video to show the physical structures
+ and features, and we can use words to describe the function, the interactions, and the evaluations.

@@ -1,0 +1,61 @@
+ In our communication, we often meet numbers.
+ For example, in a report about university professors' attitudes on technology, we can
+ see the percentages, 30%, 42%, and 39%.
+ These are the data reported.
+ Is data reporting this simple?
+ We just list out the numbers, not necessarily.
+ First, we need to study the word data.
+ Actually, this simple word is not as simple as it looks.
+ For example, shall we say the data is or the data are?
+ When we have a lot of numbers to report, shall we say this data or this data is?
+ Don't feel ashamed if you are not sure about the answer to these questions.
+ You are not alone.
+ A lot of questions about data are asked online.
+ When I was at college, a typical dictionary definition of data was the Latin plural form
+ of data.
+ But nowadays, with the development of data science, and probably because many computer
+ engineers are not native speakers of English, the usage of the word data is changing.
+ Now, even the Cambridge dictionary explains data as information, especially facts or numbers,
+ collected to be examined and considered and used to help decision making, or information
+ in an electronic form that can be stored and used by a computer.
+ The Cambridge dictionary gives out on its website two examples.
+ The data was or collected by various researchers.
+ Now, the data is or being transferred from magnetic tape to hard disk.
+ So, we can use data as a mass long, or we can use data as a plural form of datum.
+ Both usage are quite popular.
+ The Oxford dictionary explains the usage of data this way.
+ In Latin, data is a plural of datum, and historically and in specialized scientific fields, it is
+ also treated as a plural in English, taking a plural verb, as in, the data were collected
+ and classified.
+ In modern long scientific use, however, it is generally not treated as a plural.
+ Instead, it is treated as a mass long, similar to a word like information, which takes a
+ singular verb.
+ Synthesis such as "data was collected over a number of years" are now widely accepted
+ in standard English.
+ Now, the next question.
+ What kind of information can be called data?
+ What forms does data take?
+ Data is translated into 数据 in Chinese, does that mean the word "data" only refers
+ to numbers?
+ Surely not.
+ Texts, images, audios, videos, all these can be regarded as data, and new forms of data
+ are being developed all the time.
+ Then, how is data presented?
+ The most traditional form of data presentation might be tables.
+ Look at the example here.
+ If we have to present everything in the table with plain texts, think about how many words
+ we need to use, and how difficult it is for our audience to extract the information they
+ need.
+ Articles present data directly, especially numbers and texts.
+ But usually a table cannot show the relationship between data clearly.
+ This is why we often see these kinds of diagrams in articles and presentations.
+ We can use bar graphs, line graphs, pie charts, or many other forms of charts, or illustrations,
+ or maps.
+ Please note that in academic papers, usually we label all of them as figures.
+ Figure 1, figure 2, and here figure 4.
+ So, to sum up, data is now often used as a mass long, which refers to facts and statistics
+ collected together for reference or analysis.
+ Data can be in the form of numbers, texts, or images.
+ We often have a visual display to present data, like tables and figures, which can convey
+ lots of information and give our audience a relatively more complete picture of the data
+ we analyze.

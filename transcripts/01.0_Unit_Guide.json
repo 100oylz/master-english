@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " (upbeat music)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,360",
+				"to": "00:00:24,360"
+			},
+			"offsets": {
+				"from": 19360,
+				"to": 24360
+			},
+			"text": " Whether you plan to grow into an engineer or a scientist,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,480",
+				"to": "00:00:26,400"
+			},
+			"offsets": {
+				"from": 24480,
+				"to": 26400
+			},
+			"text": " the first thing you need to know"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,400",
+				"to": "00:00:29,880"
+			},
+			"offsets": {
+				"from": 26400,
+				"to": 29880
+			},
+			"text": " is how to communicate professionally."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,920",
+				"to": "00:00:34,240"
+			},
+			"offsets": {
+				"from": 30920,
+				"to": 34240
+			},
+			"text": " Language is a tool for communication,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,240",
+				"to": "00:00:37,640"
+			},
+			"offsets": {
+				"from": 34240,
+				"to": 37640
+			},
+			"text": " but communicating as a professional"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,640",
+				"to": "00:00:40,720"
+			},
+			"offsets": {
+				"from": 37640,
+				"to": 40720
+			},
+			"text": " starts with the awareness of communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,620",
+				"to": "00:00:45,280"
+			},
+			"offsets": {
+				"from": 41620,
+				"to": 45280
+			},
+			"text": " In this unit, we'll know what we shall take"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,280",
+				"to": "00:00:48,280"
+			},
+			"offsets": {
+				"from": 45280,
+				"to": 48280
+			},
+			"text": " into consideration when we communicate"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,280",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 48280,
+				"to": 51960
+			},
+			"text": " or the SPAM in communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,960",
+				"to": "00:00:56,800"
+			},
+			"offsets": {
+				"from": 51960,
+				"to": 56800
+			},
+			"text": " These factors decide what kind of language we use"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,800",
+				"to": "00:00:58,840"
+			},
+			"offsets": {
+				"from": 56800,
+				"to": 58840
+			},
+			"text": " for a specific scenario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,760",
+				"to": "00:01:02,680"
+			},
+			"offsets": {
+				"from": 59760,
+				"to": 62680
+			},
+			"text": " We'll study the formality spectrum"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,680",
+				"to": "00:01:05,600"
+			},
+			"offsets": {
+				"from": 62680,
+				"to": 65600
+			},
+			"text": " and analyze the differences"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,600",
+				"to": "00:01:08,960"
+			},
+			"offsets": {
+				"from": 65600,
+				"to": 68960
+			},
+			"text": " between oral and written language styles."
+		}
+	]
+}

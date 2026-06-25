@@ -1,0 +1,802 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 22300
+			},
+			"text": " When we Chinese communicate in English, the first problem we might meet is how to introduce"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,300",
+				"to": "00:00:32,620"
+			},
+			"offsets": {
+				"from": 22300,
+				"to": 32620
+			},
+			"text": " our names in English. Because we all know that the Chinese written system is more demographic,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:42,600"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 42600
+			},
+			"text": " that is, we use a symbol to represent the entire world. These Chinese symbols are called"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,600",
+				"to": "00:00:54,240"
+			},
+			"offsets": {
+				"from": 42600,
+				"to": 54240
+			},
+			"text": " characters. These characters record both the meaning and the sound of the language. English"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,240",
+				"to": "00:01:04,520"
+			},
+			"offsets": {
+				"from": 54240,
+				"to": 64520
+			},
+			"text": " is a completely different system. It is based on alphabets. The 26 letters spell out all"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,520",
+				"to": "00:01:14,760"
+			},
+			"offsets": {
+				"from": 64520,
+				"to": 74760
+			},
+			"text": " the words in the language. These words only record the sound of the language. When we"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:24,440"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 84440
+			},
+			"text": " talk about Chinese names in English, we need to convert our names into an alphabetic system."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,440",
+				"to": "00:01:33,740"
+			},
+			"offsets": {
+				"from": 84440,
+				"to": 93740
+			},
+			"text": " This process is called romanization. The official system of romanization in China is called"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,740",
+				"to": "00:01:42,720"
+			},
+			"offsets": {
+				"from": 93740,
+				"to": 102720
+			},
+			"text": " pin-in. So, when communicating in English, the first step is to spell a Chinese name"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,720",
+				"to": "00:01:52,920"
+			},
+			"offsets": {
+				"from": 102720,
+				"to": 112920
+			},
+			"text": " in pin-in. But when we spell a Chinese name in pin-in, another problem comes, different"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,920",
+				"to": "00:02:02,200"
+			},
+			"offsets": {
+				"from": 112920,
+				"to": 122200
+			},
+			"text": " from the English tradition. Chinese put the family name before a given name. Show it this"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,200",
+				"to": "00:02:11,100"
+			},
+			"offsets": {
+				"from": 122200,
+				"to": 131100
+			},
+			"text": " card to the Chinese tradition and put the given name first when we write a talk in English."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,100",
+				"to": "00:02:19,520"
+			},
+			"offsets": {
+				"from": 131100,
+				"to": 139520
+			},
+			"text": " In this Forbes list, we can find out different ways to spell Chinese names in English. The"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,520",
+				"to": "00:02:30,200"
+			},
+			"offsets": {
+				"from": 139520,
+				"to": 150200
+			},
+			"text": " first is a completely westernized one, Jack Ma, with only the original family name kept,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,200",
+				"to": "00:02:38,640"
+			},
+			"offsets": {
+				"from": 150200,
+				"to": 158640
+			},
+			"text": " and some semi-westernized, with a commonly accepted Chinese name added and the family"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,640",
+				"to": "00:02:49,540"
+			},
+			"offsets": {
+				"from": 158640,
+				"to": 169540
+			},
+			"text": " name moved to the end. Really made in, calling Zheng Huang. But more names are just in Chinese"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,540",
+				"to": "00:03:00,040"
+			},
+			"offsets": {
+				"from": 169540,
+				"to": 180040
+			},
+			"text": " pin-in, Ma Huatang, Zhang Yiming, Wang Xin. In international communication for professionals,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,040",
+				"to": "00:03:09,480"
+			},
+			"offsets": {
+				"from": 180040,
+				"to": 189480
+			},
+			"text": " the first way that is a completely new English name is seldom adopted. We all want to keep"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,480",
+				"to": "00:03:18,920"
+			},
+			"offsets": {
+				"from": 189480,
+				"to": 198920
+			},
+			"text": " our own identity. The second, adding a typical English name to the original Chinese and move"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,920",
+				"to": "00:03:28,000"
+			},
+			"offsets": {
+				"from": 198920,
+				"to": 208000
+			},
+			"text": " the family name to the end. This is a whiteness saying among scholars who study or work outside"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,000",
+				"to": "00:03:38,920"
+			},
+			"offsets": {
+				"from": 208000,
+				"to": 218920
+			},
+			"text": " Mainland China. Adding a typical English name is usually seen as the effort of westernization."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,920",
+				"to": "00:03:48,440"
+			},
+			"offsets": {
+				"from": 218920,
+				"to": 228440
+			},
+			"text": " But some scholars explain that this practice has a practical reason. We all know that many"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,440",
+				"to": "00:03:58,720"
+			},
+			"offsets": {
+				"from": 228440,
+				"to": 238720
+			},
+			"text": " Chinese characters share the same pronunciations. For example, who are these four Li Liu? Are"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,720",
+				"to": "00:04:08,160"
+			},
+			"offsets": {
+				"from": 238720,
+				"to": 248160
+			},
+			"text": " they Liu Li, Liu Li, Liu Li or Liu Li? If we take the tones into consideration, there"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,160",
+				"to": "00:04:18,200"
+			},
+			"offsets": {
+				"from": 248160,
+				"to": 258200
+			},
+			"text": " are even more choices. These names with spelling English are really confusing. It's almost"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,200",
+				"to": "00:04:28,760"
+			},
+			"offsets": {
+				"from": 258200,
+				"to": 268760
+			},
+			"text": " impossible to tell who is who. To avoid this kind of confusion, some scholars give themselves"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,760",
+				"to": "00:04:37,280"
+			},
+			"offsets": {
+				"from": 268760,
+				"to": 277280
+			},
+			"text": " kind of a pin name, adding a commonly accepted English name to the original Chinese name,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,280",
+				"to": "00:04:47,400"
+			},
+			"offsets": {
+				"from": 277280,
+				"to": 287400
+			},
+			"text": " especially when the original Chinese given name has only one character. As for the position"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,400",
+				"to": "00:04:55,840"
+			},
+			"offsets": {
+				"from": 287400,
+				"to": 295840
+			},
+			"text": " of the family name, the most common practice now is to follow the English order. In academic"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,840",
+				"to": "00:05:06,160"
+			},
+			"offsets": {
+				"from": 295840,
+				"to": 306160
+			},
+			"text": " communication, this is to some extent a result of the long-standing citation practices."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,160",
+				"to": "00:05:14,320"
+			},
+			"offsets": {
+				"from": 306160,
+				"to": 314320
+			},
+			"text": " If this author, whose family name is Gao, puts her family name first, those who find"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,320",
+				"to": "00:05:22,720"
+			},
+			"offsets": {
+				"from": 314320,
+				"to": 322720
+			},
+			"text": " her study interesting, might search for more articles published by Shen, and surely they"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,720",
+				"to": "00:05:32,560"
+			},
+			"offsets": {
+				"from": 322720,
+				"to": 332560
+			},
+			"text": " will get disappointed by the research results. In everyday communication, many Chinese follow"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,560",
+				"to": "00:05:42,760"
+			},
+			"offsets": {
+				"from": 332560,
+				"to": 342760
+			},
+			"text": " the English order to avoid the possible misunderstanding. Yao Ming kicks the Chinese order of his name."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,760",
+				"to": "00:05:53,520"
+			},
+			"offsets": {
+				"from": 342760,
+				"to": 353520
+			},
+			"text": " Every American took name as his family name, and called him Yao to show their friendliness."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,520",
+				"to": "00:06:01,080"
+			},
+			"offsets": {
+				"from": 353520,
+				"to": 361080
+			},
+			"text": " But as the English speaking people get to know more about China, the original Chinese name"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,080",
+				"to": "00:06:10,160"
+			},
+			"offsets": {
+				"from": 361080,
+				"to": 370160
+			},
+			"text": " order is becoming more acceptable. More names starting with family names are same in different"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,160",
+				"to": "00:06:21,520"
+			},
+			"offsets": {
+				"from": 370160,
+				"to": 381520
+			},
+			"text": " occasions. Chinese are not alone with this family name position problem. To avoid confusion,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:21,520",
+				"to": "00:06:30,120"
+			},
+			"offsets": {
+				"from": 381520,
+				"to": 390120
+			},
+			"text": " sometimes we only spell out the family name, or we have every letter in the family name"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:30,120",
+				"to": "00:06:42,240"
+			},
+			"offsets": {
+				"from": 390120,
+				"to": 402240
+			},
+			"text": " capitalized like this, or we add a comma after the family name. All these efforts are trying"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,240",
+				"to": "00:06:51,320"
+			},
+			"offsets": {
+				"from": 402240,
+				"to": 411320
+			},
+			"text": " to get rid of the confusion caused by deafening cultures all over the world. In this official"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,320",
+				"to": "00:07:00,640"
+			},
+			"offsets": {
+				"from": 411320,
+				"to": 420640
+			},
+			"text": " sample TOEFL report, with a comma here, you can be sure that Tanaka is the family name,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,640",
+				"to": "00:07:08,280"
+			},
+			"offsets": {
+				"from": 420640,
+				"to": 428280
+			},
+			"text": " and Miki is her given name. Another issue we shall notice when spelling"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:08,280",
+				"to": "00:07:16,640"
+			},
+			"offsets": {
+				"from": 428280,
+				"to": 436640
+			},
+			"text": " out a Chinese name is, if a given name has two characters, shall we connect them together"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:16,640",
+				"to": "00:07:27,120"
+			},
+			"offsets": {
+				"from": 436640,
+				"to": 447120
+			},
+			"text": " as one word, or shall we put a hyphen in between? The trend nowadays is to spell out the two"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,120",
+				"to": "00:07:36,960"
+			},
+			"offsets": {
+				"from": 447120,
+				"to": 456960
+			},
+			"text": " characters together. Usually, we don't spell them as two independent words. Do we have"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:36,960",
+				"to": "00:07:46,000"
+			},
+			"offsets": {
+				"from": 456960,
+				"to": 466000
+			},
+			"text": " official guidance on how to romanize a Chinese name? Yes, we do. This is the Chinese national"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,000",
+				"to": "00:07:57,520"
+			},
+			"offsets": {
+				"from": 466000,
+				"to": 477520
+			},
+			"text": " standard issued in 2011. The Chinese phonetic alphabet spelling rules for Chinese names."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,520",
+				"to": "00:08:06,640"
+			},
+			"offsets": {
+				"from": 477520,
+				"to": 486640
+			},
+			"text": " It specifies how a Chinese name should be spelled in pinyin. If we are not sure how to spell"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,640",
+				"to": "00:08:16,840"
+			},
+			"offsets": {
+				"from": 486640,
+				"to": 496840
+			},
+			"text": " our names in English, refer to this official guideline. While pinyin is widely used in"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:16,840",
+				"to": "00:08:25,640"
+			},
+			"offsets": {
+				"from": 496840,
+				"to": 505640
+			},
+			"text": " mainland China, overseas Chinese might spell their names slightly different. Ni Kai Fu"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:25,640",
+				"to": "00:08:35,040"
+			},
+			"offsets": {
+				"from": 505640,
+				"to": 515040
+			},
+			"text": " spells his name as Kai Fu Li L E E. Wen Da adopts a typical English first name and spells"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:35,040",
+				"to": "00:08:45,400"
+			},
+			"offsets": {
+				"from": 515040,
+				"to": 525400
+			},
+			"text": " his family name in a Cantonese way. Do you know who this Chiang Kai Shek is? Sometimes"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,400",
+				"to": "00:08:54,320"
+			},
+			"offsets": {
+				"from": 525400,
+				"to": 534320
+			},
+			"text": " the name is translated into Chiang Kai Shen. Still don't know who this is? Jiang Jie Shi."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:54,320",
+				"to": "00:09:01,080"
+			},
+			"offsets": {
+				"from": 534320,
+				"to": 541080
+			},
+			"text": " This romanization system is called \"Weed Guiles\", which used to be the most popular"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:01,080",
+				"to": "00:09:09,400"
+			},
+			"offsets": {
+				"from": 541080,
+				"to": 549400
+			},
+			"text": " way to spell the sound of Chinese words in the names. Can we follow this style when spelling"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:09,400",
+				"to": "00:09:20,660"
+			},
+			"offsets": {
+				"from": 549400,
+				"to": 560660
+			},
+			"text": " our names? Well, many many years ago, I used to spell my family name L E E instead of L"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:20,660",
+				"to": "00:09:31,120"
+			},
+			"offsets": {
+				"from": 560660,
+				"to": 571120
+			},
+			"text": " I. Why? Because at that time, the western world had little access to Chinese culture."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:31,120",
+				"to": "00:09:40,160"
+			},
+			"offsets": {
+				"from": 571120,
+				"to": 580160
+			},
+			"text": " When they saw L I, they would pronounce it as Lai. Similarly, they would pronounce He"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:40,160",
+				"to": "00:09:49,320"
+			},
+			"offsets": {
+				"from": 580160,
+				"to": 589320
+			},
+			"text": " H E as He. I was so annoyed at that time and I didn't want to explain how to pronounce"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:49,320",
+				"to": "00:10:01,880"
+			},
+			"offsets": {
+				"from": 589320,
+				"to": 601880
+			},
+			"text": " my name every day. So I spelled my name as L E E so that no one would mispronounce it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,880",
+				"to": "00:10:09,540"
+			},
+			"offsets": {
+				"from": 601880,
+				"to": 609540
+			},
+			"text": " My professor was really unhappy about that. He told me to check the national standard for"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:09,540",
+				"to": "00:10:21,360"
+			},
+			"offsets": {
+				"from": 609540,
+				"to": 621360
+			},
+			"text": " Chinese language. His words still ring in my mind. Your name is your identity. It shows"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:21,360",
+				"to": "00:10:30,100"
+			},
+			"offsets": {
+				"from": 621360,
+				"to": 630100
+			},
+			"text": " what kind of person you are. If you spell your name like people in Singapore did, people"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:30,100",
+				"to": "00:10:41,500"
+			},
+			"offsets": {
+				"from": 630100,
+				"to": 641500
+			},
+			"text": " will assume that you're from that country and they would expect you to behave that way."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:41,500",
+				"to": "00:10:49,900"
+			},
+			"offsets": {
+				"from": 641500,
+				"to": 649900
+			},
+			"text": " So you see, our name is spelled actually has many considerations behind it. There might"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:49,900",
+				"to": "00:10:59,420"
+			},
+			"offsets": {
+				"from": 649900,
+				"to": 659420
+			},
+			"text": " be political considerations and cultural backgrounds involved. There might be some practical reasons"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,420",
+				"to": "00:11:08,300"
+			},
+			"offsets": {
+				"from": 659420,
+				"to": 668300
+			},
+			"text": " to avoid possible confusion. The spelling of a Chinese name also shows your background"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:08,300",
+				"to": "00:11:16,980"
+			},
+			"offsets": {
+				"from": 668300,
+				"to": 676980
+			},
+			"text": " and your identity. So now, I always follow the Chinese standard and spell my name like"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:16,980",
+				"to": "00:11:17,940"
+			},
+			"offsets": {
+				"from": 676980,
+				"to": 677940
+			},
+			"text": " this."
+		}
+	]
+}

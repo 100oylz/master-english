@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,660"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14660
+			},
+			"text": " [Music]"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,540",
+				"to": "00:00:28,220"
+			},
+			"offsets": {
+				"from": 19540,
+				"to": 28220
+			},
+			"text": " Plagiarism is the reuse of someone else's prior processes, results, or words,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,220",
+				"to": "00:00:35,100"
+			},
+			"offsets": {
+				"from": 28220,
+				"to": 35100
+			},
+			"text": " without explicitly acknowledging the original author and source."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,100",
+				"to": "00:00:43,500"
+			},
+			"offsets": {
+				"from": 35100,
+				"to": 43500
+			},
+			"text": " Plagiarism is a cheating behavior, an unbearable misconduct in academia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,500",
+				"to": "00:00:51,900"
+			},
+			"offsets": {
+				"from": 43500,
+				"to": 51900
+			},
+			"text": " In this unit, we'll check the five levels of plagiarism identified by IEEE,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,900",
+				"to": "00:00:57,420"
+			},
+			"offsets": {
+				"from": 51900,
+				"to": 57420
+			},
+			"text": " and then discuss the influence of different citation cultures"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,420",
+				"to": "00:01:01,340"
+			},
+			"offsets": {
+				"from": 57420,
+				"to": 61340
+			},
+			"text": " on unintentional plagiarism."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,340",
+				"to": "00:01:05,500"
+			},
+			"offsets": {
+				"from": 61340,
+				"to": 65500
+			},
+			"text": " Then, we will learn how to involve different voices"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,500",
+				"to": "00:01:11,340"
+			},
+			"offsets": {
+				"from": 65500,
+				"to": 71340
+			},
+			"text": " in our work, through direct quotation and indirect quotation,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,340",
+				"to": "00:01:17,660"
+			},
+			"offsets": {
+				"from": 71340,
+				"to": 77660
+			},
+			"text": " paraphrase and summary. Specific strategies of paraphrasing and"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,660",
+				"to": "00:01:23,260"
+			},
+			"offsets": {
+				"from": 77660,
+				"to": 83260
+			},
+			"text": " summarizing are introduced in the last section."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,420",
+				"to": "00:01:37,420"
+			},
+			"offsets": {
+				"from": 87420,
+				"to": 97420
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

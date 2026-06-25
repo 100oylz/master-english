@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " (upbeat music)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,800",
+				"to": "00:00:22,800"
+			},
+			"offsets": {
+				"from": 19800,
+				"to": 22800
+			},
+			"text": " Citation is a common practice"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,800",
+				"to": "00:00:25,600"
+			},
+			"offsets": {
+				"from": 22800,
+				"to": 25600
+			},
+			"text": " in professional communications."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,600",
+				"to": "00:00:29,960"
+			},
+			"offsets": {
+				"from": 25600,
+				"to": 29960
+			},
+			"text": " It is a referral to the source information you use"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,960",
+				"to": "00:00:31,040"
+			},
+			"offsets": {
+				"from": 29960,
+				"to": 31040
+			},
+			"text": " in your work."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,040",
+				"to": "00:00:36,240"
+			},
+			"offsets": {
+				"from": 32040,
+				"to": 36240
+			},
+			"text": " In this unit, we will first answer some questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,240",
+				"to": "00:00:38,000"
+			},
+			"offsets": {
+				"from": 36240,
+				"to": 38000
+			},
+			"text": " Why do we cite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,000",
+				"to": "00:00:39,340"
+			},
+			"offsets": {
+				"from": 38000,
+				"to": 39340
+			},
+			"text": " And what do we cite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,440",
+				"to": "00:00:43,120"
+			},
+			"offsets": {
+				"from": 40440,
+				"to": 43120
+			},
+			"text": " When we refer to common knowledge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,120",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 43120,
+				"to": 47060
+			},
+			"text": " we don't need to tell where they are from."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,060",
+				"to": "00:00:51,820"
+			},
+			"offsets": {
+				"from": 47060,
+				"to": 51820
+			},
+			"text": " But what kind of messages are regarded as common knowledge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,840",
+				"to": "00:00:56,280"
+			},
+			"offsets": {
+				"from": 52840,
+				"to": 56280
+			},
+			"text": " What kind of information has to be cited?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,240",
+				"to": "00:00:59,560"
+			},
+			"offsets": {
+				"from": 57240,
+				"to": 59560
+			},
+			"text": " We will try to answer these questions"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,560",
+				"to": "00:01:00,700"
+			},
+			"offsets": {
+				"from": 59560,
+				"to": 60700
+			},
+			"text": " in the first part."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,200",
+				"to": "00:01:05,560"
+			},
+			"offsets": {
+				"from": 62200,
+				"to": 65560
+			},
+			"text": " Then we will move on and talk about"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,560",
+				"to": "00:01:08,700"
+			},
+			"offsets": {
+				"from": 65560,
+				"to": 68700
+			},
+			"text": " what are reliable sources that we can cite."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,180",
+				"to": "00:01:14,600"
+			},
+			"offsets": {
+				"from": 70180,
+				"to": 74600
+			},
+			"text": " The last part is about the styles we can choose"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,600",
+				"to": "00:01:17,320"
+			},
+			"offsets": {
+				"from": 74600,
+				"to": 77320
+			},
+			"text": " to follow for our citations."
+		}
+	]
+}

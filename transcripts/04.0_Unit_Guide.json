@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " (upbeat music)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,800",
+				"to": "00:00:24,240"
+			},
+			"offsets": {
+				"from": 19800,
+				"to": 24240
+			},
+			"text": " Sometimes, we need to give very detailed information"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,240",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 24240,
+				"to": 27760
+			},
+			"text": " about an object, a device, or a system."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,600",
+				"to": "00:00:32,640"
+			},
+			"offsets": {
+				"from": 28600,
+				"to": 32640
+			},
+			"text": " For example, when we apply for a patent,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,640",
+				"to": "00:00:35,560"
+			},
+			"offsets": {
+				"from": 32640,
+				"to": 35560
+			},
+			"text": " we need to provide illustrations"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,560",
+				"to": "00:00:40,560"
+			},
+			"offsets": {
+				"from": 35560,
+				"to": 40560
+			},
+			"text": " and describe every part of the invention in words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,760",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 40760,
+				"to": 45760
+			},
+			"text": " In this unit, we will analyze an interesting example first"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,120",
+				"to": "00:00:50,120"
+			},
+			"offsets": {
+				"from": 46120,
+				"to": 50120
+			},
+			"text": " and learn how to report on a simple device."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,120",
+				"to": "00:00:55,120"
+			},
+			"offsets": {
+				"from": 50120,
+				"to": 55120
+			},
+			"text": " Then, we will apply what we know with this simple report"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,400",
+				"to": "00:00:58,720"
+			},
+			"offsets": {
+				"from": 55400,
+				"to": 58720
+			},
+			"text": " to describe a complicated system."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,040",
+				"to": "00:01:03,880"
+			},
+			"offsets": {
+				"from": 60040,
+				"to": 63880
+			},
+			"text": " In the third part, we will analyze two samples"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,880",
+				"to": "00:01:07,720"
+			},
+			"offsets": {
+				"from": 63880,
+				"to": 67720
+			},
+			"text": " to show how texts and visual displays"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,720",
+				"to": "00:01:11,280"
+			},
+			"offsets": {
+				"from": 67720,
+				"to": 71280
+			},
+			"text": " are used together for better description"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,280",
+				"to": "00:01:13,160"
+			},
+			"offsets": {
+				"from": 71280,
+				"to": 73160
+			},
+			"text": " in real communication."
+		}
+	]
+}

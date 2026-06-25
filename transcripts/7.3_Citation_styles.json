@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:15,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 15760
+			},
+			"text": " Siting properly is the best way to avoid unintentional plagiarism."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,760",
+				"to": "00:00:18,400"
+			},
+			"offsets": {
+				"from": 15760,
+				"to": 18400
+			},
+			"text": " Then how do we cite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:26,440"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 26440
+			},
+			"text": " When this question is asked, usually the answers are about the citation styles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,440",
+				"to": "00:00:36,000"
+			},
+			"offsets": {
+				"from": 26440,
+				"to": 36000
+			},
+			"text": " But disciplines have different rules and protocols concerning when and how to cite sources."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,000",
+				"to": "00:00:47,480"
+			},
+			"offsets": {
+				"from": 36000,
+				"to": 47480
+			},
+			"text": " For example, some disciplines use footnotes, whereas others use parenthetical in-text citations."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,480",
+				"to": "00:00:56,280"
+			},
+			"offsets": {
+				"from": 47480,
+				"to": 56280
+			},
+			"text": " Some require complete bibliographic information on all works consulted, whereas others require"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,280",
+				"to": "00:01:01,040"
+			},
+			"offsets": {
+				"from": 56280,
+				"to": 61040
+			},
+			"text": " only a list of works cited."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,040",
+				"to": "00:01:11,440"
+			},
+			"offsets": {
+				"from": 61040,
+				"to": 71440
+			},
+			"text": " For engineers, IEEE is the most commonly used style, while education, psychology, and sciences"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,440",
+				"to": "00:01:14,720"
+			},
+			"offsets": {
+				"from": 71440,
+				"to": 74720
+			},
+			"text": " usually follow APA."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,720",
+				"to": "00:01:23,000"
+			},
+			"offsets": {
+				"from": 74720,
+				"to": 83000
+			},
+			"text": " There are some other widely accepted styles like MLA and Chicago, and many journals have"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,000",
+				"to": "00:01:26,520"
+			},
+			"offsets": {
+				"from": 83000,
+				"to": 86520
+			},
+			"text": " their own style requirements, too."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,520",
+				"to": "00:01:31,000"
+			},
+			"offsets": {
+				"from": 86520,
+				"to": 91000
+			},
+			"text": " What are the differences between these styles?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,000",
+				"to": "00:01:34,960"
+			},
+			"offsets": {
+				"from": 91000,
+				"to": 94960
+			},
+			"text": " This is an article in an IEEE journal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,960",
+				"to": "00:01:38,880"
+			},
+			"offsets": {
+				"from": 94960,
+				"to": 98880
+			},
+			"text": " In the end is the reference section."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,880",
+				"to": "00:01:46,200"
+			},
+			"offsets": {
+				"from": 98880,
+				"to": 106200
+			},
+			"text": " All the sources for the information the authors use in the article are listed here."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,200",
+				"to": "00:01:51,080"
+			},
+			"offsets": {
+				"from": 106200,
+				"to": 111080
+			},
+			"text": " Each source reference is listed after a number."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,080",
+				"to": "00:01:57,920"
+			},
+			"offsets": {
+				"from": 111080,
+				"to": 117920
+			},
+			"text": " In the body of the article, when we mention that source in the text, we only need to put"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,920",
+				"to": "00:02:03,640"
+			},
+			"offsets": {
+				"from": 117920,
+				"to": 123640
+			},
+			"text": " the number in square brackets, like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,640",
+				"to": "00:02:09,160"
+			},
+			"offsets": {
+				"from": 123640,
+				"to": 129160
+			},
+			"text": " This is the typical IEEE in-text citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,160",
+				"to": "00:02:16,280"
+			},
+			"offsets": {
+				"from": 129160,
+				"to": 136280
+			},
+			"text": " Compare the IEEE style with the APA style for in-text citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,280",
+				"to": "00:02:24,040"
+			},
+			"offsets": {
+				"from": 136280,
+				"to": 144040
+			},
+			"text": " You can see that, instead of numbers, APA puts the author's names and the published"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,040",
+				"to": "00:02:27,400"
+			},
+			"offsets": {
+				"from": 144040,
+				"to": 147400
+			},
+			"text": " year between the parenthesis."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,400",
+				"to": "00:02:34,400"
+			},
+			"offsets": {
+				"from": 147400,
+				"to": 154400
+			},
+			"text": " Surely, there are some slight differences in the reference list, too."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,400",
+				"to": "00:02:40,120"
+			},
+			"offsets": {
+				"from": 154400,
+				"to": 160120
+			},
+			"text": " But both styles have the basic information included."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,120",
+				"to": "00:02:48,040"
+			},
+			"offsets": {
+				"from": 160120,
+				"to": 168040
+			},
+			"text": " Author names, article title, journal information, year of publication."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,040",
+				"to": "00:02:57,000"
+			},
+			"offsets": {
+				"from": 168040,
+				"to": 177000
+			},
+			"text": " The preference in each discipline or each journal is based on the long-term tradition"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,000",
+				"to": "00:02:58,880"
+			},
+			"offsets": {
+				"from": 177000,
+				"to": 178880
+			},
+			"text": " in that field."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,880",
+				"to": "00:03:07,560"
+			},
+			"offsets": {
+				"from": 178880,
+				"to": 187560
+			},
+			"text": " So, check the journals and reports in your field, and see what style they follow and"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,560",
+				"to": "00:03:10,760"
+			},
+			"offsets": {
+				"from": 187560,
+				"to": 190760
+			},
+			"text": " try to follow them."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,760",
+				"to": "00:03:17,800"
+			},
+			"offsets": {
+				"from": 190760,
+				"to": 197800
+			},
+			"text": " Do we need to type down each reference information, word by word, or by ourselves?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,800",
+				"to": "00:03:18,800"
+			},
+			"offsets": {
+				"from": 197800,
+				"to": 198800
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,800",
+				"to": "00:03:27,680"
+			},
+			"offsets": {
+				"from": 198800,
+				"to": 207680
+			},
+			"text": " Most of the online databases offer citations with just a click."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,680",
+				"to": "00:03:31,400"
+			},
+			"offsets": {
+				"from": 207680,
+				"to": 211400
+			},
+			"text": " With a click, you jump to here."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,400",
+				"to": "00:03:38,000"
+			},
+			"offsets": {
+				"from": 211400,
+				"to": 218000
+			},
+			"text": " Most of the time, you can choose between a few styles, and there are some apps to help"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,000",
+				"to": "00:03:40,640"
+			},
+			"offsets": {
+				"from": 218000,
+				"to": 220640
+			},
+			"text": " you manage your references."
+		}
+	]
+}

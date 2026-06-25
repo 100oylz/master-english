@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20400
+			},
+			"text": " So far, we have studied the two types of process explanation, instruction and description."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,400",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 20400,
+				"to": 27480
+			},
+			"text": " Instruction is often used in how-to menus, description is often used when we explain"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,480",
+				"to": "00:00:36,200"
+			},
+			"offsets": {
+				"from": 27480,
+				"to": 36200
+			},
+			"text": " how to do something in general or the mechanism of something. For example, when we talk about"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,200",
+				"to": "00:00:45,040"
+			},
+			"offsets": {
+				"from": 36200,
+				"to": 45040
+			},
+			"text": " a commonly accepted practice in the book or in the paper. But when we need to report how we"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,040",
+				"to": "00:00:53,400"
+			},
+			"offsets": {
+				"from": 45040,
+				"to": 53400
+			},
+			"text": " did a study or how other researchers did a research, what language structures can we use?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,400",
+				"to": "00:01:02,520"
+			},
+			"offsets": {
+				"from": 53400,
+				"to": 62520
+			},
+			"text": " Let's compare these two process descriptions. Which is the report of the author's own research?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,520",
+				"to": "00:01:13,400"
+			},
+			"offsets": {
+				"from": 62520,
+				"to": 73400
+			},
+			"text": " As is shown in the underlined parts, both descriptions use passive voice to show the"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,400",
+				"to": "00:01:22,080"
+			},
+			"offsets": {
+				"from": 73400,
+				"to": 82080
+			},
+			"text": " objective process of action. The major difference between them is the tense. Present tense for"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,080",
+				"to": "00:01:30,160"
+			},
+			"offsets": {
+				"from": 82080,
+				"to": 90160
+			},
+			"text": " the left and past tense for the right. When a verb is in present tense, it shows that this"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,160",
+				"to": "00:01:40,040"
+			},
+			"offsets": {
+				"from": 90160,
+				"to": 100040
+			},
+			"text": " action happens regularly, or this is a state that generally exists. As we learned in a former"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,040",
+				"to": "00:01:48,840"
+			},
+			"offsets": {
+				"from": 100040,
+				"to": 108840
+			},
+			"text": " video, the sentences in the left box describe a commonly accepted practice. No matter who does"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,840",
+				"to": "00:01:59,280"
+			},
+			"offsets": {
+				"from": 108840,
+				"to": 119280
+			},
+			"text": " it, no matter when it is done, the process follows the same steps. Past tense describes actions"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,280",
+				"to": "00:02:08,560"
+			},
+			"offsets": {
+				"from": 119280,
+				"to": 128560
+			},
+			"text": " happened in the past, or states that existed in the past. Usually, the implied meaning is that"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,560",
+				"to": "00:02:18,840"
+			},
+			"offsets": {
+				"from": 128560,
+				"to": 138840
+			},
+			"text": " the action is finished. Here, the sentences on the right are actually a narration, which reports"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,840",
+				"to": "00:02:28,160"
+			},
+			"offsets": {
+				"from": 138840,
+				"to": 148160
+			},
+			"text": " what was done. We might interpret the sentences this way. Let's report how we did the experiment."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,160",
+				"to": "00:02:38,480"
+			},
+			"offsets": {
+				"from": 148160,
+				"to": 158480
+			},
+			"text": " We did this. We did that. This is what we did. And based on what we did, we found these findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,480",
+				"to": "00:02:48,200"
+			},
+			"offsets": {
+				"from": 158480,
+				"to": 168200
+			},
+			"text": " Past tense is also used when we review the methods other researchers took in the previous studies."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,200",
+				"to": "00:02:57,880"
+			},
+			"offsets": {
+				"from": 168200,
+				"to": 177880
+			},
+			"text": " The past tense in the right box shows that this process is not talked about as a common practice."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,880",
+				"to": "00:03:08,280"
+			},
+			"offsets": {
+				"from": 177880,
+				"to": 188280
+			},
+			"text": " It is just a narration of what this team did in the past. So, one more type of process explanation"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,280",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 188280,
+				"to": 196600
+			},
+			"text": " can be added to this summary, narration, which reports how something was done step by step"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,600",
+				"to": "00:03:23,760"
+			},
+			"offsets": {
+				"from": 196600,
+				"to": 203760
+			},
+			"text": " in a specific study. The major difference between a general description of a commonly"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,760",
+				"to": "00:03:33,800"
+			},
+			"offsets": {
+				"from": 203760,
+				"to": 213800
+			},
+			"text": " accepted practice and a specific report might be the tenses used. For a general description,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,800",
+				"to": "00:03:42,640"
+			},
+			"offsets": {
+				"from": 213800,
+				"to": 222640
+			},
+			"text": " present tense is used. While for a narration in the report for a specific study, past tense is"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,640",
+				"to": "00:03:52,440"
+			},
+			"offsets": {
+				"from": 222640,
+				"to": 232440
+			},
+			"text": " usually adopted. Let's wrap up. The three commonly used ways to explain a process are instruction,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,440",
+				"to": "00:03:56,060"
+			},
+			"offsets": {
+				"from": 232440,
+				"to": 236060
+			},
+			"text": " description, and narration."
+		}
+	]
+}

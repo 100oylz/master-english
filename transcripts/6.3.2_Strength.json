@@ -1,0 +1,758 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14880
+			},
+			"text": " Data commentary is the author's comments on the findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,880",
+				"to": "00:00:24,000"
+			},
+			"offsets": {
+				"from": 14880,
+				"to": 24000
+			},
+			"text": " The language we choose to state out comments shows how confident we are about our statements."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,000",
+				"to": "00:00:34,440"
+			},
+			"offsets": {
+				"from": 24000,
+				"to": 34440
+			},
+			"text": " For example, when Hainen and Jiang tried to explain the rise of first-person pronouns in academic publications,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,440",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 34440,
+				"to": 51080
+			},
+			"text": " they said, \"In academic genres, the increase in first-person may be related to the greater participation in published research by authors whose first language is not English.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,080",
+				"to": "00:01:00,840"
+			},
+			"offsets": {
+				"from": 51080,
+				"to": 60840
+			},
+			"text": " This \"may be related\" shows that the authors are quite cautious about their explanation."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,840",
+				"to": "00:01:08,200"
+			},
+			"offsets": {
+				"from": 60840,
+				"to": 68200
+			},
+			"text": " This is just their guess, or to be more academic, their hypothesis."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,200",
+				"to": "00:01:14,680"
+			},
+			"offsets": {
+				"from": 68200,
+				"to": 74680
+			},
+			"text": " They don't have enough evidence to prove that this claim is true."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,680",
+				"to": "00:01:27,720"
+			},
+			"offsets": {
+				"from": 74680,
+				"to": 87720
+			},
+			"text": " Many expressions may be used to express a course-effect relationship, and different expressions show different strengths of this relationship."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,720",
+				"to": "00:01:36,480"
+			},
+			"offsets": {
+				"from": 87720,
+				"to": 96480
+			},
+			"text": " In this claim, the effect is the increase in first-person in academic writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,480",
+				"to": "00:01:50,560"
+			},
+			"offsets": {
+				"from": 96480,
+				"to": 110560
+			},
+			"text": " And the course, according to the authors, is \"the greater participation in published research by authors whose first language is not English.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,560",
+				"to": "00:02:04,400"
+			},
+			"offsets": {
+				"from": 110560,
+				"to": 124400
+			},
+			"text": " As we mentioned just now, \"may be related\" shows that the authors believe that this is just a hypothesis without concrete evidence."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,400",
+				"to": "00:02:18,320"
+			},
+			"offsets": {
+				"from": 124400,
+				"to": 138320
+			},
+			"text": " If we change this verb part too, \"results from\" the increase \"results from\" the greater participation, can you get the change of the meaning here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,320",
+				"to": "00:02:27,840"
+			},
+			"offsets": {
+				"from": 138320,
+				"to": 147840
+			},
+			"text": " \"Results from\" shows that the speaker is quite sure that the effect is caused by this reason."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,840",
+				"to": "00:02:43,200"
+			},
+			"offsets": {
+				"from": 147840,
+				"to": 163200
+			},
+			"text": " This is a very strong claim. There are more expressions that show this strong causal relationship, like \"stand from\" be caused by."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,200",
+				"to": "00:02:54,240"
+			},
+			"offsets": {
+				"from": 163200,
+				"to": 174240
+			},
+			"text": " In our communication, if we are not 100% sure, it's better to avoid these kind of strong claims."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,240",
+				"to": "00:03:03,680"
+			},
+			"offsets": {
+				"from": 174240,
+				"to": 183680
+			},
+			"text": " Usually, we would try to soften our claims, to present our statements in a moderate way."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,680",
+				"to": "00:03:23,520"
+			},
+			"offsets": {
+				"from": 183680,
+				"to": 203520
+			},
+			"text": " This sentence uses \"may\". We can replace this softer expression with other moderate expressions, like \"might be the consequence of\", \"can be attributed to\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,520",
+				"to": "00:03:29,680"
+			},
+			"offsets": {
+				"from": 203520,
+				"to": 209680
+			},
+			"text": " This weaker claim doesn't mean that the speaker didn't do a good job."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,680",
+				"to": "00:03:37,520"
+			},
+			"offsets": {
+				"from": 209680,
+				"to": 217520
+			},
+			"text": " On the contrary, this cautious language is the feature of scientific work."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,520",
+				"to": "00:03:49,680"
+			},
+			"offsets": {
+				"from": 217520,
+				"to": 229680
+			},
+			"text": " With these weaker expressions, we can avoid over-generalization. This is what we call \"confidently uncertain\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,680",
+				"to": "00:04:06,800"
+			},
+			"offsets": {
+				"from": 229680,
+				"to": 246800
+			},
+			"text": " That is, in the academic field, we need to be precise about how precise it was possible for them to be, and to be imprecise without fear."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,800",
+				"to": "00:04:23,440"
+			},
+			"offsets": {
+				"from": 246800,
+				"to": 263440
+			},
+			"text": " There are many ways to make our language confidently uncertain. Swills and Fink list out five specific ways of moderating or qualifying a claim."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,440",
+				"to": "00:04:33,600"
+			},
+			"offsets": {
+				"from": 263440,
+				"to": 273600
+			},
+			"text": " Likelihood, distance, soft generalization, weaker verbs, and combined qualification."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,600",
+				"to": "00:04:40,720"
+			},
+			"offsets": {
+				"from": 273600,
+				"to": 280720
+			},
+			"text": " Our discussion of strength-moderating strategies would be based on this."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,720",
+				"to": "00:04:46,640"
+			},
+			"offsets": {
+				"from": 280720,
+				"to": 286640
+			},
+			"text": " The first way to moderate strength is to reduce likelihood."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,640",
+				"to": "00:04:58,560"
+			},
+			"offsets": {
+				"from": 286640,
+				"to": 298560
+			},
+			"text": " We can add a modal verb, like in \"may be related to\". We can use adverbs, like \"possibly\", \"probably\", \"perhaps\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,560",
+				"to": "00:05:08,960"
+			},
+			"offsets": {
+				"from": 298560,
+				"to": 308960
+			},
+			"text": " We can use adjectives, like a strong possibility, little possibility. It is likely that, it is possible that."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,960",
+				"to": "00:05:16,000"
+			},
+			"offsets": {
+				"from": 308960,
+				"to": 316000
+			},
+			"text": " We can use longs, probability, possibility."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,000",
+				"to": "00:05:28,880"
+			},
+			"offsets": {
+				"from": 316000,
+				"to": 328880
+			},
+			"text": " Distance is the second way Swills and Fink list out to move from a strong claim, a claim that might be unjustified."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,880",
+				"to": "00:05:32,240"
+			},
+			"offsets": {
+				"from": 328880,
+				"to": 332240
+			},
+			"text": " Let's compare these two sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,240",
+				"to": "00:05:49,840"
+			},
+			"offsets": {
+				"from": 332240,
+				"to": 349840
+			},
+			"text": " One, the app has brought more students participation. This is a very strong claim, because it presents the app as a definite reason, and the only reason."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,840",
+				"to": "00:06:03,440"
+			},
+			"offsets": {
+				"from": 349840,
+				"to": 363440
+			},
+			"text": " Usually, we would take this as a conclusion drawn by the speaker, and a claim this strong is usually not easy to be well justified."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,440",
+				"to": "00:06:12,000"
+			},
+			"offsets": {
+				"from": 363440,
+				"to": 372000
+			},
+			"text": " Two, the app is reported to have brought more students participation."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,000",
+				"to": "00:06:25,200"
+			},
+			"offsets": {
+				"from": 372000,
+				"to": 385200
+			},
+			"text": " This sentence moves the speaker away from the claim, is reported. So someone reported this, the speaker here just repeats the report."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,200",
+				"to": "00:06:33,120"
+			},
+			"offsets": {
+				"from": 385200,
+				"to": 393120
+			},
+			"text": " With this distance from the claim, the speaker avoids direct commitment to the claim."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:33,120",
+				"to": "00:06:44,640"
+			},
+			"offsets": {
+				"from": 393120,
+				"to": 404640
+			},
+			"text": " This makes the claim much weaker, compared with sentence one, where the speaker is directly responsible for the claim."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,640",
+				"to": "00:06:53,600"
+			},
+			"offsets": {
+				"from": 404640,
+				"to": 413600
+			},
+			"text": " We can also expand the speaker's distance from the claim by giving out the basis for this claim."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,600",
+				"to": "00:07:03,280"
+			},
+			"offsets": {
+				"from": 413600,
+				"to": 423280
+			},
+			"text": " For example, three, this limited data shows more students participation with the app."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:03,280",
+				"to": "00:07:11,760"
+			},
+			"offsets": {
+				"from": 423280,
+				"to": 431760
+			},
+			"text": " Four, a preliminary study shows more students participation with the app."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,760",
+				"to": "00:07:19,920"
+			},
+			"offsets": {
+				"from": 431760,
+				"to": 439920
+			},
+			"text": " Five, some studies claim more students participation with the app."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:19,920",
+				"to": "00:07:31,200"
+			},
+			"offsets": {
+				"from": 439920,
+				"to": 451200
+			},
+			"text": " The third method is to soften our generalization, that is, don't overgeneralize without strong evidence."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:31,200",
+				"to": "00:07:38,080"
+			},
+			"offsets": {
+				"from": 451200,
+				"to": 458080
+			},
+			"text": " Instead of saying children living in poverty do poorly in school, say,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:38,080",
+				"to": "00:07:43,520"
+			},
+			"offsets": {
+				"from": 458080,
+				"to": 463520
+			},
+			"text": " one, children living in poverty appear to do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,520",
+				"to": "00:07:49,440"
+			},
+			"offsets": {
+				"from": 463520,
+				"to": 469440
+			},
+			"text": " Two, children living in poverty seem to do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:49,440",
+				"to": "00:07:55,920"
+			},
+			"offsets": {
+				"from": 469440,
+				"to": 475920
+			},
+			"text": " Three, children living in poverty tend to do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,920",
+				"to": "00:08:04,160"
+			},
+			"offsets": {
+				"from": 475920,
+				"to": 484160
+			},
+			"text": " By using appear, seem, or trained, you can avoid criticism from readers,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,160",
+				"to": "00:08:15,040"
+			},
+			"offsets": {
+				"from": 484160,
+				"to": 495040
+			},
+			"text": " because no one can deny that some poor children are doing well, though not that many."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,040",
+				"to": "00:08:22,320"
+			},
+			"offsets": {
+				"from": 495040,
+				"to": 502320
+			},
+			"text": " We can also soften our generalization by setting a limit to the subject."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,320",
+				"to": "00:08:27,600"
+			},
+			"offsets": {
+				"from": 502320,
+				"to": 507600
+			},
+			"text": " Four, many children living in poverty do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,600",
+				"to": "00:08:33,680"
+			},
+			"offsets": {
+				"from": 507600,
+				"to": 513680
+			},
+			"text": " Five, a majority of children living in poverty do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:33,680",
+				"to": "00:08:38,640"
+			},
+			"offsets": {
+				"from": 513680,
+				"to": 518640
+			},
+			"text": " Six, some children living in poverty do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,640",
+				"to": "00:08:45,760"
+			},
+			"offsets": {
+				"from": 518640,
+				"to": 525760
+			},
+			"text": " Seven, in most parts of the world, children living in poverty do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,760",
+				"to": "00:08:50,080"
+			},
+			"offsets": {
+				"from": 525760,
+				"to": 530080
+			},
+			"text": " Or we can add some exceptions."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,080",
+				"to": "00:08:57,360"
+			},
+			"offsets": {
+				"from": 530080,
+				"to": 537360
+			},
+			"text": " Number eight, except for those enrolled in specialized programs,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:57,360",
+				"to": "00:09:02,800"
+			},
+			"offsets": {
+				"from": 537360,
+				"to": 542800
+			},
+			"text": " children living in poverty do poorly in school."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:02,800",
+				"to": "00:09:12,000"
+			},
+			"offsets": {
+				"from": 542800,
+				"to": 552000
+			},
+			"text": " Four, weaker verbs. With different verbs, the strength of a claim can be quite different."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,000",
+				"to": "00:09:17,200"
+			},
+			"offsets": {
+				"from": 552000,
+				"to": 557200
+			},
+			"text": " Can you tell the difference between the two sentences here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:17,200",
+				"to": "00:09:26,640"
+			},
+			"offsets": {
+				"from": 557200,
+				"to": 566640
+			},
+			"text": " The app caused more participation. The app contributed to more participation."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:26,640",
+				"to": "00:09:38,560"
+			},
+			"offsets": {
+				"from": 566640,
+				"to": 578560
+			},
+			"text": " Obviously, cause is much stronger, because \"contribute to\" implies that there are other possible causes."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:38,560",
+				"to": "00:09:45,200"
+			},
+			"offsets": {
+				"from": 578560,
+				"to": 585200
+			},
+			"text": " Study the words in each pair. Can you tell the differences between them?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:45,200",
+				"to": "00:09:51,360"
+			},
+			"offsets": {
+				"from": 585200,
+				"to": 591360
+			},
+			"text": " Which one is stronger, and which one is weaker?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:51,360",
+				"to": "00:09:58,640"
+			},
+			"offsets": {
+				"from": 591360,
+				"to": 598640
+			},
+			"text": " In our communication, we can use several strategies at the same time."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:58,640",
+				"to": "00:10:03,920"
+			},
+			"offsets": {
+				"from": 598640,
+				"to": 603920
+			},
+			"text": " This is the so-called combined qualifications."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:03,920",
+				"to": "00:10:11,040"
+			},
+			"offsets": {
+				"from": 603920,
+				"to": 611040
+			},
+			"text": " But doesn't go too far. Remember, we shall be confidently uncertain,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:11,040",
+				"to": "00:10:15,920"
+			},
+			"offsets": {
+				"from": 611040,
+				"to": 615920
+			},
+			"text": " but we can't be overly cautious."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:21,360",
+				"to": "00:10:31,360"
+			},
+			"offsets": {
+				"from": 621360,
+				"to": 631360
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

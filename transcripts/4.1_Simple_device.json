@@ -1,0 +1,615 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:16,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 16400
+			},
+			"text": " We often see that a picture is worth a thousand words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,400",
+				"to": "00:00:20,200"
+			},
+			"offsets": {
+				"from": 16400,
+				"to": 20200
+			},
+			"text": " This is also true in professional communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,200",
+				"to": "00:00:24,840"
+			},
+			"offsets": {
+				"from": 20200,
+				"to": 24840
+			},
+			"text": " We use various visual aids when we present."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,840",
+				"to": "00:00:29,200"
+			},
+			"offsets": {
+				"from": 24840,
+				"to": 29200
+			},
+			"text": " We include pictures and figures in writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,200",
+				"to": "00:00:35,000"
+			},
+			"offsets": {
+				"from": 29200,
+				"to": 35000
+			},
+			"text": " However, pictures and figures cannot replace words."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,000",
+				"to": "00:00:42,800"
+			},
+			"offsets": {
+				"from": 35000,
+				"to": 42800
+			},
+			"text": " For example, if you have invented a product and you have designed a device,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,800",
+				"to": "00:00:47,400"
+			},
+			"offsets": {
+				"from": 42800,
+				"to": 47400
+			},
+			"text": " you want to apply for a patent to protect it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:52,300"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 52300
+			},
+			"text": " You put some joints to show the design of this invention."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,300",
+				"to": "00:00:54,600"
+			},
+			"offsets": {
+				"from": 52300,
+				"to": 54600
+			},
+			"text": " But this is not enough."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,600",
+				"to": "00:01:00,200"
+			},
+			"offsets": {
+				"from": 54600,
+				"to": 60200
+			},
+			"text": " You still need to define and describe the invention in words."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,200",
+				"to": "00:01:07,000"
+			},
+			"offsets": {
+				"from": 60200,
+				"to": 67000
+			},
+			"text": " It is the wording of the patent claims that defines the invention."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,000",
+				"to": "00:01:12,000"
+			},
+			"offsets": {
+				"from": 67000,
+				"to": 72000
+			},
+			"text": " We also need verbal descriptions in technical reports."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,000",
+				"to": "00:01:17,000"
+			},
+			"offsets": {
+				"from": 72000,
+				"to": 77000
+			},
+			"text": " When there is a problem, a solution needs to be provided."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,000",
+				"to": "00:01:23,200"
+			},
+			"offsets": {
+				"from": 77000,
+				"to": 83200
+			},
+			"text": " A technical report defines a solution and answers this question."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,200",
+				"to": "00:01:25,200"
+			},
+			"offsets": {
+				"from": 83200,
+				"to": 85200
+			},
+			"text": " What is it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,200",
+				"to": "00:01:30,800"
+			},
+			"offsets": {
+				"from": 85200,
+				"to": 90800
+			},
+			"text": " Then more information is provided by answering these questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,800",
+				"to": "00:01:33,000"
+			},
+			"offsets": {
+				"from": 90800,
+				"to": 93000
+			},
+			"text": " How is it structured?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,000",
+				"to": "00:01:35,000"
+			},
+			"offsets": {
+				"from": 93000,
+				"to": 95000
+			},
+			"text": " What are the features?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,000",
+				"to": "00:01:36,800"
+			},
+			"offsets": {
+				"from": 95000,
+				"to": 96800
+			},
+			"text": " How does it work?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,800",
+				"to": "00:01:40,400"
+			},
+			"offsets": {
+				"from": 96800,
+				"to": 100400
+			},
+			"text": " And how is it evaluated?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,400",
+				"to": "00:01:50,200"
+			},
+			"offsets": {
+				"from": 100400,
+				"to": 110200
+			},
+			"text": " Let's read a sample report on a sample device."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,200",
+				"to": "00:01:56,600"
+			},
+			"offsets": {
+				"from": 110200,
+				"to": 116600
+			},
+			"text": " The title of the report is a new invention, mustache shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,600",
+				"to": "00:01:59,400"
+			},
+			"offsets": {
+				"from": 116600,
+				"to": 119400
+			},
+			"text": " First, the introduction part."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,400",
+				"to": "00:02:07,200"
+			},
+			"offsets": {
+				"from": 119400,
+				"to": 127200
+			},
+			"text": " Everyone who wears a mustache must have experienced the great inconvenience."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,200",
+				"to": "00:02:17,200"
+			},
+			"offsets": {
+				"from": 127200,
+				"to": 137200
+			},
+			"text": " It causes eating and drinking, especially in eating soups and other kinds of food of similar consistency."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,200",
+				"to": "00:02:19,400"
+			},
+			"offsets": {
+				"from": 137200,
+				"to": 139400
+			},
+			"text": " Inconvenience."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,400",
+				"to": "00:02:22,400"
+			},
+			"offsets": {
+				"from": 139400,
+				"to": 142400
+			},
+			"text": " A problem is identified."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,400",
+				"to": "00:02:33,200"
+			},
+			"offsets": {
+				"from": 142400,
+				"to": 153200
+			},
+			"text": " Then, a mustache shield can obviate this inconvenience and be a good solution to this problem."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,200",
+				"to": "00:02:36,400"
+			},
+			"offsets": {
+				"from": 153200,
+				"to": 156400
+			},
+			"text": " A solution is offered."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,400",
+				"to": "00:02:39,400"
+			},
+			"offsets": {
+				"from": 156400,
+				"to": 159400
+			},
+			"text": " What is this mustache shield?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,400",
+				"to": "00:02:44,400"
+			},
+			"offsets": {
+				"from": 159400,
+				"to": 164400
+			},
+			"text": " The first question is answered with a formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,400",
+				"to": "00:02:56,400"
+			},
+			"offsets": {
+				"from": 164400,
+				"to": 176400
+			},
+			"text": " A mustache shield is a simple device that helps to hold the mustache out of the way of the food on the crate while eating or drinking."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,400",
+				"to": "00:02:59,200"
+			},
+			"offsets": {
+				"from": 176400,
+				"to": 179200
+			},
+			"text": " Then, how is it structured?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,200",
+				"to": "00:03:01,200"
+			},
+			"offsets": {
+				"from": 179200,
+				"to": 181200
+			},
+			"text": " How does it look like?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,200",
+				"to": "00:03:03,400"
+			},
+			"offsets": {
+				"from": 181200,
+				"to": 183400
+			},
+			"text": " What are the features?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,400",
+				"to": "00:03:12,000"
+			},
+			"offsets": {
+				"from": 183400,
+				"to": 192000
+			},
+			"text": " We can get some ideas from attached figures, but more details are described in the report."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,000",
+				"to": "00:03:22,000"
+			},
+			"offsets": {
+				"from": 192000,
+				"to": 202000
+			},
+			"text": " Starting from the main section, the shield, to the assistant component, to elastic cords."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,000",
+				"to": "00:03:29,000"
+			},
+			"offsets": {
+				"from": 202000,
+				"to": 209000
+			},
+			"text": " Usually, a description of the quantitative and quantitative details is provided."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,000",
+				"to": "00:03:36,000"
+			},
+			"offsets": {
+				"from": 209000,
+				"to": 216000
+			},
+			"text": " Shape, color, material, texture, size, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,000",
+				"to": "00:03:46,000"
+			},
+			"offsets": {
+				"from": 216000,
+				"to": 226000
+			},
+			"text": " Here, we can see material, vocalized rubber, metal, or any other suitable material."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,000",
+				"to": "00:03:56,000"
+			},
+			"offsets": {
+				"from": 226000,
+				"to": 236000
+			},
+			"text": " We can also find words about shape and size, and a connection between the shield and the cords."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,000",
+				"to": "00:03:58,000"
+			},
+			"offsets": {
+				"from": 236000,
+				"to": 238000
+			},
+			"text": " Then, how does it work?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,000",
+				"to": "00:04:01,000"
+			},
+			"offsets": {
+				"from": 238000,
+				"to": 241000
+			},
+			"text": " Some words to answer a question."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,000",
+				"to": "00:04:08,000"
+			},
+			"offsets": {
+				"from": 241000,
+				"to": 248000
+			},
+			"text": " With more illustration."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,000",
+				"to": "00:04:10,000"
+			},
+			"offsets": {
+				"from": 248000,
+				"to": 250000
+			},
+			"text": " Then, evaluation."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,000",
+				"to": "00:04:15,000"
+			},
+			"offsets": {
+				"from": 250000,
+				"to": 255000
+			},
+			"text": " Can the invention solve the problem mentioned in the introduction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,000",
+				"to": "00:04:18,000"
+			},
+			"offsets": {
+				"from": 255000,
+				"to": 258000
+			},
+			"text": " It seems yes."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,000",
+				"to": "00:04:32,000"
+			},
+			"offsets": {
+				"from": 258000,
+				"to": 272000
+			},
+			"text": " So, in the conclusion part, the most distinctive feature of the invention is summed up as a take-home message."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,000",
+				"to": "00:04:39,000"
+			},
+			"offsets": {
+				"from": 272000,
+				"to": 279000
+			},
+			"text": " This sample shows the typical feature of a report about a device."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,000",
+				"to": "00:04:50,000"
+			},
+			"offsets": {
+				"from": 279000,
+				"to": 290000
+			},
+			"text": " A report follows the regular structure of an essay. The introduction part identifies the problem and offers a solution."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,000",
+				"to": "00:04:58,000"
+			},
+			"offsets": {
+				"from": 290000,
+				"to": 298000
+			},
+			"text": " The body part describes the details of the solution and explains how the solution works."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,000",
+				"to": "00:05:04,000"
+			},
+			"offsets": {
+				"from": 298000,
+				"to": 304000
+			},
+			"text": " And the solution is evaluated to show how effective it is."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,000",
+				"to": "00:05:09,000"
+			},
+			"offsets": {
+				"from": 304000,
+				"to": 309000
+			},
+			"text": " The report ends with the conclusion."
+		}
+	]
+}

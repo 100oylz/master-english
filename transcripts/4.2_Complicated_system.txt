@@ -1,0 +1,73 @@
+ When we describe a simple device, usually we answer these five questions.
+ Let's try to use these five questions as a guide and see if we can describe a more
+ complicated system this way.
+ Here is an example of a more complicated system - a special restaurant called Roller Coaster Restaurant.
+ What is a Roller Coaster Restaurant?
+ Let's watch a promotion video first and get some idea about it.
+ Hello, my name is Craig Seathouse and I'm the restaurant manager at the brand-new Roller Coaster Restaurant at the Orton Terrace Resort.
+ The restaurant offers you a unique dining experience set below a vast Roller Coaster track.
+ On arrival at the restaurant, you'll be greeted by one of our fantastic hosts.
+ They will talk you through the full interactive experience.
+ You order via brand-new tablet which gives you access to a premium menu.
+ Then you will be able to watch as your food loops its way down our tracks direct to your table.
+ So there is a rigorous process to the assembly so it's a little bit more detailed than perhaps in a normal restaurant.
+ First, we cook the food and then there's a process where it needs to go into the stainless steel pot, into the dispatch area and then launch down our track.
+ In the promotion video, the restaurant is introduced from the manager's perspective to customers in order to attract more business.
+ What makes the restaurant impressive is its Roller Coaster tracks and the different dining experience.
+ As the manager says, the restaurant offers a unique dining experience serving on a vast Roller Coaster track
+ and you order via a brand-new tablet which gives you access to a premium menu.
+ Then you will be able to watch as your food loops its way down our tracks direct to your table.
+ So we can see that it is a system behind that makes the restaurant unique.
+ From a technical point of view, if we take the restaurant as a system or a mechanism, how can we describe it?
+ What is a Roller Coaster restaurant?
+ From the perspective of technical design, the restaurant is a system which makes orders and delivers food.
+ But the most distinctive feature or the selling point as we can see from this video is the track network.
+ So we can highlight this feature in the definition and answer this first question.
+ A Roller Coaster restaurant is a restaurant where food is delivered by way of Roller Coaster tracks.
+ Then the next question. How is it structured?
+ Two systems are involved in the operation of this restaurant. The restaurant system consists of two parts, a food ordering system and a delivery system.
+ Since each system is a complete one with many components that interacts with each other dynamically,
+ we can answer these two questions together for each system and we can combine the two questions into one.
+ What are the features and functions of each part?
+ First, the ordering system. The video says you order via a brand new tablet which gives you access to a premium menu.
+ Then you will be able to watch as your food loops its way down our tracks direct to your table.
+ The ordering system is mostly a software thing. So we don't need to describe the physical features like size or texture.
+ We can just focus on how it works.
+ Have you noticed the word "you" in this video? A typical oral style which sounds very personal.
+ In our report about the system, we need to be more formal like this.
+ The ordering system is a computer network which connects the table and the kitchen.
+ Customers browse the menu on a tablet and select the dishes.
+ The orders are sent to the kitchen and set the chef's emotion.
+ We use things as subjects. The ordering system, the orders.
+ And here, customers do all the actions. Our description reads more objective.
+ Unlike the ordering system, the delivery system is a mechanical one, a network of real tracks.
+ So there should be some words about the physical features.
+ First, a definition for the delivery system as a whole.
+ The delivery system is a network of real tracks.
+ As is shown in the illustration, the most distinctive feature of the system might be the shape of the tracks and how they connect the kitchen and the tables.
+ Unlike the ordering system, the delivery system is a mechanical one, a network of real tracks.
+ So there should be some words about the physical features.
+ First, a definition for the delivery system as a whole.
+ The delivery system is a network of real tracks.
+ Then, some words about the feature, which connects each table to the kitchen above.
+ Then, more information about how this system is structured.
+ In a roller coaster restaurant, the kitchen is installed high above, right beneath the roof,
+ so that the dishes can fly along the metal tracks then to the tables, propelled by gravity.
+ And then, more details about how this system works.
+ For a safe and smooth glide, the dishes are put into a specially designed pot.
+ The metal tracks are curved into spirals so that the pot with the dish can slide down at a reasonable speed
+ and come to a slow stop on wheels snanted upwards at a table.
+ So, to sum up, when we describe a complicated mechanism, we can use these questions as a guide.
+ Let's put the answers together and we can have a description like this.
+ A roller coaster restaurant is a restaurant where food is delivered by way of roller coaster tracks.
+ The restaurant consists of two parts, a food ordering system and a delivery system.
+ The ordering system is a computer network, which connects the tables and the kitchen.
+ Customers browse the menu on the tablet and select the dishes.
+ The orders are sent to the kitchen and set the chef's emotion.
+ The delivery system is a network of real tracks, which connects each table to the kitchen above.
+ In the roller coaster restaurant, the kitchen is installed high above, right beneath the roof, so that the dishes can slide down the metal tracks down to a table, propelled by gravity.
+ For a safe and smooth glide, the dishes are put into a specially designed pot.
+ The metal tracks are curved into spirals so that a pot with a dish can slide down at a reasonable speed and come to a slow stop on wheels snanted upwards at a table.
+ Is this a complete report? Probably not, because a technical report usually has two more questions to answer.
+ Why is it needed and how is it evaluated?
+ Your answers to these two questions serve as an introduction and ending to this description, and turn it into a complete report.

@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " (upbeat music)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,840",
+				"to": "00:00:24,840"
+			},
+			"offsets": {
+				"from": 19840,
+				"to": 24840
+			},
+			"text": " Data plays a vital role in the field of science and technology."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,520",
+				"to": "00:00:30,440"
+			},
+			"offsets": {
+				"from": 26520,
+				"to": 30440
+			},
+			"text": " In this unit, we'll discuss this issue"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,440",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 30440,
+				"to": 32860
+			},
+			"text": " and study how to present data."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,060",
+				"to": "00:00:37,080"
+			},
+			"offsets": {
+				"from": 34060,
+				"to": 37080
+			},
+			"text": " But we can't just repeat raw data"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,080",
+				"to": "00:00:40,860"
+			},
+			"offsets": {
+				"from": 37080,
+				"to": 40860
+			},
+			"text": " that is presented in visual displays."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,720",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 41720,
+				"to": 46240
+			},
+			"text": " We need to analyze the data, to interpret the data,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,240",
+				"to": "00:00:48,100"
+			},
+			"offsets": {
+				"from": 46240,
+				"to": 48100
+			},
+			"text": " and to comment on the data,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,080",
+				"to": "00:00:52,920"
+			},
+			"offsets": {
+				"from": 49080,
+				"to": 52920
+			},
+			"text": " which is the focus of the second part of this unit."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,680",
+				"to": "00:00:58,240"
+			},
+			"offsets": {
+				"from": 54680,
+				"to": 58240
+			},
+			"text": " In the third part, we will analyze the millions"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,240",
+				"to": "00:01:01,480"
+			},
+			"offsets": {
+				"from": 58240,
+				"to": 61480
+			},
+			"text": " of different tenses in English,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,480",
+				"to": "00:01:05,120"
+			},
+			"offsets": {
+				"from": 61480,
+				"to": 65120
+			},
+			"text": " and how we can use different expressions"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:07,840"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 67840
+			},
+			"text": " to show our confidence level"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,840",
+				"to": "00:01:11,280"
+			},
+			"offsets": {
+				"from": 67840,
+				"to": 71280
+			},
+			"text": " of our conclusions and claims."
+		}
+	]
+}

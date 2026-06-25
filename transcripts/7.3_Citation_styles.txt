@@ -1,0 +1,35 @@
+ Siting properly is the best way to avoid unintentional plagiarism.
+ Then how do we cite?
+ When this question is asked, usually the answers are about the citation styles.
+ But disciplines have different rules and protocols concerning when and how to cite sources.
+ For example, some disciplines use footnotes, whereas others use parenthetical in-text citations.
+ Some require complete bibliographic information on all works consulted, whereas others require
+ only a list of works cited.
+ For engineers, IEEE is the most commonly used style, while education, psychology, and sciences
+ usually follow APA.
+ There are some other widely accepted styles like MLA and Chicago, and many journals have
+ their own style requirements, too.
+ What are the differences between these styles?
+ This is an article in an IEEE journal.
+ In the end is the reference section.
+ All the sources for the information the authors use in the article are listed here.
+ Each source reference is listed after a number.
+ In the body of the article, when we mention that source in the text, we only need to put
+ the number in square brackets, like this.
+ This is the typical IEEE in-text citation.
+ Compare the IEEE style with the APA style for in-text citation.
+ You can see that, instead of numbers, APA puts the author's names and the published
+ year between the parenthesis.
+ Surely, there are some slight differences in the reference list, too.
+ But both styles have the basic information included.
+ Author names, article title, journal information, year of publication.
+ The preference in each discipline or each journal is based on the long-term tradition
+ in that field.
+ So, check the journals and reports in your field, and see what style they follow and
+ try to follow them.
+ Do we need to type down each reference information, word by word, or by ourselves?
+ No.
+ Most of the online databases offer citations with just a click.
+ With a click, you jump to here.
+ Most of the time, you can choose between a few styles, and there are some apps to help
+ you manage your references.

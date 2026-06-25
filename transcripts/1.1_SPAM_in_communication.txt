@@ -1,0 +1,135 @@
+ What are the major factors that we shall take into consideration when we communicate?
+ They are SPAM, Speaker, Purpose, Audience, and Medium.
+ What role do these factors play when we communicate?
+ Technical communication is usually different from everyday communication.
+ More often than not, there is a major information giver, which we call a speaker.
+ This speaker talks to the audience for purpose, the audience responses, and gives some feedback to the speaker.
+ And this process is down while some specific medium, like an over-telephone conversation or a written e-mail.
+ An example might help us to understand these factors better.
+ This is a video clip from an American comedy called Silicon Valley.
+ In this comedy, this young man, Richard, developed a data compression platform
+ and started up a company called Pipe Piper.
+ In the video clip, he invited some people to the room and let them try this platform.
+ But these people found the platform confusing.
+ So, here Richard comes, trying to explain his platform.
+ Let's analyze the SPAM for this case of communication.
+ Who is the speaker?
+ The major information giver?
+ Richard, of course.
+ Who are the audience?
+ The information receiver?
+ These people sitting in the room.
+ Purpose?
+ Richard tries to explain how great his platform is and hopes that the audience would like to use it.
+ Medium, this is a face-to-face communication.
+ Now, let's see how Richard dates the talk.
+ It's going great.
+ They've been engaging with the platform for about an hour now.
+ They're just starting the Q&A.
+ Great. Thank you, everyone, for sharing your feelings on the revolutionary new Pipe Piper platform.
+ Now, Bernice, you say here that you were totally freaked out by the platform.
+ What specifically totally freaked you out?
+ Everything. Just every single thing about it.
+ Just like how it worked.
+ Now, who else found themselves totally freaked out by this platform?
+ Barry, Warren, Natalie, Martina, Gwen, Amy, Walker, and Clay.
+ You were all totally freaked out.
+ Was anyone not totally freaked out, Clark?
+ Good. What was your reaction?
+ It just made me feel stupid.
+ This file sync thing is confusing.
+ When I put videos into my main folder, it says it uploaded them, but then I didn't see where they went.
+ It said stuff was on my phone and my iPad, but when I looked at the memory, it said 0K used, so stuff wasn't on there.
+ That's the platform. He's describing the platform and what's great about it.
+ Clearly, he doesn't get it. Clearly, none of these people get it.
+ Maybe this is a bad group.
+ This is the fifth one today, and it's the least hostile reaction we've seen.
+ Okay. Well, everyone that I showed the beta 2 loved it. Loved.
+ Oh, shit.
+ What?
+ Who did you give the beta 2? Your friends? Engineers?
+ Well, yeah, Monica. I wanted to give it to people who would understand what I'm trying to do so I could get useful feedback.
+ And with all due respect, I gave it to you, the one person without a computing background, and you said it felt engineered.
+ Oh, shit.
+ Yeah, you're trying to sell the platform to regular people, but you never actually put it in the hands of regular people, like them.
+ Shouldn't there be a download button? Did they honestly forget to add a download button?
+ You know, Richard, why don't we just go...
+ I mean, who designed this thing?
+ I did. I designed it.
+ Excuse me. Who are you?
+ Uh, my name is Richard Hendricks. I'm the CEO of PiPiCo.
+ Oh, you're the one who forgot the download button.
+ Yes. But no. No, actually, there is no download button because, um, well, you don't need a download button or pass that.
+ I mean, that's the old thing. This guy actually, he should have told you that.
+ I'm a moderator. I'm not an advocate.
+ Okay, well, with Pied Piper, you don't need to download anything or send anything at all, anywhere.
+ Because the second you take a photo or a video or compose a text message, it's on all of your devices instantly.
+ So it's all on my phone?
+ Yes.
+ Wong, it says zero KUs, so it's not on there.
+ Aha! Aha! Yes, well, that's the best part about the platform, right there. Yes.
+ Because you're right, it's not actually on the phone. But you don't need it to be on the phone.
+ If you can see it on the phone, even though there's nothing there at all.
+ But where the hell is it?
+ Everywhere. And nowhere. Sort of.
+ Okay, let me, uh, let me just take a step back here and explain it in a simpler way.
+ Um, sorry, what was your name?
+ Bernice.
+ Bernice, what did you have for breakfast today?
+ Scrambled eggs.
+ Scrambled eggs. And what's in the eggs?
+ Electrons, right? And we all know how electrons exist in orbitals.
+ Multivalent states? No? No one knows this?
+ Okay. Okay, that's fine. That example, that's on me. I'll, I'm going to use the whiteboard here.
+ You know, so you're going to love it. Okay.
+ Then, once we hit a critical mass of users, the volume of data moving through the system will enable the neural net to start optimizing the platform.
+ It will actually get smarter and faster all on its own.
+ Will you call this a successful communication?
+ We can see from the faces that Richard's effort to communicate is a total failure.
+ What's wrong? Let's look at the speaker.
+ What kind of person is he? He is the CEO of the platform.
+ He is also an engineer and a designer of the platform.
+ So he knows much about the technology behind the platform.
+ Who are the audience? They are regular people who do not have any computing background.
+ Do they need any knowledge about the computer in order to use the platform?
+ Well, no. This platform is designed for the use of regular people.
+ Everybody, with or without computing knowledge, are supposed to use it with comfort.
+ Then, how could Richard achieve his purpose?
+ What caused the failure of the communication?
+ Let's take his answer to this question as an example and see if we can find out anything wrong.
+ First, vocabulary. Electrons, arbiters, multivalent states.
+ When you talk about eggs, will you expect to hear these words?
+ These words are technical terms, or we can call them jargon.
+ They are the words used by professionals in a specific field, not by regular people.
+ Can the audience understand these words? I doubt it.
+ Then, sentence structure.
+ Pay attention to the underlying part. This is the subject of the sentence. It's very long.
+ We might be able to understand it when we read the words.
+ But when you hear them in the conversation, it might be difficult for you to follow, not to mention to catch the idea.
+ Usually, we don't use subjects this long while talking.
+ Now, let's look at the information embedded in these words.
+ Do you think that in order to use the platform, the audience need to know so much about the theories behind it?
+ I would like to call this irrelevant information.
+ Actually, the question itself is a wrong question to ask.
+ Richard's purpose for this communication should be to let the audience know how easy and convenient it is to use this platform.
+ This audience are regular people without computing background.
+ It will be very difficult for them to understand the theories behind the platform.
+ And to use the platform, they don't need to understand the theories behind it.
+ So in this case, Richard should speak more as a salesperson instead of a professional engineer.
+ He should show the audience how to use the platform with everyday words, simple sentence structures, and less complicated information.
+ However, Richard didn't take his purpose and his audience into consideration.
+ He talks to them exactly in the way he talks with other computer engineers.
+ This wrong choice with vocabulary, sentence structure, and information leads to his failure in this communication.
+ So, you can see successful communication in English is not only about language proficiency.
+ We shall take all the four important factors into consideration.
+ What identity should I take when I speak?
+ What purpose do I plan to achieve?
+ What is the feature of the chosen medium?
+ And the most important factor to consider?
+ Audience.
+ That is, who do we talk to?
+ This who almost decides how we communicate?
+ So, before you start any communication, try to analyze the SPAM involved in that.
+ With different audience, different purpose, different medium, or different speaker identity, you talk differently.
+ You choose different words, you use different sentence structures, and you include different information.
+ You use a variety of language which is specific for the occasion.

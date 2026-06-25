@@ -1,0 +1,912 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17600
+			},
+			"text": " We often need to introduce ourselves."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 25340
+			},
+			"text": " Sometimes we want to hear to do so, when we try to build up new connections with people"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,340",
+				"to": "00:00:28,400"
+			},
+			"offsets": {
+				"from": 25340,
+				"to": 28400
+			},
+			"text": " we didn't know."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,400",
+				"to": "00:00:36,680"
+			},
+			"offsets": {
+				"from": 28400,
+				"to": 36680
+			},
+			"text": " Sometimes we are required to tell who we are and what we do with limited words, like in"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,680",
+				"to": "00:00:41,240"
+			},
+			"offsets": {
+				"from": 36680,
+				"to": 41240
+			},
+			"text": " an interview or at a meeting."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,240",
+				"to": "00:00:48,840"
+			},
+			"offsets": {
+				"from": 41240,
+				"to": 48840
+			},
+			"text": " A good self-introduction creates a nice first impression on the people we are interacting"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,840",
+				"to": "00:00:55,400"
+			},
+			"offsets": {
+				"from": 48840,
+				"to": 55400
+			},
+			"text": " with and helps us to build up connections with them."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,400",
+				"to": "00:01:04,200"
+			},
+			"offsets": {
+				"from": 55400,
+				"to": 64200
+			},
+			"text": " Then what is a good self-introduction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,200",
+				"to": "00:01:05,800"
+			},
+			"offsets": {
+				"from": 64200,
+				"to": 65800
+			},
+			"text": " How about this one?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,800",
+				"to": "00:01:13,840"
+			},
+			"offsets": {
+				"from": 65800,
+				"to": 73840
+			},
+			"text": " I'm Hanmin Mei, I'm 22 years old, there are three members in my family, I'm a student"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,840",
+				"to": "00:01:19,640"
+			},
+			"offsets": {
+				"from": 73840,
+				"to": 79640
+			},
+			"text": " of ABC University, my major is English, I like reading."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,640",
+				"to": "00:01:25,440"
+			},
+			"offsets": {
+				"from": 79640,
+				"to": 85440
+			},
+			"text": " I'm quite sure you did something like this, didn't you?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,440",
+				"to": "00:01:29,640"
+			},
+			"offsets": {
+				"from": 85440,
+				"to": 89640
+			},
+			"text": " Is this a good self-introduction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,640",
+				"to": "00:01:39,520"
+			},
+			"offsets": {
+				"from": 89640,
+				"to": 99520
+			},
+			"text": " Maybe yes for an elementary school student, but definitely not for an adult, not to mention"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,520",
+				"to": "00:01:41,020"
+			},
+			"offsets": {
+				"from": 99520,
+				"to": 101020
+			},
+			"text": " a professional."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,020",
+				"to": "00:01:51,460"
+			},
+			"offsets": {
+				"from": 101020,
+				"to": 111460
+			},
+			"text": " Then, how about this one, I'm Hanmin Mei, an English major at ABC University, reading"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,460",
+				"to": "00:01:53,460"
+			},
+			"offsets": {
+				"from": 111460,
+				"to": 113460
+			},
+			"text": " is my biggest hobby."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,460",
+				"to": "00:02:02,020"
+			},
+			"offsets": {
+				"from": 113460,
+				"to": 122020
+			},
+			"text": " 80% of the time you will find me with my nose deep into a book."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,020",
+				"to": "00:02:10,360"
+			},
+			"offsets": {
+				"from": 122020,
+				"to": 130360
+			},
+			"text": " Traveling is also a major passion of mine, I spend a lot of my free time planning out"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,360",
+				"to": "00:02:20,920"
+			},
+			"offsets": {
+				"from": 130360,
+				"to": 140920
+			},
+			"text": " future adventures, I would love to travel through South Africa sometimes, especially Argentina."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,920",
+				"to": "00:02:30,080"
+			},
+			"offsets": {
+				"from": 140920,
+				"to": 150080
+			},
+			"text": " Something about the culture just speaks to me, not to mention they made fantastic wine."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,080",
+				"to": "00:02:36,580"
+			},
+			"offsets": {
+				"from": 150080,
+				"to": 156580
+			},
+			"text": " This one is much better than the one we read just now, don't you think so?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,580",
+				"to": "00:02:45,100"
+			},
+			"offsets": {
+				"from": 156580,
+				"to": 165100
+			},
+			"text": " While I was reading this paragraph, images of a pretty girl reading and traveling around"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,100",
+				"to": "00:02:53,580"
+			},
+			"offsets": {
+				"from": 165100,
+				"to": 173580
+			},
+			"text": " would conjure up in my mind, but can you introduce yourself like this, when you are looking for"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,580",
+				"to": "00:02:55,580"
+			},
+			"offsets": {
+				"from": 173580,
+				"to": 175580
+			},
+			"text": " a job?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,580",
+				"to": "00:02:57,980"
+			},
+			"offsets": {
+				"from": 175580,
+				"to": 177980
+			},
+			"text": " Probably not."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,980",
+				"to": "00:03:06,100"
+			},
+			"offsets": {
+				"from": 177980,
+				"to": 186100
+			},
+			"text": " For a job interview, you need to be more professional, and talk more about your academic and professional"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,100",
+				"to": "00:03:07,100"
+			},
+			"offsets": {
+				"from": 186100,
+				"to": 187100
+			},
+			"text": " achievements."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,100",
+				"to": "00:03:18,060"
+			},
+			"offsets": {
+				"from": 187100,
+				"to": 198060
+			},
+			"text": " But, if you hear this in a reading club gathering or on a dating website, will you call it a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,060",
+				"to": "00:03:19,060"
+			},
+			"offsets": {
+				"from": 198060,
+				"to": 199060
+			},
+			"text": " good self-introduction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,060",
+				"to": "00:03:28,980"
+			},
+			"offsets": {
+				"from": 199060,
+				"to": 208980
+			},
+			"text": " I would say yes, because this introduction helps us to know what kind of person she is"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,980",
+				"to": "00:03:30,780"
+			},
+			"offsets": {
+				"from": 208980,
+				"to": 210780
+			},
+			"text": " in everyday life."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,780",
+				"to": "00:03:38,940"
+			},
+			"offsets": {
+				"from": 210780,
+				"to": 218940
+			},
+			"text": " Here, we have another example, I am applying for the receptionist position advertised in"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,940",
+				"to": "00:03:46,700"
+			},
+			"offsets": {
+				"from": 218940,
+				"to": 226700
+			},
+			"text": " the local paper, I am an excellent candidate for the job because of my significant secretarial"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,700",
+				"to": "00:03:52,820"
+			},
+			"offsets": {
+				"from": 226700,
+				"to": 232820
+			},
+			"text": " experience, good language skills, and a sense of organization."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,820",
+				"to": "00:03:56,380"
+			},
+			"offsets": {
+				"from": 232820,
+				"to": 236380
+			},
+			"text": " Is this a good piece of self-introduction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,380",
+				"to": "00:04:04,180"
+			},
+			"offsets": {
+				"from": 236380,
+				"to": 244180
+			},
+			"text": " It's not difficult to tell that these sentences must be part of an application page."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,180",
+				"to": "00:04:11,780"
+			},
+			"offsets": {
+				"from": 244180,
+				"to": 251780
+			},
+			"text": " It's not difficult to tell that these sentences must be part of an application letter."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,780",
+				"to": "00:04:21,780"
+			},
+			"offsets": {
+				"from": 251780,
+				"to": 261780
+			},
+			"text": " The position is receptionist, the three qualifications it highlights are secretarial experience, language"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,780",
+				"to": "00:04:31,260"
+			},
+			"offsets": {
+				"from": 261780,
+				"to": 271260
+			},
+			"text": " skills, and a sense of organization, all important qualifications for a receptionist."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,260",
+				"to": "00:04:39,780"
+			},
+			"offsets": {
+				"from": 271260,
+				"to": 279780
+			},
+			"text": " This is a typical self-introduction in an application letter, and a good one."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,780",
+				"to": "00:04:48,340"
+			},
+			"offsets": {
+				"from": 279780,
+				"to": 288340
+			},
+			"text": " Another self-introduction for the same receptionist position, I am applying for the receptionist"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,340",
+				"to": "00:04:53,200"
+			},
+			"offsets": {
+				"from": 288340,
+				"to": 293200
+			},
+			"text": " position that is currently open in the company."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,200",
+				"to": "00:05:01,500"
+			},
+			"offsets": {
+				"from": 293200,
+				"to": 301500
+			},
+			"text": " As you are aware, I have worked as a temporary employee with your company in this position"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,500",
+				"to": "00:05:02,500"
+			},
+			"offsets": {
+				"from": 301500,
+				"to": 302500
+			},
+			"text": " before."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,500",
+				"to": "00:05:11,700"
+			},
+			"offsets": {
+				"from": 302500,
+				"to": 311700
+			},
+			"text": " As such, I not only have experience at the knowledge of this position, but also already"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,700",
+				"to": "00:05:19,420"
+			},
+			"offsets": {
+				"from": 311700,
+				"to": 319420
+			},
+			"text": " understand the companies needs and requirements for this job."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,420",
+				"to": "00:05:29,460"
+			},
+			"offsets": {
+				"from": 319420,
+				"to": 329460
+			},
+			"text": " This paragraph reads like the so-called academic oral, a semi-formal style, a style for informal"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,460",
+				"to": "00:05:34,700"
+			},
+			"offsets": {
+				"from": 329460,
+				"to": 334700
+			},
+			"text": " written communication, and formal oral communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,700",
+				"to": "00:05:43,940"
+			},
+			"offsets": {
+				"from": 334700,
+				"to": 343940
+			},
+			"text": " So, in a formal job interview, this can be a good self-introduction."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,940",
+				"to": "00:05:49,940"
+			},
+			"offsets": {
+				"from": 343940,
+				"to": 349940
+			},
+			"text": " Is it possible to see this paragraph in a written application?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,940",
+				"to": "00:05:51,940"
+			},
+			"offsets": {
+				"from": 349940,
+				"to": 351940
+			},
+			"text": " Surely yes."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,940",
+				"to": "00:06:01,620"
+			},
+			"offsets": {
+				"from": 351940,
+				"to": 361620
+			},
+			"text": " Imagine this, you worked as a temporary employee in this company, and for some reason, you"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,620",
+				"to": "00:06:07,100"
+			},
+			"offsets": {
+				"from": 361620,
+				"to": 367100
+			},
+			"text": " became kind of a friend to the HR of this company."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,100",
+				"to": "00:06:15,900"
+			},
+			"offsets": {
+				"from": 367100,
+				"to": 375900
+			},
+			"text": " Now, you heard that this position is open, so you write an email to this HR, and in this"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,900",
+				"to": "00:06:25,300"
+			},
+			"offsets": {
+				"from": 375900,
+				"to": 385300
+			},
+			"text": " email, you might be able to use this semi-formal style, because you are familiar with each"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,300",
+				"to": "00:06:26,300"
+			},
+			"offsets": {
+				"from": 385300,
+				"to": 386300
+			},
+			"text": " other."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:26,300",
+				"to": "00:06:35,700"
+			},
+			"offsets": {
+				"from": 386300,
+				"to": 395700
+			},
+			"text": " Have you noticed that though this paragraph is less formal than the one we read just now,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,700",
+				"to": "00:06:41,220"
+			},
+			"offsets": {
+				"from": 395700,
+				"to": 401220
+			},
+			"text": " it still covers the most important information for a self-introduction."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:41,220",
+				"to": "00:06:50,780"
+			},
+			"offsets": {
+				"from": 401220,
+				"to": 410780
+			},
+			"text": " It states the purpose of the application clearly, applying for the reception list position"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:50,780",
+				"to": "00:06:55,620"
+			},
+			"offsets": {
+				"from": 410780,
+				"to": 415620
+			},
+			"text": " that is currently open."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:55,620",
+				"to": "00:07:02,620"
+			},
+			"offsets": {
+				"from": 415620,
+				"to": 422620
+			},
+			"text": " It also highlights my advantages, experience and knowledge of the position, thus better"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,620",
+				"to": "00:07:08,380"
+			},
+			"offsets": {
+				"from": 422620,
+				"to": 428380
+			},
+			"text": " understanding of the company's needs and requirements."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:08,380",
+				"to": "00:07:14,260"
+			},
+			"offsets": {
+				"from": 428380,
+				"to": 434260
+			},
+			"text": " Now, simplify, what do you think of this?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,260",
+				"to": "00:07:18,660"
+			},
+			"offsets": {
+				"from": 434260,
+				"to": 438660
+			},
+			"text": " Well, the purpose is clearly stated."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:18,660",
+				"to": "00:07:27,380"
+			},
+			"offsets": {
+				"from": 438660,
+				"to": 447380
+			},
+			"text": " The advantages are highlighted, experience, language skill, sense of organization."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,380",
+				"to": "00:07:35,300"
+			},
+			"offsets": {
+				"from": 447380,
+				"to": 455300
+			},
+			"text": " But when you use these sentences, when you are applying for this position, this is a"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,300",
+				"to": "00:07:44,540"
+			},
+			"offsets": {
+				"from": 455300,
+				"to": 464540
+			},
+			"text": " typical informal style, so there is almost no possibility that you use this paragraph"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,540",
+				"to": "00:07:53,260"
+			},
+			"offsets": {
+				"from": 464540,
+				"to": 473260
+			},
+			"text": " in a piece of written application, but in an oral interview, probably, it is good to"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:53,260",
+				"to": "00:07:56,780"
+			},
+			"offsets": {
+				"from": 473260,
+				"to": 476780
+			},
+			"text": " use these sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,780",
+				"to": "00:08:04,500"
+			},
+			"offsets": {
+				"from": 476780,
+				"to": 484500
+			},
+			"text": " So you can see that, actually, there is no good introduction or bad introduction."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,500",
+				"to": "00:08:09,860"
+			},
+			"offsets": {
+				"from": 484500,
+				"to": 489860
+			},
+			"text": " It is all about one word, appropriateness."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:09,860",
+				"to": "00:08:22,340"
+			},
+			"offsets": {
+				"from": 489860,
+				"to": 502340
+			},
+			"text": " Appropriateness is usually defined as a quality of being suitable or proper in a certain circumstance."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,340",
+				"to": "00:08:29,260"
+			},
+			"offsets": {
+				"from": 502340,
+				"to": 509260
+			},
+			"text": " Everything we studied about the communication considerations is about how to communicate"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,260",
+				"to": "00:08:32,060"
+			},
+			"offsets": {
+				"from": 509260,
+				"to": 512060
+			},
+			"text": " in an appropriate way."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,060",
+				"to": "00:08:40,420"
+			},
+			"offsets": {
+				"from": 512060,
+				"to": 520420
+			},
+			"text": " That is, we need to present the right information in the right language style."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,420",
+				"to": "00:08:47,460"
+			},
+			"offsets": {
+				"from": 520420,
+				"to": 527460
+			},
+			"text": " Whenever we introduce ourselves, we need to ask the three questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:47,460",
+				"to": "00:08:50,460"
+			},
+			"offsets": {
+				"from": 527460,
+				"to": 530460
+			},
+			"text": " What kind of context is it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,460",
+				"to": "00:08:53,660"
+			},
+			"offsets": {
+				"from": 530460,
+				"to": 533660
+			},
+			"text": " What information should be included?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:53,660",
+				"to": "00:09:05,020"
+			},
+			"offsets": {
+				"from": 533660,
+				"to": 545020
+			},
+			"text": " And what is the appropriate language style?"
+		}
+	]
+}

@@ -1,0 +1,1759 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:20,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20160
+			},
+			"text": " We have learned that the four factors, speaker, purpose, audience, and medium, decide what"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,160",
+				"to": "00:00:29,000"
+			},
+			"offsets": {
+				"from": 20160,
+				"to": 29000
+			},
+			"text": " style of language we shall take in communication, and mostly in the formality spectrum."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,000",
+				"to": "00:00:40,480"
+			},
+			"offsets": {
+				"from": 29000,
+				"to": 40480
+			},
+			"text": " Our oral talks are between informal and neutral, and we use neutral to formal styles for our writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,480",
+				"to": "00:00:47,800"
+			},
+			"offsets": {
+				"from": 40480,
+				"to": 47800
+			},
+			"text": " In technical communication, we usually don't have that many chances to be too informal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:54,840"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 54840
+			},
+			"text": " so mostly the language style is between semi-informal and formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,840",
+				"to": "00:01:04,840"
+			},
+			"offsets": {
+				"from": 54840,
+				"to": 64840
+			},
+			"text": " Now, let's apply what we have learned into practice and try to analyze some communication cases."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,840",
+				"to": "00:01:15,840"
+			},
+			"offsets": {
+				"from": 64840,
+				"to": 75840
+			},
+			"text": " This is the famous TED Talk given in 2011, a very successful oral presentation on the big data study."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,840",
+				"to": "00:01:23,840"
+			},
+			"offsets": {
+				"from": 75840,
+				"to": 83840
+			},
+			"text": " Let's start the analysis with the four factors, SPAM, for the communication,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,840",
+				"to": "00:01:27,840"
+			},
+			"offsets": {
+				"from": 83840,
+				"to": 87840
+			},
+			"text": " and answer these four questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,840",
+				"to": "00:01:29,840"
+			},
+			"offsets": {
+				"from": 87840,
+				"to": 89840
+			},
+			"text": " Who is the speaker?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,840",
+				"to": "00:01:32,840"
+			},
+			"offsets": {
+				"from": 89840,
+				"to": 92840
+			},
+			"text": " What's the purpose of this talk?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,840",
+				"to": "00:01:34,840"
+			},
+			"offsets": {
+				"from": 92840,
+				"to": 94840
+			},
+			"text": " Who are the audience?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,840",
+				"to": "00:01:38,840"
+			},
+			"offsets": {
+				"from": 94840,
+				"to": 98840
+			},
+			"text": " And what is the medium?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,840",
+				"to": "00:01:44,840"
+			},
+			"offsets": {
+				"from": 98840,
+				"to": 104840
+			},
+			"text": " The easiest question to answer might be the M medium."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,840",
+				"to": "00:01:52,840"
+			},
+			"offsets": {
+				"from": 104840,
+				"to": 112840
+			},
+			"text": " This is the TED Talk, so the medium is oral, and this is the talk to the public."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,840",
+				"to": "00:01:55,840"
+			},
+			"offsets": {
+				"from": 112840,
+				"to": 115840
+			},
+			"text": " Who is the speaker?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,840",
+				"to": "00:01:58,840"
+			},
+			"offsets": {
+				"from": 115840,
+				"to": 118840
+			},
+			"text": " The speaker is Deb Roy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,840",
+				"to": "00:02:00,840"
+			},
+			"offsets": {
+				"from": 118840,
+				"to": 120840
+			},
+			"text": " He's a data scientist."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,840",
+				"to": "00:02:07,840"
+			},
+			"offsets": {
+				"from": 120840,
+				"to": 127840
+			},
+			"text": " At the time of the talk, he was an associate professor at MIT."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,840",
+				"to": "00:02:10,840"
+			},
+			"offsets": {
+				"from": 127840,
+				"to": 130840
+			},
+			"text": " Who are the audience?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,840",
+				"to": "00:02:17,840"
+			},
+			"offsets": {
+				"from": 130840,
+				"to": 137840
+			},
+			"text": " If you have some knowledge about TED, you might know that, generally speaking,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,840",
+				"to": "00:02:23,840"
+			},
+			"offsets": {
+				"from": 137840,
+				"to": 143840
+			},
+			"text": " TED audiences are educated common people."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,840",
+				"to": "00:02:32,840"
+			},
+			"offsets": {
+				"from": 143840,
+				"to": 152840
+			},
+			"text": " They are from all lines of work, so educated general public will be the answer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,840",
+				"to": "00:02:36,840"
+			},
+			"offsets": {
+				"from": 152840,
+				"to": 156840
+			},
+			"text": " Then, what's the purpose of the talk?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,840",
+				"to": "00:02:47,840"
+			},
+			"offsets": {
+				"from": 156840,
+				"to": 167840
+			},
+			"text": " In this TED Talk, the MIT professor introduces a new method he used for data collection and analysis,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,840",
+				"to": "00:02:52,840"
+			},
+			"offsets": {
+				"from": 167840,
+				"to": 172840
+			},
+			"text": " and what he has found out with this new method."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,840",
+				"to": "00:03:06,840"
+			},
+			"offsets": {
+				"from": 172840,
+				"to": 186840
+			},
+			"text": " So probably, we can describe his purpose as to introduce a new research method and to report his research findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,840",
+				"to": "00:03:12,840"
+			},
+			"offsets": {
+				"from": 186840,
+				"to": 192840
+			},
+			"text": " How do these SPAM impact the language style?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,840",
+				"to": "00:03:24,840"
+			},
+			"offsets": {
+				"from": 192840,
+				"to": 204840
+			},
+			"text": " Speaker does not give us much clue, because a scientist might talk in a formal style or in a very casual way."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,840",
+				"to": "00:03:31,840"
+			},
+			"offsets": {
+				"from": 204840,
+				"to": 211840
+			},
+			"text": " We don't use very long and complicated sentences in oral communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,840",
+				"to": "00:03:37,840"
+			},
+			"offsets": {
+				"from": 211840,
+				"to": 217840
+			},
+			"text": " People can't understand us if we talk like that."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,840",
+				"to": "00:03:43,840"
+			},
+			"offsets": {
+				"from": 217840,
+				"to": 223840
+			},
+			"text": " So the language for the talk should be kind of informal."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,840",
+				"to": "00:03:46,840"
+			},
+			"offsets": {
+				"from": 223840,
+				"to": 226840
+			},
+			"text": " But this is a public speech."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,840",
+				"to": "00:03:50,840"
+			},
+			"offsets": {
+				"from": 226840,
+				"to": 230840
+			},
+			"text": " It's not an intimate chat between friends."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,840",
+				"to": "00:03:54,840"
+			},
+			"offsets": {
+				"from": 230840,
+				"to": 234840
+			},
+			"text": " So the language can be that informal."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,840",
+				"to": "00:03:59,840"
+			},
+			"offsets": {
+				"from": 234840,
+				"to": 239840
+			},
+			"text": " And the purpose is to introduce a scientific research."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,840",
+				"to": "00:04:06,840"
+			},
+			"offsets": {
+				"from": 239840,
+				"to": 246840
+			},
+			"text": " So technical terms or jargon cannot be avoided."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,840",
+				"to": "00:04:10,840"
+			},
+			"offsets": {
+				"from": 246840,
+				"to": 250840
+			},
+			"text": " Some formal features."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,840",
+				"to": "00:04:18,840"
+			},
+			"offsets": {
+				"from": 250840,
+				"to": 258840
+			},
+			"text": " Fortunately, the audience are usually educated, or even well-educated."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,840",
+				"to": "00:04:23,840"
+			},
+			"offsets": {
+				"from": 258840,
+				"to": 263840
+			},
+			"text": " Even though they are not experts in the field of data science,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,840",
+				"to": "00:04:32,840"
+			},
+			"offsets": {
+				"from": 263840,
+				"to": 272840
+			},
+			"text": " we have some basic background knowledge about data and scientific studies."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,840",
+				"to": "00:04:40,840"
+			},
+			"offsets": {
+				"from": 272840,
+				"to": 280840
+			},
+			"text": " They don't expect a very informal style for a talk about a scientific study."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,840",
+				"to": "00:04:48,840"
+			},
+			"offsets": {
+				"from": 280840,
+				"to": 288840
+			},
+			"text": " But our presentation cannot be too professional or too formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,840",
+				"to": "00:04:51,840"
+			},
+			"offsets": {
+				"from": 288840,
+				"to": 291840
+			},
+			"text": " Looks confusing?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,840",
+				"to": "00:04:58,840"
+			},
+			"offsets": {
+				"from": 291840,
+				"to": 298840
+			},
+			"text": " Let's listen to the talk and see how the speaker deal with the situation."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,840",
+				"to": "00:05:07,840"
+			},
+			"offsets": {
+				"from": 298840,
+				"to": 307840
+			},
+			"text": " Remember how to study the language style, vocabulary, sentence, and information."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,840",
+				"to": "00:05:17,840"
+			},
+			"offsets": {
+				"from": 307840,
+				"to": 317840
+			},
+			"text": " Now, let's listen to a few words from the talk and study the language that Roy uses."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,840",
+				"to": "00:05:24,840"
+			},
+			"offsets": {
+				"from": 317840,
+				"to": 324840
+			},
+			"text": " This moment and thousands of other moments special for us were captured in our home"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,840",
+				"to": "00:05:29,840"
+			},
+			"offsets": {
+				"from": 324840,
+				"to": 329840
+			},
+			"text": " because in every room in the house, if you look up, you see a camera and a microphone."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,840",
+				"to": "00:05:33,840"
+			},
+			"offsets": {
+				"from": 329840,
+				"to": 333840
+			},
+			"text": " And if you look down, you get this bird's eye view of the room."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,840",
+				"to": "00:05:43,840"
+			},
+			"offsets": {
+				"from": 333840,
+				"to": 343840
+			},
+			"text": " Here's our living room, the baby bedroom, kitchen, dining room, and the rest of the house."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,840",
+				"to": "00:05:49,840"
+			},
+			"offsets": {
+				"from": 343840,
+				"to": 349840
+			},
+			"text": " And all of these fed into a disk array that was designed for continuous capture."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,840",
+				"to": "00:05:57,840"
+			},
+			"offsets": {
+				"from": 349840,
+				"to": 357840
+			},
+			"text": " Here we are flying through a day in our home as we move from sunlit morning through incandescent evening,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,840",
+				"to": "00:06:01,840"
+			},
+			"offsets": {
+				"from": 357840,
+				"to": 361840
+			},
+			"text": " and finally lights out for the day."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,840",
+				"to": "00:06:06,840"
+			},
+			"offsets": {
+				"from": 361840,
+				"to": 366840
+			},
+			"text": " Over the course of three years, we recorded eight to ten hours a day,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,840",
+				"to": "00:06:12,840"
+			},
+			"offsets": {
+				"from": 366840,
+				"to": 372840
+			},
+			"text": " amassing roughly a quarter million hours of multitrack audio and video."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,840",
+				"to": "00:06:17,840"
+			},
+			"offsets": {
+				"from": 372840,
+				"to": 377840
+			},
+			"text": " First, let's see what kind of words are used."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,840",
+				"to": "00:06:22,840"
+			},
+			"offsets": {
+				"from": 377840,
+				"to": 382840
+			},
+			"text": " Well, most of the words here are simple everyday words."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,840",
+				"to": "00:06:38,840"
+			},
+			"offsets": {
+				"from": 382840,
+				"to": 398840
+			},
+			"text": " However, we can also see technical terms, words like continuous capture, or incandescent evening, or multitrack."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:38,840",
+				"to": "00:06:47,840"
+			},
+			"offsets": {
+				"from": 398840,
+				"to": 407840
+			},
+			"text": " This mix of simple words and terms is a typical feature of the so-called academic oral style."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:47,840",
+				"to": "00:06:54,840"
+			},
+			"offsets": {
+				"from": 407840,
+				"to": 414840
+			},
+			"text": " The sentence structures also show the mixed style of formal and informal features."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,840",
+				"to": "00:06:58,840"
+			},
+			"offsets": {
+				"from": 414840,
+				"to": 418840
+			},
+			"text": " The first sentence is a typical written style."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:58,840",
+				"to": "00:07:06,840"
+			},
+			"offsets": {
+				"from": 418840,
+				"to": 426840
+			},
+			"text": " It has a very long subject, and word captured, passive voice."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:06,840",
+				"to": "00:07:14,840"
+			},
+			"offsets": {
+				"from": 426840,
+				"to": 434840
+			},
+			"text": " And a clause, because, but the style changes from the second sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,840",
+				"to": "00:07:20,840"
+			},
+			"offsets": {
+				"from": 434840,
+				"to": 440840
+			},
+			"text": " If you, you'd. If you, you'd."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,840",
+				"to": "00:07:24,840"
+			},
+			"offsets": {
+				"from": 440840,
+				"to": 444840
+			},
+			"text": " Short sentences with you as a subject."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,840",
+				"to": "00:07:29,840"
+			},
+			"offsets": {
+				"from": 444840,
+				"to": 449840
+			},
+			"text": " Typical conversation between friends."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,840",
+				"to": "00:07:41,840"
+			},
+			"offsets": {
+				"from": 449840,
+				"to": 461840
+			},
+			"text": " With these sentences, the speaker guides us in his house and helps us to understand how he collected data for his research."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,840",
+				"to": "00:07:51,840"
+			},
+			"offsets": {
+				"from": 461840,
+				"to": 471840
+			},
+			"text": " He uses mostly active voice, telling us what he and his team did to sum up."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,840",
+				"to": "00:08:03,840"
+			},
+			"offsets": {
+				"from": 471840,
+				"to": 483840
+			},
+			"text": " This talk uses mostly short simple sentences, with a few long complicated sentences, occasionally."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,840",
+				"to": "00:08:10,840"
+			},
+			"offsets": {
+				"from": 483840,
+				"to": 490840
+			},
+			"text": " And for information, this is a brief introduction to the research method."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,840",
+				"to": "00:08:17,840"
+			},
+			"offsets": {
+				"from": 490840,
+				"to": 497840
+			},
+			"text": " A general introduction without many specific technical details."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:17,840",
+				"to": "00:08:22,840"
+			},
+			"offsets": {
+				"from": 497840,
+				"to": 502840
+			},
+			"text": " It only gives us a basic idea about the research."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,840",
+				"to": "00:08:30,840"
+			},
+			"offsets": {
+				"from": 502840,
+				"to": 510840
+			},
+			"text": " It's impossible for us to repeat the study with these little details."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:30,840",
+				"to": "00:08:38,840"
+			},
+			"offsets": {
+				"from": 510840,
+				"to": 518840
+			},
+			"text": " This general information is also a feature of academic oral style."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,840",
+				"to": "00:08:51,840"
+			},
+			"offsets": {
+				"from": 518840,
+				"to": 531840
+			},
+			"text": " So, to sum up, this TED talk shows a typical academic oral style, for typical oral communication in the professional field."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:51,840",
+				"to": "00:08:56,840"
+			},
+			"offsets": {
+				"from": 531840,
+				"to": 536840
+			},
+			"text": " The language style shows a mixed feature."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,840",
+				"to": "00:09:04,840"
+			},
+			"offsets": {
+				"from": 536840,
+				"to": 544840
+			},
+			"text": " Mostly, simple words are used, but there are technical terms here and there."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,840",
+				"to": "00:09:15,840"
+			},
+			"offsets": {
+				"from": 544840,
+				"to": 555840
+			},
+			"text": " Usually, simple and short sentences are used, with you and we as a subject, and active voice."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:15,840",
+				"to": "00:09:22,840"
+			},
+			"offsets": {
+				"from": 555840,
+				"to": 562840
+			},
+			"text": " But there might be some long and complicated sentences, and passive voice."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:22,840",
+				"to": "00:09:28,840"
+			},
+			"offsets": {
+				"from": 562840,
+				"to": 568840
+			},
+			"text": " For information choice, only general information is given."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:28,840",
+				"to": "00:09:35,840"
+			},
+			"offsets": {
+				"from": 568840,
+				"to": 575840
+			},
+			"text": " This mixed style is typical for academic oral presentations."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:35,840",
+				"to": "00:09:41,840"
+			},
+			"offsets": {
+				"from": 575840,
+				"to": 581840
+			},
+			"text": " If we need to find a place for this academic oral in the spectrum of formality,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:41,840",
+				"to": "00:09:54,840"
+			},
+			"offsets": {
+				"from": 581840,
+				"to": 594840
+			},
+			"text": " probably we can put it here, mostly neutral, with more informal features, and some formal features."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:54,840",
+				"to": "00:10:01,840"
+			},
+			"offsets": {
+				"from": 594840,
+				"to": 601840
+			},
+			"text": " Actually, the speaker Deb Roy didn't only report his research in the TED talk."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,840",
+				"to": "00:10:09,840"
+			},
+			"offsets": {
+				"from": 601840,
+				"to": 609840
+			},
+			"text": " He had published some papers in academic journals based on the same project."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:09,840",
+				"to": "00:10:12,840"
+			},
+			"offsets": {
+				"from": 609840,
+				"to": 612840
+			},
+			"text": " Here is one of the papers."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:12,840",
+				"to": "00:10:19,840"
+			},
+			"offsets": {
+				"from": 612840,
+				"to": 619840
+			},
+			"text": " Let's take the paper and the example, and analyze the language used in it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:19,840",
+				"to": "00:10:26,840"
+			},
+			"offsets": {
+				"from": 619840,
+				"to": 626840
+			},
+			"text": " First, the same four questions. Speaker, or here, we call them authors."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:26,840",
+				"to": "00:10:31,840"
+			},
+			"offsets": {
+				"from": 626840,
+				"to": 631840
+			},
+			"text": " Purpose, audience, and medium."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:31,840",
+				"to": "00:10:39,840"
+			},
+			"offsets": {
+				"from": 631840,
+				"to": 639840
+			},
+			"text": " This time, the medium is written. The speaker is the first author of the paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:39,840",
+				"to": "00:10:49,840"
+			},
+			"offsets": {
+				"from": 639840,
+				"to": 649840
+			},
+			"text": " Usually, we have more than one author for a published paper, especially in the field of science and technology."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:49,840",
+				"to": "00:11:00,840"
+			},
+			"offsets": {
+				"from": 649840,
+				"to": 660840
+			},
+			"text": " The purpose of the article is the same as the TED talk, to introduce a new method and to report the research findings."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:00,840",
+				"to": "00:11:07,840"
+			},
+			"offsets": {
+				"from": 660840,
+				"to": 667840
+			},
+			"text": " But the audience is different. Who would read the paper in an academic journal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:07,840",
+				"to": "00:11:11,840"
+			},
+			"offsets": {
+				"from": 667840,
+				"to": 671840
+			},
+			"text": " Of course, the researchers in the same field."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:11,840",
+				"to": "00:11:21,840"
+			},
+			"offsets": {
+				"from": 671840,
+				"to": 681840
+			},
+			"text": " They might be experts in the field, or at least, they have enough knowledge about the topic."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:21,840",
+				"to": "00:11:27,840"
+			},
+			"offsets": {
+				"from": 681840,
+				"to": 687840
+			},
+			"text": " Now, let's read how this paper describes the data collection process."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:27,840",
+				"to": "00:11:39,840"
+			},
+			"offsets": {
+				"from": 687840,
+				"to": 699840
+			},
+			"text": " 11 omnidirectional megapixel resolution color digital video cameras have been embedded in the ceilings of each room of the participant's house."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:39,840",
+				"to": "00:11:43,840"
+			},
+			"offsets": {
+				"from": 699840,
+				"to": 703840
+			},
+			"text": " Wow, have you found the difference here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:43,840",
+				"to": "00:11:51,840"
+			},
+			"offsets": {
+				"from": 703840,
+				"to": 711840
+			},
+			"text": " Let's compare the words with the TED talk, in the talk, a camera, and a microphone."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:51,840",
+				"to": "00:12:07,840"
+			},
+			"offsets": {
+				"from": 711840,
+				"to": 727840
+			},
+			"text": " In the paper, 11 omnidirectional megapixel resolution color digital video cameras sell many technical terms, so much detailed information."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:07,840",
+				"to": "00:12:10,840"
+			},
+			"offsets": {
+				"from": 727840,
+				"to": 730840
+			},
+			"text": " What about the sentence structure?"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:10,840",
+				"to": "00:12:15,840"
+			},
+			"offsets": {
+				"from": 730840,
+				"to": 735840
+			},
+			"text": " The sentence structures are different, too."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:15,840",
+				"to": "00:12:30,840"
+			},
+			"offsets": {
+				"from": 735840,
+				"to": 750840
+			},
+			"text": " In the talk, a lot of use in this published paper have been embedded, is recorded, will be analyzed, is shown."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:30,840",
+				"to": "00:12:35,840"
+			},
+			"offsets": {
+				"from": 750840,
+				"to": 755840
+			},
+			"text": " Passive voice in almost every sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:35,840",
+				"to": "00:12:46,840"
+			},
+			"offsets": {
+				"from": 755840,
+				"to": 766840
+			},
+			"text": " Finally, here, the only sentence that doesn't use passive voice uses the image as a subject."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:46,840",
+				"to": "00:12:51,840"
+			},
+			"offsets": {
+				"from": 766840,
+				"to": 771840
+			},
+			"text": " No sentence begins with you or we."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,840",
+				"to": "00:12:58,840"
+			},
+			"offsets": {
+				"from": 771840,
+				"to": 778840
+			},
+			"text": " If something is used as a subject, instead of a person,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:58,840",
+				"to": "00:13:06,840"
+			},
+			"offsets": {
+				"from": 778840,
+				"to": 786840
+			},
+			"text": " usually the sentence sounds more objective and thus more formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:06,840",
+				"to": "00:13:12,840"
+			},
+			"offsets": {
+				"from": 786840,
+				"to": 792840
+			},
+			"text": " Now, let's sum up our analysis of the two samples."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:12,840",
+				"to": "00:13:21,840"
+			},
+			"offsets": {
+				"from": 792840,
+				"to": 801840
+			},
+			"text": " Though both the TED talk and the paper have the same purpose to present the latest research work,"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:21,840",
+				"to": "00:13:28,840"
+			},
+			"offsets": {
+				"from": 801840,
+				"to": 808840
+			},
+			"text": " they take different styles, because of the different media, oral and written."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:28,840",
+				"to": "00:13:34,840"
+			},
+			"offsets": {
+				"from": 808840,
+				"to": 814840
+			},
+			"text": " The audience for the TED talk and for the paper are completely different."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:34,840",
+				"to": "00:13:39,840"
+			},
+			"offsets": {
+				"from": 814840,
+				"to": 819840
+			},
+			"text": " The TED talk is usually for the general public."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:39,840",
+				"to": "00:13:44,840"
+			},
+			"offsets": {
+				"from": 819840,
+				"to": 824840
+			},
+			"text": " They are well-educated, but they are still regular people."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:44,840",
+				"to": "00:13:51,840"
+			},
+			"offsets": {
+				"from": 824840,
+				"to": 831840
+			},
+			"text": " They care more about the result of the research, instead of the technical details."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:51,840",
+				"to": "00:13:58,840"
+			},
+			"offsets": {
+				"from": 831840,
+				"to": 838840
+			},
+			"text": " And they might not be able to understand all those technical details."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:58,840",
+				"to": "00:14:07,840"
+			},
+			"offsets": {
+				"from": 838840,
+				"to": 847840
+			},
+			"text": " On the contrary, the readers for a paper are most probably the researchers in the same field."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:07,840",
+				"to": "00:14:19,840"
+			},
+			"offsets": {
+				"from": 847840,
+				"to": 859840
+			},
+			"text": " They are curious about the research findings, but they also, if not more, care about the research method."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:19,840",
+				"to": "00:14:28,840"
+			},
+			"offsets": {
+				"from": 859840,
+				"to": 868840
+			},
+			"text": " With different audiences, the same researcher chose two completely different styles."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:28,840",
+				"to": "00:14:37,840"
+			},
+			"offsets": {
+				"from": 868840,
+				"to": 877840
+			},
+			"text": " For TED, short simple words are used, though some technical terms are kept."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:37,840",
+				"to": "00:14:44,840"
+			},
+			"offsets": {
+				"from": 877840,
+				"to": 884840
+			},
+			"text": " We can understand what the researcher talks about, even if we are not in the field."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:44,840",
+				"to": "00:14:48,840"
+			},
+			"offsets": {
+				"from": 884840,
+				"to": 888840
+			},
+			"text": " And Deb Roy is such a good presenter."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:48,840",
+				"to": "00:14:52,840"
+			},
+			"offsets": {
+				"from": 888840,
+				"to": 892840
+			},
+			"text": " He knows he could not scare the audience away."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:52,840",
+				"to": "00:14:58,840"
+			},
+			"offsets": {
+				"from": 892840,
+				"to": 898840
+			},
+			"text": " He begins most of his sentences with you and we."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:58,840",
+				"to": "00:15:06,840"
+			},
+			"offsets": {
+				"from": 898840,
+				"to": 906840
+			},
+			"text": " This conversational style shortens the psychological distance between him and his audience,"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:06,840",
+				"to": "00:15:11,840"
+			},
+			"offsets": {
+				"from": 906840,
+				"to": 911840
+			},
+			"text": " and makes the audience more comfortable."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:11,840",
+				"to": "00:15:18,840"
+			},
+			"offsets": {
+				"from": 911840,
+				"to": 918840
+			},
+			"text": " He only gives a general introduction, so that we can follow him."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:18,840",
+				"to": "00:15:25,840"
+			},
+			"offsets": {
+				"from": 918840,
+				"to": 925840
+			},
+			"text": " We won't be overloaded with messages we are unable to digest."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:25,840",
+				"to": "00:15:33,840"
+			},
+			"offsets": {
+				"from": 925840,
+				"to": 933840
+			},
+			"text": " By choosing the academic oral style, the speaker Deb Roy meets the audience's needs"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:33,840",
+				"to": "00:15:38,840"
+			},
+			"offsets": {
+				"from": 933840,
+				"to": 938840
+			},
+			"text": " and achieves his communication purpose."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:38,840",
+				"to": "00:15:41,840"
+			},
+			"offsets": {
+				"from": 938840,
+				"to": 941840
+			},
+			"text": " The paper audiences are different."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:41,840",
+				"to": "00:15:50,840"
+			},
+			"offsets": {
+				"from": 941840,
+				"to": 950840
+			},
+			"text": " They want more details, so technical terms are used and more details are given."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:50,840",
+				"to": "00:15:58,840"
+			},
+			"offsets": {
+				"from": 950840,
+				"to": 958840
+			},
+			"text": " They want an object report, so things are used as subject for the sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:58,840",
+				"to": "00:16:06,840"
+			},
+			"offsets": {
+				"from": 958840,
+				"to": 966840
+			},
+			"text": " Complicated sentence structures are used because a medium is written."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:06,840",
+				"to": "00:16:15,840"
+			},
+			"offsets": {
+				"from": 966840,
+				"to": 975840
+			},
+			"text": " If someone couldn't understand the sentence, they can always come back and read the sentence again."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:15,840",
+				"to": "00:16:20,840"
+			},
+			"offsets": {
+				"from": 975840,
+				"to": 980840
+			},
+			"text": " And a complicated sentence contains more information."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:20,840",
+				"to": "00:16:26,840"
+			},
+			"offsets": {
+				"from": 980840,
+				"to": 986840
+			},
+			"text": " High information density makes a paper more concise."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:26,840",
+				"to": "00:16:35,840"
+			},
+			"offsets": {
+				"from": 986840,
+				"to": 995840
+			},
+			"text": " These features of academic written style meet the needs of the paper audience."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:35,840",
+				"to": "00:16:41,840"
+			},
+			"offsets": {
+				"from": 995840,
+				"to": 1001840
+			},
+			"text": " Where shall we put this academic written in the spectrum of formality?"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:41,840",
+				"to": "00:16:50,840"
+			},
+			"offsets": {
+				"from": 1001840,
+				"to": 1010840
+			},
+			"text": " Mostly it is here, formal, with some possible extension to neutral and very formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:50,840",
+				"to": "00:16:54,840"
+			},
+			"offsets": {
+				"from": 1010840,
+				"to": 1014840
+			},
+			"text": " Depending on which discipline you are in."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:54,840",
+				"to": "00:16:59,840"
+			},
+			"offsets": {
+				"from": 1014840,
+				"to": 1019840
+			},
+			"text": " Some more words to say about this academic written style."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:59,840",
+				"to": "00:17:07,840"
+			},
+			"offsets": {
+				"from": 1019840,
+				"to": 1027840
+			},
+			"text": " Studies found that the papers published in the field of science and technology in recent years"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:07,840",
+				"to": "00:17:13,840"
+			},
+			"offsets": {
+				"from": 1027840,
+				"to": 1033840
+			},
+			"text": " shows a clear trend towards informal end."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:13,840",
+				"to": "00:17:22,840"
+			},
+			"offsets": {
+				"from": 1033840,
+				"to": 1042840
+			},
+			"text": " And the first person prolonged \"we\" is encouraged by many researchers and editors."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:22,840",
+				"to": "00:17:31,840"
+			},
+			"offsets": {
+				"from": 1042840,
+				"to": 1051840
+			},
+			"text": " For example, nature encourages the use of active voice with \"we\" as subject."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:31,840",
+				"to": "00:17:39,840"
+			},
+			"offsets": {
+				"from": 1051840,
+				"to": 1059840
+			},
+			"text": " IEEE instructs the engineers to write in the first person."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:39,840",
+				"to": "00:17:50,840"
+			},
+			"offsets": {
+				"from": 1059840,
+				"to": 1070840
+			},
+			"text": " But no matter how strong this trend is, a written document still falls into the neutral to formal category."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:50,840",
+				"to": "00:18:03,840"
+			},
+			"offsets": {
+				"from": 1070840,
+				"to": 1083840
+			},
+			"text": " That is, typical informal features are not accepted, especially contractions or the second person prolonged \"you\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:03,840",
+				"to": "00:18:05,840"
+			},
+			"offsets": {
+				"from": 1083840,
+				"to": 1085840
+			},
+			"text": " Let's wrap up."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:05,840",
+				"to": "00:18:13,840"
+			},
+			"offsets": {
+				"from": 1085840,
+				"to": 1093840
+			},
+			"text": " The analysis of two typical ways of technical communication show that there are sharp differences"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:13,840",
+				"to": "00:18:19,840"
+			},
+			"offsets": {
+				"from": 1093840,
+				"to": 1099840
+			},
+			"text": " between the language used in an oral presentation and a written paper."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:19,840",
+				"to": "00:18:27,840"
+			},
+			"offsets": {
+				"from": 1099840,
+				"to": 1107840
+			},
+			"text": " Knowing the typical features of different styles might help us to make better decisions"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:27,840",
+				"to": "00:18:32,840"
+			},
+			"offsets": {
+				"from": 1107840,
+				"to": 1112840
+			},
+			"text": " when we communicate in the technical field."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:32,840",
+				"to": "00:18:40,840"
+			},
+			"offsets": {
+				"from": 1112840,
+				"to": 1120840
+			},
+			"text": " For example, for an oral presentation, we don't need to memorize those long and difficult sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:40,840",
+				"to": "00:18:52,840"
+			},
+			"offsets": {
+				"from": 1120840,
+				"to": 1132840
+			},
+			"text": " We can change them to shorter sentences, which is easier for us to present and our audience can understand us better."
+		}
+	]
+}

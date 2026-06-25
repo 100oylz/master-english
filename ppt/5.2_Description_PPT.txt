@@ -1,0 +1,133 @@
+Process Description
+Process
+Instruction: to direct how to do something step by step
+    Imperative sentence: do + something
+How can we
+determine the
+height of a tall
+building with
+the aid of a
+barometer?
+
+
+                          Source of article: http://www.stephenhicks.org/wp-
+                   content/uploads/2018/09/Calandra-Alexander-Angels-on-Pins.pdf
+       How can we determine the height of a tall building
+       with the aid of a barometer?
+you                                          you
+ Take a barometer to the top of the building, attach a long
+ ropeyou                                         you
+       to it, lower the barometer to the street and then bring it
+ up, measuring the length of the rope. The length of the rope
+ is the height of the building.
+             Instruction ?             Description
+                                                      Source of article: http://www.stephenhicks.org/wp-
+                                               content/uploads/2018/09/Calandra-Alexander-Angels-on-Pins.pdf
+      How can we determine the height
+      of a tall building with the aid of a
+      barometer?
+There is a very basic measurement method that you will like. In
+this method, you take the barometer and begin to walk up the
+stairs. As you climb the stairs, you mark off the length of the
+barometer along the wall. You then count the number of marks,
+and this will give you the height of the building in barometer unit.
+            Instruction               Description
+Process
+Instruction: to direct how to do something step by step
+    Imperative sentence: do + something
+Description: to explain how to do something step by step
+    Imperative sentence: (you) do + something
+                          Oral
+Process
+Instruction: to direct how to do something step by step
+    Imperative sentence: do + something
+Description: to explain how to do something step by step
+    Oral: (you) do + something; you+ can; we + can
+      Oral: conversation, presentation
+There is a very basic                  There is a very basic
+measurement method that you            measurement method. A
+will like. In this method, you take    person climbs the stairs with
+the barometer and begin to walk        the barometer, and marks off
+up the stairs. As you climb the        the length of the barometer
+stairs, you mark off the length of     along the wall. The number of
+the barometer along the wall. You      the marks shows the height of
+then count the number of marks,        the building in barometer unit.
+and this will give you the height of
+the building in barometer unit.
+3rd Person perspective: formal, objective
+    I vs. the author; we vs. the authors
+                                                    Source of article: http://www.stephenhicks.org/wp-
+                                             content/uploads/2018/09/Calandra-Alexander-Angels-on-Pins.pdf
+
+     How can we determine the height
+     of a tall building with the aid of a
+     barometer?
+Take a barometer to the top of the building, attach a long rope to
+it, lower the barometer to the street and then bring it up,
+measuring the length of the rope. The length of the rope is the
+height of the building.
+Take a barometer to the top        A barometer with a long
+of the building, attach a long     rope attached is lowered
+rope to it, lower the barometer    down from the top of the
+to the street and then bring it    building to the street. The
+up, measuring the length of        length of the rope is the
+the rope. The length of the        height of the building.
+rope is the height of the                        Passive voice
+building.
+                                  Inanimate subject
+Imperative sentence
+                                                      Source of article: http://www.stephenhicks.org/wp-
+                                               content/uploads/2018/09/Calandra-Alexander-Angels-on-Pins.pdf
+
+       How can we determine the height
+       of a tall building with the aid of a
+       barometer?
+There is a very basic measurement method that you will like. In
+this method, you take the barometer and begin to walk up the
+stairs. As you climb the stairs, you mark off the length of the
+barometer along the wall. You then count the number of marks,
+and this will give you the height of the building in barometer unit.
+There is a very basic                  A basic measurement
+measurement method that you            method is to walk up the
+will like. In this method, you take    stairs with the barometer.
+the barometer and begin to walk
+                                       Marks of the length of the
+up the stairs. As you climb the
+stairs, you mark off the length of     barometer are put on the
+the barometer along the wall. You      wall, and counted. Then
+then count the number of marks,        the height of the building in
+and this will give you the height of   barometer unit is obtained.
+the building in barometer unit.
+       Replica molding is a process in which structures of various shapes
+      and sizes are fabricated by diverse types of molds, using the gelation
+of a precursor polymer. Polydimethylsiloxane (PDMS) membranes are the
+most commonly used templates for the gel structures. The polymer solution
+is poured onto a master made of a silicon substrate and microstructure, and
+the cured PDMS is then peeled off from the master. To encapsulate cells
+with molding, the membrane is immersed in a cell-suspended polymer
+solution and then removed after solidification of the solution.
+    Kim H, Bae C, Kook Y-M, Koh W-G, Lee K, Park M. H. Mesenchymal stem cell 3D encapsulation technologies for biomimetic
+         microenvironment in tissue regeneration. Stem Cell Research & Therapy 2019,10(1). DOI: 10.1186/s13287-018-1130-8
+  Process
+Description: to explain how to do something in general
+
+    Oral                          Written
+Do …                     Third person
+You do                   Inanimate subject
+You can                  Passive voice
+we can
+ Process
+Description: to explain how to do something in general
+Process/Procedure
+Sentence structure:                 A basic measurement method is to walk
+   Imperative sentence: do …        up the stairs with the barometer. Marks of
+   can/may/could                    the length of the barometer are put on the
+                                    wall, and counted. Then the height of the
+   Passive voice                    building in barometer unit is obtained.
+
+Subject: you we                                  Description
+   Inanimate subject                              to describe
+                                             how to do something
+Media:      News report; Textbook                  in general
+                                            with no action expected
+

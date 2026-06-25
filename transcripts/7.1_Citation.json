@@ -1,0 +1,1275 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:13,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 13640
+			},
+			"text": " Before we answer this question, why do we cite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,640",
+				"to": "00:00:18,760"
+			},
+			"offsets": {
+				"from": 13640,
+				"to": 18760
+			},
+			"text": " We need to know the word cite and citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,760",
+				"to": "00:00:28,480"
+			},
+			"offsets": {
+				"from": 18760,
+				"to": 28480
+			},
+			"text": " Cambridge defines the verb cite as to mention something as proof for theory or as a reason"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:36,920"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 36920
+			},
+			"text": " why something has happened, and to speak or write words taken from a particular writer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,920",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 36920,
+				"to": 47320
+			},
+			"text": " or written work, and citation refers to both the citing action and words or lines taken"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,320",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 47320,
+				"to": 51960
+			},
+			"text": " from a book or a speech."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,960",
+				"to": "00:00:58,560"
+			},
+			"offsets": {
+				"from": 51960,
+				"to": 58560
+			},
+			"text": " Citation is a common practice in professional communications."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,560",
+				"to": "00:01:02,720"
+			},
+			"offsets": {
+				"from": 58560,
+				"to": 62720
+			},
+			"text": " To the source information you use in your work."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,720",
+				"to": "00:01:09,320"
+			},
+			"offsets": {
+				"from": 62720,
+				"to": 69320
+			},
+			"text": " A citation tells your audience that \"Hey, this is not original from me."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,320",
+				"to": "00:01:13,600"
+			},
+			"offsets": {
+				"from": 69320,
+				"to": 73600
+			},
+			"text": " I borrowed it from another source.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,600",
+				"to": "00:01:20,920"
+			},
+			"offsets": {
+				"from": 73600,
+				"to": 80920
+			},
+			"text": " And you give out the necessary information so that your audience can go and find out"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,920",
+				"to": "00:01:26,920"
+			},
+			"offsets": {
+				"from": 80920,
+				"to": 86920
+			},
+			"text": " that source for more details if they are interested."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,920",
+				"to": "00:01:28,960"
+			},
+			"offsets": {
+				"from": 86920,
+				"to": 88960
+			},
+			"text": " Why do we cite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,960",
+				"to": "00:01:37,400"
+			},
+			"offsets": {
+				"from": 88960,
+				"to": 97400
+			},
+			"text": " First, a citation gives credit to the original author or authors or the source of the message"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,400",
+				"to": "00:01:41,320"
+			},
+			"offsets": {
+				"from": 97400,
+				"to": 101320
+			},
+			"text": " we use in our work."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,320",
+				"to": "00:01:49,400"
+			},
+			"offsets": {
+				"from": 101320,
+				"to": 109400
+			},
+			"text": " Everything we have now is actually based on something already invented in the past."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,400",
+				"to": "00:01:56,440"
+			},
+			"offsets": {
+				"from": 109400,
+				"to": 116440
+			},
+			"text": " As the old saying goes, you don't need to reinvent the wheel."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,440",
+				"to": "00:02:02,800"
+			},
+			"offsets": {
+				"from": 116440,
+				"to": 122800
+			},
+			"text": " We need a giant shoulder to stand on for our own achievements."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,800",
+				"to": "00:02:11,400"
+			},
+			"offsets": {
+				"from": 122800,
+				"to": 131400
+			},
+			"text": " We need to show our respect and appreciation for those who help us with their work by giving"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,400",
+				"to": "00:02:14,480"
+			},
+			"offsets": {
+				"from": 131400,
+				"to": 134480
+			},
+			"text": " credit to them."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,480",
+				"to": "00:02:22,000"
+			},
+			"offsets": {
+				"from": 134480,
+				"to": 142000
+			},
+			"text": " Another reason we cite is that we want to show to our audience where we are in the specific"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,000",
+				"to": "00:02:24,960"
+			},
+			"offsets": {
+				"from": 142000,
+				"to": 144960
+			},
+			"text": " field of study."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,960",
+				"to": "00:02:33,960"
+			},
+			"offsets": {
+				"from": 144960,
+				"to": 153960
+			},
+			"text": " With proper citation, we situate ourselves and our work in the development of the field."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,960",
+				"to": "00:02:38,920"
+			},
+			"offsets": {
+				"from": 153960,
+				"to": 158920
+			},
+			"text": " That is, we put our work in a context."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,920",
+				"to": "00:02:45,560"
+			},
+			"offsets": {
+				"from": 158920,
+				"to": 165560
+			},
+			"text": " We also cite sometimes to shift off the possible responsibilities."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,560",
+				"to": "00:02:54,880"
+			},
+			"offsets": {
+				"from": 165560,
+				"to": 174880
+			},
+			"text": " When we say who and who suggests something as the best method to do a test, we actually"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,880",
+				"to": "00:02:59,560"
+			},
+			"offsets": {
+				"from": 174880,
+				"to": 179560
+			},
+			"text": " pass the responsibility to those who and who."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,560",
+				"to": "00:03:08,640"
+			},
+			"offsets": {
+				"from": 179560,
+				"to": 188640
+			},
+			"text": " The implied meaning is, if something is wrong, I don't need to be blamed for it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,640",
+				"to": "00:03:17,120"
+			},
+			"offsets": {
+				"from": 188640,
+				"to": 197120
+			},
+			"text": " Swills and fig list out more functions of citations to distinguish your own work from"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,120",
+				"to": "00:03:28,200"
+			},
+			"offsets": {
+				"from": 197120,
+				"to": 208200
+			},
+			"text": " what of your sources, to receive credit, the research you've done on the project, to establish"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,200",
+				"to": "00:03:38,360"
+			},
+			"offsets": {
+				"from": 208200,
+				"to": 218360
+			},
+			"text": " the credibility and authority of your knowledge and ideas, to place your own ideas in context,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,360",
+				"to": "00:03:45,280"
+			},
+			"offsets": {
+				"from": 218360,
+				"to": 225280
+			},
+			"text": " to retain your work in the larger intellectual conversation about your topic, to permit your"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,280",
+				"to": "00:03:54,160"
+			},
+			"offsets": {
+				"from": 225280,
+				"to": 234160
+			},
+			"text": " reader to pursue your topic further but reading more about it, to permit your reader to check"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,160",
+				"to": "00:03:58,560"
+			},
+			"offsets": {
+				"from": 234160,
+				"to": 238560
+			},
+			"text": " on your use of source material."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,560",
+				"to": "00:04:06,480"
+			},
+			"offsets": {
+				"from": 238560,
+				"to": 246480
+			},
+			"text": " Then what would happen if we don't cite our sources of information properly?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,480",
+				"to": "00:04:12,240"
+			},
+			"offsets": {
+				"from": 246480,
+				"to": 252240
+			},
+			"text": " There is a keyword for the consequence, plagiarism."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,240",
+				"to": "00:04:23,240"
+			},
+			"offsets": {
+				"from": 252240,
+				"to": 263240
+			},
+			"text": " That is, the reuse of someone else's prior processes, results, or words without explicitly"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,240",
+				"to": "00:04:28,640"
+			},
+			"offsets": {
+				"from": 263240,
+				"to": 268640
+			},
+			"text": " acknowledging the original author and the source."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,640",
+				"to": "00:04:39,560"
+			},
+			"offsets": {
+				"from": 268640,
+				"to": 279560
+			},
+			"text": " Plagiarism is a cheating behavior, an unbearable misconduct, once you are labeled with plagiarist,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,560",
+				"to": "00:04:45,360"
+			},
+			"offsets": {
+				"from": 279560,
+				"to": 285360
+			},
+			"text": " your academic career is ruined completely."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,360",
+				"to": "00:04:49,920"
+			},
+			"offsets": {
+				"from": 285360,
+				"to": 289920
+			},
+			"text": " We need to cite properly to avoid plagiarism."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,920",
+				"to": "00:04:56,320"
+			},
+			"offsets": {
+				"from": 289920,
+				"to": 296320
+			},
+			"text": " Does it mean that we should provide the source for every word we write down?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,320",
+				"to": "00:05:00,320"
+			},
+			"offsets": {
+				"from": 296320,
+				"to": 300320
+			},
+			"text": " Surely it's impossible to do that."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,320",
+				"to": "00:05:07,320"
+			},
+			"offsets": {
+				"from": 300320,
+				"to": 307320
+			},
+			"text": " It is said that a piece of common knowledge doesn't need a citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,320",
+				"to": "00:05:10,160"
+			},
+			"offsets": {
+				"from": 307320,
+				"to": 310160
+			},
+			"text": " But what are common knowledges?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,160",
+				"to": "00:05:14,320"
+			},
+			"offsets": {
+				"from": 310160,
+				"to": 314320
+			},
+			"text": " Look at these three sentences."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,320",
+				"to": "00:05:17,760"
+			},
+			"offsets": {
+				"from": 314320,
+				"to": 317760
+			},
+			"text": " Are they common knowledge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,760",
+				"to": "00:05:24,360"
+			},
+			"offsets": {
+				"from": 317760,
+				"to": 324360
+			},
+			"text": " Should we explain where each piece of information is from?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,360",
+				"to": "00:05:31,120"
+			},
+			"offsets": {
+				"from": 324360,
+				"to": 331120
+			},
+			"text": " First one, Chengdu is a big city in southwest China."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,120",
+				"to": "00:05:36,480"
+			},
+			"offsets": {
+				"from": 331120,
+				"to": 336480
+			},
+			"text": " Two, Chengdu has a population of 18 million."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,480",
+				"to": "00:05:44,960"
+			},
+			"offsets": {
+				"from": 336480,
+				"to": 344960
+			},
+			"text": " Three, Chengdu's large population creates a strong need for housing, which supports the"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,960",
+				"to": "00:05:50,560"
+			},
+			"offsets": {
+				"from": 344960,
+				"to": 350560
+			},
+			"text": " high housing price in the city."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,560",
+				"to": "00:05:53,200"
+			},
+			"offsets": {
+				"from": 350560,
+				"to": 353200
+			},
+			"text": " What is common knowledge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,200",
+				"to": "00:05:58,440"
+			},
+			"offsets": {
+				"from": 353200,
+				"to": 358440
+			},
+			"text": " What is the knowledge everyone is supposed to have?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:58,440",
+				"to": "00:06:02,120"
+			},
+			"offsets": {
+				"from": 358440,
+				"to": 362120
+			},
+			"text": " Almost everyone knows it."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,120",
+				"to": "00:06:06,160"
+			},
+			"offsets": {
+				"from": 362120,
+				"to": 366160
+			},
+			"text": " And a piece of common knowledge is a fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,160",
+				"to": "00:06:11,560"
+			},
+			"offsets": {
+				"from": 366160,
+				"to": 371560
+			},
+			"text": " It's something that no one can deny."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:11,560",
+				"to": "00:06:17,080"
+			},
+			"offsets": {
+				"from": 371560,
+				"to": 377080
+			},
+			"text": " And there should be nothing controversial about this fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,080",
+				"to": "00:06:25,880"
+			},
+			"offsets": {
+				"from": 377080,
+				"to": 385880
+			},
+			"text": " If a statement has all these three features, you can call it common knowledge."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,880",
+				"to": "00:06:30,040"
+			},
+			"offsets": {
+				"from": 385880,
+				"to": 390040
+			},
+			"text": " Now, let's look at the first sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:30,040",
+				"to": "00:06:35,960"
+			},
+			"offsets": {
+				"from": 390040,
+				"to": 395960
+			},
+			"text": " Chengdu is a big city in southwest China."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,960",
+				"to": "00:06:41,680"
+			},
+			"offsets": {
+				"from": 395960,
+				"to": 401680
+			},
+			"text": " This is a piece of common knowledge everyone is supposed to know."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:41,680",
+				"to": "00:06:46,920"
+			},
+			"offsets": {
+				"from": 401680,
+				"to": 406920
+			},
+			"text": " Chengdu is in the southwest part of China."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:46,920",
+				"to": "00:06:50,080"
+			},
+			"offsets": {
+				"from": 406920,
+				"to": 410080
+			},
+			"text": " This is a definite fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:50,080",
+				"to": "00:06:56,800"
+			},
+			"offsets": {
+				"from": 410080,
+				"to": 416800
+			},
+			"text": " And I'm sure no one would argue that Chengdu is not a big city."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:56,800",
+				"to": "00:07:02,440"
+			},
+			"offsets": {
+				"from": 416800,
+				"to": 422440
+			},
+			"text": " A statement like this doesn't need a citation."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,440",
+				"to": "00:07:09,040"
+			},
+			"offsets": {
+				"from": 422440,
+				"to": 429040
+			},
+			"text": " You might ask, how can I decide it is something that everyone knows?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,040",
+				"to": "00:07:13,640"
+			},
+			"offsets": {
+				"from": 429040,
+				"to": 433640
+			},
+			"text": " Well, here is a practical suggestion."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:13,640",
+				"to": "00:07:21,240"
+			},
+			"offsets": {
+				"from": 433640,
+				"to": 441240
+			},
+			"text": " If something is a fact you learned or you were supposed to learn when you were in elementary"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:21,240",
+				"to": "00:07:29,240"
+			},
+			"offsets": {
+				"from": 441240,
+				"to": 449240
+			},
+			"text": " school, middle school, or even high school, you might be able to take it as something"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,240",
+				"to": "00:07:33,200"
+			},
+			"offsets": {
+				"from": 449240,
+				"to": 453200
+			},
+			"text": " that everyone knows."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:33,200",
+				"to": "00:07:39,360"
+			},
+			"offsets": {
+				"from": 453200,
+				"to": 459360
+			},
+			"text": " Sentence 2 Chengdu has a population of 18 million."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,360",
+				"to": "00:07:45,600"
+			},
+			"offsets": {
+				"from": 459360,
+				"to": 465600
+			},
+			"text": " Well, this statement can be regarded as a fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,600",
+				"to": "00:07:48,960"
+			},
+			"offsets": {
+				"from": 465600,
+				"to": 468960
+			},
+			"text": " But does everyone know it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,960",
+				"to": "00:07:52,920"
+			},
+			"offsets": {
+				"from": 468960,
+				"to": 472920
+			},
+			"text": " And the sentence contains a specific number."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:52,920",
+				"to": "00:08:02,360"
+			},
+			"offsets": {
+				"from": 472920,
+				"to": 482360
+			},
+			"text": " It might be controversial, because the population might vary in different years and in different"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,360",
+				"to": "00:08:03,360"
+			},
+			"offsets": {
+				"from": 482360,
+				"to": 483360
+			},
+			"text": " studies."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,360",
+				"to": "00:08:11,240"
+			},
+			"offsets": {
+				"from": 483360,
+				"to": 491240
+			},
+			"text": " So, for this sentence, we have to specify the source."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:11,240",
+				"to": "00:08:15,840"
+			},
+			"offsets": {
+				"from": 491240,
+				"to": 495840
+			},
+			"text": " The third sentence is much more complicated."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,840",
+				"to": "00:08:25,280"
+			},
+			"offsets": {
+				"from": 495840,
+				"to": 505280
+			},
+			"text": " Chengdu's large population creates a strong need for housing, which supports the high housing"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:25,280",
+				"to": "00:08:28,840"
+			},
+			"offsets": {
+				"from": 505280,
+				"to": 508840
+			},
+			"text": " price in the city."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:28,840",
+				"to": "00:08:34,440"
+			},
+			"offsets": {
+				"from": 508840,
+				"to": 514440
+			},
+			"text": " Chengdu's large population, we can call this fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,440",
+				"to": "00:08:39,600"
+			},
+			"offsets": {
+				"from": 514440,
+				"to": 519600
+			},
+			"text": " Large population creates a strong need for housing."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:39,600",
+				"to": "00:08:50,560"
+			},
+			"offsets": {
+				"from": 519600,
+				"to": 530560
+			},
+			"text": " This contains recently, but still, we can see that everyone knows this cause-effect relationship."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,560",
+				"to": "00:08:55,040"
+			},
+			"offsets": {
+				"from": 530560,
+				"to": 535040
+			},
+			"text": " Which supports the high housing price in the city?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:55,040",
+				"to": "00:08:59,360"
+			},
+			"offsets": {
+				"from": 535040,
+				"to": 539360
+			},
+			"text": " Well, this part might be controversial."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:59,360",
+				"to": "00:09:04,080"
+			},
+			"offsets": {
+				"from": 539360,
+				"to": 544080
+			},
+			"text": " This is not a fact or a simple reasoning."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,080",
+				"to": "00:09:12,880"
+			},
+			"offsets": {
+				"from": 544080,
+				"to": 552880
+			},
+			"text": " This is an opinion, a claim, a conclusion based on facts and reasoning."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,880",
+				"to": "00:09:19,520"
+			},
+			"offsets": {
+				"from": 552880,
+				"to": 559520
+			},
+			"text": " Not everyone agrees that this is the reason for the high housing price."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:19,520",
+				"to": "00:09:24,880"
+			},
+			"offsets": {
+				"from": 559520,
+				"to": 564880
+			},
+			"text": " Other scholars might have other explanations."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:24,880",
+				"to": "00:09:33,400"
+			},
+			"offsets": {
+				"from": 564880,
+				"to": 573400
+			},
+			"text": " We need to make it clear who made this claim, even if we agree with this opinion."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,400",
+				"to": "00:09:45,720"
+			},
+			"offsets": {
+				"from": 573400,
+				"to": 585720
+			},
+			"text": " This citation credits the original author of this claim, shows our respect to this person."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:45,720",
+				"to": "00:09:53,940"
+			},
+			"offsets": {
+				"from": 585720,
+				"to": 593940
+			},
+			"text": " And also, with the citation, we make it clear that this conclusion is not made by us, so"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:53,940",
+				"to": "00:09:59,200"
+			},
+			"offsets": {
+				"from": 593940,
+				"to": 599200
+			},
+			"text": " that we don't need to be responsible for it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:59,200",
+				"to": "00:10:07,320"
+			},
+			"offsets": {
+				"from": 599200,
+				"to": 607320
+			},
+			"text": " This citation also gives our readers more clues if they want more information about it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:07,320",
+				"to": "00:10:17,440"
+			},
+			"offsets": {
+				"from": 607320,
+				"to": 617440
+			},
+			"text": " So, to sum up, when we mention a fact that everyone knows is true, or what we call common"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,440",
+				"to": "00:10:24,040"
+			},
+			"offsets": {
+				"from": 617440,
+				"to": 624040
+			},
+			"text": " knowledge, no citation is needed."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:24,040",
+				"to": "00:10:32,600"
+			},
+			"offsets": {
+				"from": 624040,
+				"to": 632600
+			},
+			"text": " But if we want to talk about some specific data, or a specific opinion, we have to give"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:32,600",
+				"to": "00:10:35,680"
+			},
+			"offsets": {
+				"from": 632600,
+				"to": 635680
+			},
+			"text": " the source out."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:35,680",
+				"to": "00:10:41,300"
+			},
+			"offsets": {
+				"from": 635680,
+				"to": 641300
+			},
+			"text": " What kind of common knowledge is worth a few more words?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:41,300",
+				"to": "00:10:49,600"
+			},
+			"offsets": {
+				"from": 641300,
+				"to": 649600
+			},
+			"text": " That is, common sayings or proverbs, like \"the early bird gets a worm.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:10:49,600",
+				"to": "00:10:59,120"
+			},
+			"offsets": {
+				"from": 649600,
+				"to": 659120
+			},
+			"text": " Though, we often put them between quotation marks, their origin cannot be traced."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,120",
+				"to": "00:11:07,080"
+			},
+			"offsets": {
+				"from": 659120,
+				"to": 667080
+			},
+			"text": " For this kind of common expressions with no distinct origin, we don't need to specify"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:07,080",
+				"to": "00:11:09,320"
+			},
+			"offsets": {
+				"from": 667080,
+				"to": 669320
+			},
+			"text": " their source."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:09,320",
+				"to": "00:11:19,800"
+			},
+			"offsets": {
+				"from": 669320,
+				"to": 679800
+			},
+			"text": " So, common knowledge and common expressions don't require a specified source."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:19,800",
+				"to": "00:11:28,360"
+			},
+			"offsets": {
+				"from": 679800,
+				"to": 688360
+			},
+			"text": " But if we want to include these in our writing or speaking, we need to show clearly where"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:28,360",
+				"to": "00:11:30,960"
+			},
+			"offsets": {
+				"from": 688360,
+				"to": 690960
+			},
+			"text": " they are from."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:30,960",
+				"to": "00:11:40,600"
+			},
+			"offsets": {
+				"from": 690960,
+				"to": 700600
+			},
+			"text": " Original words or visuals from an author, opinions and ideas proposed, results of a study like"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:40,600",
+				"to": "00:11:52,040"
+			},
+			"offsets": {
+				"from": 700600,
+				"to": 712040
+			},
+			"text": " statistics derived conclusions drawn, a specific experimental method like certain procedures."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:52,040",
+				"to": "00:12:02,000"
+			},
+			"offsets": {
+				"from": 712040,
+				"to": 722000
+			},
+			"text": " If we don't propose this originally, if we get them from a book, an article, or a report,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:02,000",
+				"to": "00:12:06,320"
+			},
+			"offsets": {
+				"from": 722000,
+				"to": 726320
+			},
+			"text": " we should list out their original sources."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:06,320",
+				"to": "00:12:14,680"
+			},
+			"offsets": {
+				"from": 726320,
+				"to": 734680
+			},
+			"text": " If you are not sure whether you should cite, remember this, when endowed, cite."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:22,040",
+				"to": "00:12:32,040"
+			},
+			"offsets": {
+				"from": 742040,
+				"to": 752040
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

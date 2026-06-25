@@ -1,0 +1,879 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 17600
+			},
+			"text": " Now, we have learned that if we explain a process and the instruction, and would like"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:25,760"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 25760
+			},
+			"text": " to direct our audience to do it, we can always use this \"do something\" structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,760",
+				"to": "00:00:34,640"
+			},
+			"offsets": {
+				"from": 25760,
+				"to": 34640
+			},
+			"text": " Sometimes, when there is no clear purpose of instruction or direction, imperative sentences"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,640",
+				"to": "00:00:37,800"
+			},
+			"offsets": {
+				"from": 34640,
+				"to": 37800
+			},
+			"text": " are used too."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,800",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 37800,
+				"to": 45760
+			},
+			"text": " For example, in this classic article, \"Angels on the Pin\", when the professor asked, \"How"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,760",
+				"to": "00:00:52,160"
+			},
+			"offsets": {
+				"from": 45760,
+				"to": 52160
+			},
+			"text": " can we determine the height of a tall building with the height of a barometer?\""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,160",
+				"to": "00:00:56,500"
+			},
+			"offsets": {
+				"from": 52160,
+				"to": 56500
+			},
+			"text": " The student explained this way."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,500",
+				"to": "00:01:04,720"
+			},
+			"offsets": {
+				"from": 56500,
+				"to": 64720
+			},
+			"text": " Take a barometer to the top of the building, attach a long rope to it, lower the barometer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,720",
+				"to": "00:01:11,080"
+			},
+			"offsets": {
+				"from": 64720,
+				"to": 71080
+			},
+			"text": " to the street, and then bring it up, measuring the length of the rope."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,080",
+				"to": "00:01:15,640"
+			},
+			"offsets": {
+				"from": 71080,
+				"to": 75640
+			},
+			"text": " The length of the rope is the length of the building."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,640",
+				"to": "00:01:20,840"
+			},
+			"offsets": {
+				"from": 75640,
+				"to": 80840
+			},
+			"text": " Have you noticed the verbs in the beginning of each sentence?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,840",
+				"to": "00:01:23,480"
+			},
+			"offsets": {
+				"from": 80840,
+				"to": 83480
+			},
+			"text": " Is this an instruction?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,480",
+				"to": "00:01:32,760"
+			},
+			"offsets": {
+				"from": 83480,
+				"to": 92760
+			},
+			"text": " Kind of, but here the student wasn't directing the professor to measure the height of a building."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,760",
+				"to": "00:01:41,160"
+			},
+			"offsets": {
+				"from": 92760,
+				"to": 101160
+			},
+			"text": " He didn't really want the professor to follow the instruction and to take actions."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,160",
+				"to": "00:01:45,920"
+			},
+			"offsets": {
+				"from": 101160,
+				"to": 105920
+			},
+			"text": " He just tried to explain how to do it in general."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,920",
+				"to": "00:01:55,880"
+			},
+			"offsets": {
+				"from": 105920,
+				"to": 115880
+			},
+			"text": " The purpose of these sentences is to explain, to describe rather than to instruct and direct."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,880",
+				"to": "00:02:02,760"
+			},
+			"offsets": {
+				"from": 115880,
+				"to": 122760
+			},
+			"text": " These verbs in the imperative sentences actually have a subject, \"you\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,760",
+				"to": "00:02:12,000"
+			},
+			"offsets": {
+				"from": 122760,
+				"to": 132000
+			},
+			"text": " You take a barometer, you attach a rope to it, you lower it down, you bring it up."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,000",
+				"to": "00:02:19,640"
+			},
+			"offsets": {
+				"from": 132000,
+				"to": 139640
+			},
+			"text": " In direct instructions, that is, when we give directions on how to do something and we expect"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,640",
+				"to": "00:02:28,000"
+			},
+			"offsets": {
+				"from": 139640,
+				"to": 148000
+			},
+			"text": " the audience to follow and to repeat the actions, we usually do not mention this \"you\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,000",
+				"to": "00:02:36,680"
+			},
+			"offsets": {
+				"from": 148000,
+				"to": 156680
+			},
+			"text": " But when we try to describe a process in general, that is, to explain how to do something, we"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,680",
+				"to": "00:02:41,800"
+			},
+			"offsets": {
+				"from": 156680,
+				"to": 161800
+			},
+			"text": " just want our audience to understand the steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,800",
+				"to": "00:02:49,960"
+			},
+			"offsets": {
+				"from": 161800,
+				"to": 169960
+			},
+			"text": " We don't expect them to take actions, we use this \"you\" quite often."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,960",
+				"to": "00:02:57,080"
+			},
+			"offsets": {
+				"from": 169960,
+				"to": 177080
+			},
+			"text": " In the same article, when the student was asked to give out another method to determine"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,080",
+				"to": "00:03:05,480"
+			},
+			"offsets": {
+				"from": 177080,
+				"to": 185480
+			},
+			"text": " the height of a building, the student said, \"There is a very basic measurement method"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,480",
+				"to": "00:03:15,000"
+			},
+			"offsets": {
+				"from": 185480,
+				"to": 195000
+			},
+			"text": " that you will like, in this method you take the barometer and begin to walk up the stairs."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,000",
+				"to": "00:03:22,000"
+			},
+			"offsets": {
+				"from": 195000,
+				"to": 202000
+			},
+			"text": " As you climb the stairs, you mark up the length of the barometer along the wall."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,000",
+				"to": "00:03:28,560"
+			},
+			"offsets": {
+				"from": 202000,
+				"to": 208560
+			},
+			"text": " You then count the number of marks, and this will give you the height of the building in"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,560",
+				"to": "00:03:31,880"
+			},
+			"offsets": {
+				"from": 208560,
+				"to": 211880
+			},
+			"text": " barometer unit."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,880",
+				"to": "00:03:36,200"
+			},
+			"offsets": {
+				"from": 211880,
+				"to": 216200
+			},
+			"text": " Notice the \"you\" in this explanation?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,200",
+				"to": "00:03:43,360"
+			},
+			"offsets": {
+				"from": 216200,
+				"to": 223360
+			},
+			"text": " These \"you\" show that the speaker here didn't really want the audience to follow."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,360",
+				"to": "00:03:50,160"
+			},
+			"offsets": {
+				"from": 223360,
+				"to": 230160
+			},
+			"text": " This is a description rather than an instruction or direction."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,160",
+				"to": "00:03:59,840"
+			},
+			"offsets": {
+				"from": 230160,
+				"to": 239840
+			},
+			"text": " So, when we explain the process and the description, we can use the imperative sentence or we can"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,840",
+				"to": "00:04:06,600"
+			},
+			"offsets": {
+				"from": 239840,
+				"to": 246600
+			},
+			"text": " put the implied subject \"you\" before the verb \"do\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,600",
+				"to": "00:04:13,280"
+			},
+			"offsets": {
+				"from": 246600,
+				"to": 253280
+			},
+			"text": " If you still remember what we learned about style and register, you will know that the"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,280",
+				"to": "00:04:21,440"
+			},
+			"offsets": {
+				"from": 253280,
+				"to": 261440
+			},
+			"text": " second person prolonged \"you\" is a feature for a typical oral style, because it shows"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,440",
+				"to": "00:04:26,840"
+			},
+			"offsets": {
+				"from": 261440,
+				"to": 266840
+			},
+			"text": " the personal relationship between the speaker and the audience."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,840",
+				"to": "00:04:38,000"
+			},
+			"offsets": {
+				"from": 266840,
+				"to": 278000
+			},
+			"text": " So, in our oral conversations or oral presentations, when we need to explain a process in general,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,000",
+				"to": "00:04:43,080"
+			},
+			"offsets": {
+				"from": 278000,
+				"to": 283080
+			},
+			"text": " we can use this \"you\" \"do\" structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,080",
+				"to": "00:04:50,480"
+			},
+			"offsets": {
+				"from": 283080,
+				"to": 290480
+			},
+			"text": " Sometimes we also say, \"You can do something\" or \"We can do something\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,480",
+				"to": "00:05:00,000"
+			},
+			"offsets": {
+				"from": 290480,
+				"to": 300000
+			},
+			"text": " But how can we give a more formal, more objective description in the piece of written work?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,000",
+				"to": "00:05:08,160"
+			},
+			"offsets": {
+				"from": 300000,
+				"to": 308160
+			},
+			"text": " The first thing we can do is to change this \"you\" to a third person, like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,160",
+				"to": "00:05:13,720"
+			},
+			"offsets": {
+				"from": 308160,
+				"to": 313720
+			},
+			"text": " There is a very basic measurement method."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,720",
+				"to": "00:05:20,720"
+			},
+			"offsets": {
+				"from": 313720,
+				"to": 320720
+			},
+			"text": " A person climbs stairs with a barometer and marks off the length of the barometer along"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,720",
+				"to": "00:05:22,600"
+			},
+			"offsets": {
+				"from": 320720,
+				"to": 322600
+			},
+			"text": " the wall."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,600",
+				"to": "00:05:31,120"
+			},
+			"offsets": {
+				"from": 322600,
+				"to": 331120
+			},
+			"text": " The number of the marks shows the height of the building in barometer unit."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,120",
+				"to": "00:05:39,200"
+			},
+			"offsets": {
+				"from": 331120,
+				"to": 339200
+			},
+			"text": " Have you noticed that besides replacing \"you\" a second person prolonged with a third person"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,200",
+				"to": "00:05:41,280"
+			},
+			"offsets": {
+				"from": 339200,
+				"to": 341280
+			},
+			"text": " a person?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,280",
+				"to": "00:05:44,680"
+			},
+			"offsets": {
+				"from": 341280,
+				"to": 344680
+			},
+			"text": " Some other revisions have been made."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,680",
+				"to": "00:05:52,680"
+			},
+			"offsets": {
+				"from": 344680,
+				"to": 352680
+			},
+			"text": " Third person perspective is a widely used technique to make a piece of writing more"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:52,680",
+				"to": "00:05:55,080"
+			},
+			"offsets": {
+				"from": 352680,
+				"to": 355080
+			},
+			"text": " formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,080",
+				"to": "00:06:05,280"
+			},
+			"offsets": {
+				"from": 355080,
+				"to": 365280
+			},
+			"text": " Some academic papers even use the author or the authors to refer to \"I\" or \"we\","
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,280",
+				"to": "00:06:12,280"
+			},
+			"offsets": {
+				"from": 365280,
+				"to": 372280
+			},
+			"text": " hoping that this would add a stronger sense of objectivity to it."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,280",
+				"to": "00:06:20,240"
+			},
+			"offsets": {
+				"from": 372280,
+				"to": 380240
+			},
+			"text": " As explained earlier in the video, the purpose of these imperative sentences is not a direction"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:20,240",
+				"to": "00:06:22,920"
+			},
+			"offsets": {
+				"from": 380240,
+				"to": 382920
+			},
+			"text": " to the audience."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,920",
+				"to": "00:06:28,520"
+			},
+			"offsets": {
+				"from": 382920,
+				"to": 388520
+			},
+			"text": " In this context, who does the action is not that important?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:28,520",
+				"to": "00:06:32,480"
+			},
+			"offsets": {
+				"from": 388520,
+				"to": 392480
+			},
+			"text": " The focus is that \"something is damn\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,480",
+				"to": "00:06:41,440"
+			},
+			"offsets": {
+				"from": 392480,
+				"to": 401440
+			},
+			"text": " So, we can explain the process this way, if we want to make it more formal."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:41,440",
+				"to": "00:06:49,880"
+			},
+			"offsets": {
+				"from": 401440,
+				"to": 409880
+			},
+			"text": " A barometer with a long rope attached is lowered down from the top of the building to the street."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,880",
+				"to": "00:06:53,920"
+			},
+			"offsets": {
+				"from": 409880,
+				"to": 413920
+			},
+			"text": " This length of the rope is the height of the building."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,920",
+				"to": "00:07:02,360"
+			},
+			"offsets": {
+				"from": 413920,
+				"to": 422360
+			},
+			"text": " In this revised version, we change the sentences into passive voice, and we use \"something\""
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,360",
+				"to": "00:07:05,120"
+			},
+			"offsets": {
+				"from": 422360,
+				"to": 425120
+			},
+			"text": " instead of a person."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:05,120",
+				"to": "00:07:09,840"
+			},
+			"offsets": {
+				"from": 425120,
+				"to": 429840
+			},
+			"text": " This is called an inanimate subject."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,840",
+				"to": "00:07:17,960"
+			},
+			"offsets": {
+				"from": 429840,
+				"to": 437960
+			},
+			"text": " Passive voice and inanimate subject can also be used to turn this method into a more formal"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,960",
+				"to": "00:07:18,960"
+			},
+			"offsets": {
+				"from": 437960,
+				"to": 438960
+			},
+			"text": " style."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:18,960",
+				"to": "00:07:25,760"
+			},
+			"offsets": {
+				"from": 438960,
+				"to": 445760
+			},
+			"text": " A basic measurement method is to walk up the stairs with a barometer."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:25,760",
+				"to": "00:07:32,240"
+			},
+			"offsets": {
+				"from": 445760,
+				"to": 452240
+			},
+			"text": " Marks of the length of the barometer are pulled on the wall and counted."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,240",
+				"to": "00:07:38,240"
+			},
+			"offsets": {
+				"from": 452240,
+				"to": 458240
+			},
+			"text": " Then, the height of the building in barometer unit is obtained."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:38,240",
+				"to": "00:07:48,960"
+			},
+			"offsets": {
+				"from": 458240,
+				"to": 468960
+			},
+			"text": " So, to sum up, if the purpose of a process explanation is a description instead of instruction,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,960",
+				"to": "00:07:58,400"
+			},
+			"offsets": {
+				"from": 468960,
+				"to": 478400
+			},
+			"text": " we can still use imperative sentences, or an implied subject U before the verb, or we"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,400",
+				"to": "00:08:02,000"
+			},
+			"offsets": {
+				"from": 478400,
+				"to": 482000
+			},
+			"text": " can say \"you can\" or \"we can\"."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,000",
+				"to": "00:08:09,260"
+			},
+			"offsets": {
+				"from": 482000,
+				"to": 489260
+			},
+			"text": " These expressions are often found in oral conversations and presentations."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:09,260",
+				"to": "00:08:15,760"
+			},
+			"offsets": {
+				"from": 489260,
+				"to": 495760
+			},
+			"text": " In the piece of written work, like a research paper, which takes a more formal and objective"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,760",
+				"to": "00:08:26,320"
+			},
+			"offsets": {
+				"from": 495760,
+				"to": 506320
+			},
+			"text": " style, we often take a third person's point of view, or we use \"things\" as subjects."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:26,320",
+				"to": "00:08:32,760"
+			},
+			"offsets": {
+				"from": 506320,
+				"to": 512760
+			},
+			"text": " And passive voice is widely used in this kind of description as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,760",
+				"to": "00:08:37,520"
+			},
+			"offsets": {
+				"from": 512760,
+				"to": 517520
+			},
+			"text": " Where do we meet this kind of process description?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:37,520",
+				"to": "00:08:41,240"
+			},
+			"offsets": {
+				"from": 517520,
+				"to": 521240
+			},
+			"text": " In some news reports or textbooks."
+		}
+	]
+}

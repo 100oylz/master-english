@@ -1,0 +1,901 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 13140
+			},
+			"text": " Why do we define?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:19,960"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 19960
+			},
+			"text": " A definition shows the nature and distinctive features of a term."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,960",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 19960,
+				"to": 29980
+			},
+			"text": " We define because we want to make sure that our audience can understand the term we mentioned."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,980",
+				"to": "00:00:35,160"
+			},
+			"offsets": {
+				"from": 29980,
+				"to": 35160
+			},
+			"text": " Definitions are widely used in professional communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,160",
+				"to": "00:00:44,480"
+			},
+			"offsets": {
+				"from": 35160,
+				"to": 44480
+			},
+			"text": " We see definitions in textbooks, technical manuals, research articles, and experiment reports."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,480",
+				"to": "00:00:49,940"
+			},
+			"offsets": {
+				"from": 44480,
+				"to": 49940
+			},
+			"text": " But definitions do not necessarily follow this formula."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,940",
+				"to": "00:00:56,100"
+			},
+			"offsets": {
+				"from": 49940,
+				"to": 56100
+			},
+			"text": " There are a variety of ways to define in professional communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,100",
+				"to": "00:01:01,680"
+			},
+			"offsets": {
+				"from": 56100,
+				"to": 61680
+			},
+			"text": " For example, can you identify a definition in this sentence?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,680",
+				"to": "00:01:07,920"
+			},
+			"offsets": {
+				"from": 61680,
+				"to": 67920
+			},
+			"text": " Yes, corporate profits are earnings."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,920",
+				"to": "00:01:10,820"
+			},
+			"offsets": {
+				"from": 67920,
+				"to": 70820
+			},
+			"text": " What kind of earnings?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,820",
+				"to": "00:01:17,340"
+			},
+			"offsets": {
+				"from": 70820,
+				"to": 77340
+			},
+			"text": " Earnings after all the operating expenses have been deducted."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,340",
+				"to": "00:01:25,220"
+			},
+			"offsets": {
+				"from": 77340,
+				"to": 85220
+			},
+			"text": " Though we can't see the formula for a formal definition, we can identify the term defined."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,220",
+				"to": "00:01:29,620"
+			},
+			"offsets": {
+				"from": 85220,
+				"to": 89620
+			},
+			"text": " The category and the feature easily."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,620",
+				"to": "00:01:36,620"
+			},
+			"offsets": {
+				"from": 89620,
+				"to": 96620
+			},
+			"text": " This definition is embedded into the sentence with the OR structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,620",
+				"to": "00:01:39,820"
+			},
+			"offsets": {
+				"from": 96620,
+				"to": 99820
+			},
+			"text": " What role does this definition play?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,820",
+				"to": "00:01:50,620"
+			},
+			"offsets": {
+				"from": 99820,
+				"to": 110620
+			},
+			"text": " Obviously, this sentence is written for the general public, those who do not know much about corporate profits."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,620",
+				"to": "00:02:02,820"
+			},
+			"offsets": {
+				"from": 110620,
+				"to": 122820
+			},
+			"text": " The author defines corporate profits to inform, to make sure that the audience knows exactly what this term means."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,820",
+				"to": "00:02:05,740"
+			},
+			"offsets": {
+				"from": 122820,
+				"to": 125740
+			},
+			"text": " Now, another sample sentence."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,740",
+				"to": "00:02:09,820"
+			},
+			"offsets": {
+				"from": 125740,
+				"to": 129820
+			},
+			"text": " Can you identify any definitions in it?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,820",
+				"to": "00:02:20,580"
+			},
+			"offsets": {
+				"from": 129820,
+				"to": 140580
+			},
+			"text": " Infection of the virus occurs when droplets produced by one's cough or sneeze are touched or breathed in by another."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,580",
+				"to": "00:02:27,820"
+			},
+			"offsets": {
+				"from": 140580,
+				"to": 147820
+			},
+			"text": " This sentence only describes a condition in which a virus infection occurs."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,820",
+				"to": "00:02:31,940"
+			},
+			"offsets": {
+				"from": 147820,
+				"to": 151940
+			},
+			"text": " There is no category word to show its nature."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,940",
+				"to": "00:02:35,500"
+			},
+			"offsets": {
+				"from": 151940,
+				"to": 155500
+			},
+			"text": " No distinctive feature is mentioned either."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,500",
+				"to": "00:02:39,540"
+			},
+			"offsets": {
+				"from": 155500,
+				"to": 159540
+			},
+			"text": " So, this part is not a definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,540",
+				"to": "00:02:42,220"
+			},
+			"offsets": {
+				"from": 159540,
+				"to": 162220
+			},
+			"text": " Let's go on reading."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,220",
+				"to": "00:02:49,220"
+			},
+			"offsets": {
+				"from": 162220,
+				"to": 169220
+			},
+			"text": " Preventive measures include wearing masks, keeping personal hygiene,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,220",
+				"to": "00:02:51,980"
+			},
+			"offsets": {
+				"from": 169220,
+				"to": 171980
+			},
+			"text": " and social distancing."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,980",
+				"to": "00:02:57,620"
+			},
+			"offsets": {
+				"from": 171980,
+				"to": 177620
+			},
+			"text": " A list of measures, no category, no feature."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,620",
+				"to": "00:03:05,820"
+			},
+			"offsets": {
+				"from": 177620,
+				"to": 185820
+			},
+			"text": " But here, social distancing, i.e. staying away from others."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,820",
+				"to": "00:03:10,020"
+			},
+			"offsets": {
+				"from": 185820,
+				"to": 190020
+			},
+			"text": " Social distancing is staying away from others."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,020",
+				"to": "00:03:12,140"
+			},
+			"offsets": {
+				"from": 190020,
+				"to": 192140
+			},
+			"text": " Is this a definition?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,140",
+				"to": "00:03:16,900"
+			},
+			"offsets": {
+				"from": 192140,
+				"to": 196900
+			},
+			"text": " We have a term, a feature, category."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,900",
+				"to": "00:03:20,100"
+			},
+			"offsets": {
+				"from": 196900,
+				"to": 200100
+			},
+			"text": " There's no category word in this part."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,100",
+				"to": "00:03:27,900"
+			},
+			"offsets": {
+				"from": 200100,
+				"to": 207900
+			},
+			"text": " But we can read from the context that social distancing is one of the preventive measures."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,900",
+				"to": "00:03:34,900"
+			},
+			"offsets": {
+				"from": 207900,
+				"to": 214900
+			},
+			"text": " Term, category, feature, three factors for formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,900",
+				"to": "00:03:43,700"
+			},
+			"offsets": {
+				"from": 214900,
+				"to": 223700
+			},
+			"text": " So, we can see that in real communication, a definition might not follow the formula."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,700",
+				"to": "00:03:50,020"
+			},
+			"offsets": {
+				"from": 223700,
+				"to": 230020
+			},
+			"text": " But a definition still contains the key factors for definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,020",
+				"to": "00:03:53,300"
+			},
+			"offsets": {
+				"from": 230020,
+				"to": 233300
+			},
+			"text": " What role does this definition play?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,300",
+				"to": "00:04:00,020"
+			},
+			"offsets": {
+				"from": 233300,
+				"to": 240020
+			},
+			"text": " Yes, to inform, to explain the meaning of social distancing."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,020",
+				"to": "00:04:04,980"
+			},
+			"offsets": {
+				"from": 240020,
+				"to": 244980
+			},
+			"text": " Now, the third sentence, the White House."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,980",
+				"to": "00:04:07,060"
+			},
+			"offsets": {
+				"from": 244980,
+				"to": 247060
+			},
+			"text": " What is a White House?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,060",
+				"to": "00:04:11,820"
+			},
+			"offsets": {
+				"from": 247060,
+				"to": 251820
+			},
+			"text": " Right after the comma, we can find a long phrase."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,820",
+				"to": "00:04:16,780"
+			},
+			"offsets": {
+				"from": 251820,
+				"to": 256780
+			},
+			"text": " The official residence and principal workplace."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,780",
+				"to": "00:04:20,780"
+			},
+			"offsets": {
+				"from": 256780,
+				"to": 260780
+			},
+			"text": " Category and distinctive features."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,780",
+				"to": "00:04:25,580"
+			},
+			"offsets": {
+				"from": 260780,
+				"to": 265580
+			},
+			"text": " You might ask, why do we define the White House here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,580",
+				"to": "00:04:32,060"
+			},
+			"offsets": {
+				"from": 265580,
+				"to": 272060
+			},
+			"text": " Almost everyone knows it's where the American president lives and works."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,060",
+				"to": "00:04:39,740"
+			},
+			"offsets": {
+				"from": 272060,
+				"to": 279740
+			},
+			"text": " Well, the purpose of this definition is not to inform, but to emphasize,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,740",
+				"to": "00:04:45,500"
+			},
+			"offsets": {
+				"from": 279740,
+				"to": 285500
+			},
+			"text": " to stress that this is a very important building."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,500",
+				"to": "00:04:49,340"
+			},
+			"offsets": {
+				"from": 285500,
+				"to": 289340
+			},
+			"text": " Another example, is this a definition?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,340",
+				"to": "00:04:55,020"
+			},
+			"offsets": {
+				"from": 289340,
+				"to": 295020
+			},
+			"text": " First, a term, none of size the silicone wafers."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,020",
+				"to": "00:05:01,100"
+			},
+			"offsets": {
+				"from": 295020,
+				"to": 301100
+			},
+			"text": " Then, some features, thinner than a strand of human hair,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,100",
+				"to": "00:05:06,540"
+			},
+			"offsets": {
+				"from": 301100,
+				"to": 306540
+			},
+			"text": " consisting of up to 40 billion components."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,540",
+				"to": "00:05:09,260"
+			},
+			"offsets": {
+				"from": 306540,
+				"to": 309260
+			},
+			"text": " Can you find any category word?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,260",
+				"to": "00:05:10,540"
+			},
+			"offsets": {
+				"from": 309260,
+				"to": 310540
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,540",
+				"to": "00:05:16,220"
+			},
+			"offsets": {
+				"from": 310540,
+				"to": 316220
+			},
+			"text": " But in professional communication, we often meet sentences like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,220",
+				"to": "00:05:21,500"
+			},
+			"offsets": {
+				"from": 316220,
+				"to": 321500
+			},
+			"text": " If we are sure our audience has a knowledge about this term,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,500",
+				"to": "00:05:24,860"
+			},
+			"offsets": {
+				"from": 321500,
+				"to": 324860
+			},
+			"text": " we don't need to mention the category again."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,860",
+				"to": "00:05:28,460"
+			},
+			"offsets": {
+				"from": 324860,
+				"to": 328460
+			},
+			"text": " We only need to emphasize the distinctive feature"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,460",
+				"to": "00:05:33,580"
+			},
+			"offsets": {
+				"from": 328460,
+				"to": 333580
+			},
+			"text": " we want our audience to notice."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,580",
+				"to": "00:05:42,220"
+			},
+			"offsets": {
+				"from": 333580,
+				"to": 342220
+			},
+			"text": " Census 5 is an interesting example. Data mining is defined as a discipline."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,220",
+				"to": "00:05:50,380"
+			},
+			"offsets": {
+				"from": 342220,
+				"to": 350380
+			},
+			"text": " And the relationship between data mining and two other terms are clarified."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,380",
+				"to": "00:05:55,420"
+			},
+			"offsets": {
+				"from": 350380,
+				"to": 355420
+			},
+			"text": " This is another function of definition in professional communication,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,420",
+				"to": "00:06:01,260"
+			},
+			"offsets": {
+				"from": 355420,
+				"to": 361260
+			},
+			"text": " to clarify the relationship between terms."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,260",
+				"to": "00:06:10,220"
+			},
+			"offsets": {
+				"from": 361260,
+				"to": 370220
+			},
+			"text": " Now, the last example, extended definition from the abstract of a research article."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,220",
+				"to": "00:06:15,580"
+			},
+			"offsets": {
+				"from": 370220,
+				"to": 375580
+			},
+			"text": " WeChat is defined as a social communication app."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,580",
+				"to": "00:06:19,420"
+			},
+			"offsets": {
+				"from": 375580,
+				"to": 379420
+			},
+			"text": " For those who do not know about WeChat, for example,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:19,420",
+				"to": "00:06:24,300"
+			},
+			"offsets": {
+				"from": 379420,
+				"to": 384300
+			},
+			"text": " those in the English-speaking world, this extended definition"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:24,300",
+				"to": "00:06:29,660"
+			},
+			"offsets": {
+				"from": 384300,
+				"to": 389660
+			},
+			"text": " informs them with the basic knowledge about the app."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:29,660",
+				"to": "00:06:32,700"
+			},
+			"offsets": {
+				"from": 389660,
+				"to": 392700
+			},
+			"text": " For those who are familiar with the app,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,700",
+				"to": "00:06:40,300"
+			},
+			"offsets": {
+				"from": 392700,
+				"to": 400300
+			},
+			"text": " WeChat is a tool for video calls, mobile payment, or many other functions."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,300",
+				"to": "00:06:49,580"
+			},
+			"offsets": {
+				"from": 400300,
+				"to": 409580
+			},
+			"text": " This definition clarifies the function this study cares, real-time communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,580",
+				"to": "00:06:57,900"
+			},
+			"offsets": {
+				"from": 409580,
+				"to": 417900
+			},
+			"text": " To sum up, in professional communication, definition serves as a way to inform,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,900",
+				"to": "00:07:02,220"
+			},
+			"offsets": {
+				"from": 417900,
+				"to": 422220
+			},
+			"text": " to emphasize, or to clarify."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,220",
+				"to": "00:07:05,980"
+			},
+			"offsets": {
+				"from": 422220,
+				"to": 425980
+			},
+			"text": " When the audience have little knowledge about the term"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:05,980",
+				"to": "00:07:10,460"
+			},
+			"offsets": {
+				"from": 425980,
+				"to": 430460
+			},
+			"text": " and the field it is in, we provide the category"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,460",
+				"to": "00:07:16,300"
+			},
+			"offsets": {
+				"from": 430460,
+				"to": 436300
+			},
+			"text": " and the distinctive features to help them understand the term better."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:16,300",
+				"to": "00:07:20,700"
+			},
+			"offsets": {
+				"from": 436300,
+				"to": 440700
+			},
+			"text": " If the audience know about the term, we might focus"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,700",
+				"to": "00:07:25,340"
+			},
+			"offsets": {
+				"from": 440700,
+				"to": 445340
+			},
+			"text": " on the feature we want to stress."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,900",
+				"to": "00:07:37,900"
+			},
+			"offsets": {
+				"from": 447900,
+				"to": 457900
+			},
+			"text": " [BLANK_AUDIO]"
+		}
+	]
+}

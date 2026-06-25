@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:19,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 19800
+			},
+			"text": " A definition is a statement that explains the meaning of a word or phrase, or a description"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,800",
+				"to": "00:00:24,180"
+			},
+			"offsets": {
+				"from": 19800,
+				"to": 24180
+			},
+			"text": " of the features and the limits of something."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,180",
+				"to": "00:00:29,480"
+			},
+			"offsets": {
+				"from": 24180,
+				"to": 29480
+			},
+			"text": " A definition is a commonly used skill in technical communication."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,480",
+				"to": "00:00:38,880"
+			},
+			"offsets": {
+				"from": 29480,
+				"to": 38880
+			},
+			"text": " A definition is an answer to this question, what is something, like what is engineering,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,880",
+				"to": "00:00:44,400"
+			},
+			"offsets": {
+				"from": 38880,
+				"to": 44400
+			},
+			"text": " what is a computer, or what is ECE?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,400",
+				"to": "00:00:52,560"
+			},
+			"offsets": {
+				"from": 44400,
+				"to": 52560
+			},
+			"text": " Why do we define, in technical communication, definitions are usually given to introduce"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,560",
+				"to": "00:00:54,880"
+			},
+			"offsets": {
+				"from": 52560,
+				"to": 54880
+			},
+			"text": " something new."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,880",
+				"to": "00:01:02,400"
+			},
+			"offsets": {
+				"from": 54880,
+				"to": 62400
+			},
+			"text": " A definition helps us to get the nature of a new term, or a new equipment, or a new"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,400",
+				"to": "00:01:05,880"
+			},
+			"offsets": {
+				"from": 62400,
+				"to": 65880
+			},
+			"text": " concept efficiently."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,880",
+				"to": "00:01:13,520"
+			},
+			"offsets": {
+				"from": 65880,
+				"to": 73520
+			},
+			"text": " A definition also helps to stress the nature of something, or some specific features it"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,520",
+				"to": "00:01:15,720"
+			},
+			"offsets": {
+				"from": 73520,
+				"to": 75720
+			},
+			"text": " has."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,720",
+				"to": "00:01:25,020"
+			},
+			"offsets": {
+				"from": 75720,
+				"to": 85020
+			},
+			"text": " Sometimes we define to exclude ambiguity and reduce weakness, to make sure that all parties"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,020",
+				"to": "00:01:33,000"
+			},
+			"offsets": {
+				"from": 85020,
+				"to": 93000
+			},
+			"text": " concerned are on the same page, sharing the same understanding of the term defined."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,000",
+				"to": "00:01:40,840"
+			},
+			"offsets": {
+				"from": 93000,
+				"to": 100840
+			},
+			"text": " Let's take as an example this CNN News report on a Ma Zhang competition."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,840",
+				"to": "00:01:47,840"
+			},
+			"offsets": {
+				"from": 100840,
+				"to": 107840
+			},
+			"text": " The anchors have to define Ma Zhang in the beginning of the report so that the American"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,840",
+				"to": "00:01:53,480"
+			},
+			"offsets": {
+				"from": 107840,
+				"to": 113480
+			},
+			"text": " audience would have an idea about what it is."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,480",
+				"to": "00:01:57,800"
+			},
+			"offsets": {
+				"from": 113480,
+				"to": 117800
+			},
+			"text": " Ma Zhang is the Chinese game which is hugely popular throughout Asia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,800",
+				"to": "00:02:05,520"
+			},
+			"offsets": {
+				"from": 117800,
+				"to": 125520
+			},
+			"text": " Ma Zhang is a Chinese game that is hugely popular throughout Asia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,520",
+				"to": "00:02:09,480"
+			},
+			"offsets": {
+				"from": 125520,
+				"to": 129480
+			},
+			"text": " This sentence is a typical formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,480",
+				"to": "00:02:13,280"
+			},
+			"offsets": {
+				"from": 129480,
+				"to": 133280
+			},
+			"text": " Let's analyze its structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,280",
+				"to": "00:02:23,640"
+			},
+			"offsets": {
+				"from": 133280,
+				"to": 143640
+			},
+			"text": " First, a term to be defined, Ma Zhang, followed by a link verb is, the word game might be"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,640",
+				"to": "00:02:28,800"
+			},
+			"offsets": {
+				"from": 143640,
+				"to": 148800
+			},
+			"text": " the most important part of this formal definition."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,800",
+				"to": "00:02:35,360"
+			},
+			"offsets": {
+				"from": 148800,
+				"to": 155360
+			},
+			"text": " It is a category that the defined term falls into."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,360",
+				"to": "00:02:41,240"
+			},
+			"offsets": {
+				"from": 155360,
+				"to": 161240
+			},
+			"text": " It shows the nature of the term, Ma Zhang is a game."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,240",
+				"to": "00:02:48,280"
+			},
+			"offsets": {
+				"from": 161240,
+				"to": 168280
+			},
+			"text": " The other words before and after the category word describe the typical features this term"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,280",
+				"to": "00:02:51,080"
+			},
+			"offsets": {
+				"from": 168280,
+				"to": 171080
+			},
+			"text": " has."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,080",
+				"to": "00:03:02,600"
+			},
+			"offsets": {
+				"from": 171080,
+				"to": 182600
+			},
+			"text": " This analysis gives us a formula for a formal definition, a term, is, are, means, etc. feature,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,600",
+				"to": "00:03:05,340"
+			},
+			"offsets": {
+				"from": 182600,
+				"to": 185340
+			},
+			"text": " category, feature."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,340",
+				"to": "00:03:11,040"
+			},
+			"offsets": {
+				"from": 185340,
+				"to": 191040
+			},
+			"text": " We can use this formula to define almost everything."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,040",
+				"to": "00:03:20,200"
+			},
+			"offsets": {
+				"from": 191040,
+				"to": 200200
+			},
+			"text": " For example, engineering is a branch of science and technology concerned with the design,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,200",
+				"to": "00:03:27,880"
+			},
+			"offsets": {
+				"from": 200200,
+				"to": 207880
+			},
+			"text": " building, and use of engines, machines, and structures."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,880",
+				"to": "00:03:34,720"
+			},
+			"offsets": {
+				"from": 207880,
+				"to": 214720
+			},
+			"text": " Engineering is an application of science and math to solve problems."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,720",
+				"to": "00:03:42,360"
+			},
+			"offsets": {
+				"from": 214720,
+				"to": 222360
+			},
+			"text": " Engineering is the process of envisioning, inventing, creating, and building the world"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,360",
+				"to": "00:03:44,960"
+			},
+			"offsets": {
+				"from": 222360,
+				"to": 224960
+			},
+			"text": " around us."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,960",
+				"to": "00:03:54,600"
+			},
+			"offsets": {
+				"from": 224960,
+				"to": 234600
+			},
+			"text": " Can you find out the category word in each definition, branch, application, and a process?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,600",
+				"to": "00:04:01,040"
+			},
+			"offsets": {
+				"from": 234600,
+				"to": 241040
+			},
+			"text": " Can you figure out the slight differences between the three definitions?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,040",
+				"to": "00:04:08,480"
+			},
+			"offsets": {
+				"from": 241040,
+				"to": 248480
+			},
+			"text": " The different choices of category word and features show the different understandings"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,480",
+				"to": "00:04:12,920"
+			},
+			"offsets": {
+				"from": 248480,
+				"to": 252920
+			},
+			"text": " of engineering by the three definition writers."
+		}
+	]
+}

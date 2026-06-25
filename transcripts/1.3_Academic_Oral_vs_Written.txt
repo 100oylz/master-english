@@ -1,0 +1,157 @@
+ We have learned that the four factors, speaker, purpose, audience, and medium, decide what
+ style of language we shall take in communication, and mostly in the formality spectrum.
+ Our oral talks are between informal and neutral, and we use neutral to formal styles for our writing.
+ In technical communication, we usually don't have that many chances to be too informal,
+ so mostly the language style is between semi-informal and formal.
+ Now, let's apply what we have learned into practice and try to analyze some communication cases.
+ This is the famous TED Talk given in 2011, a very successful oral presentation on the big data study.
+ Let's start the analysis with the four factors, SPAM, for the communication,
+ and answer these four questions.
+ Who is the speaker?
+ What's the purpose of this talk?
+ Who are the audience?
+ And what is the medium?
+ The easiest question to answer might be the M medium.
+ This is the TED Talk, so the medium is oral, and this is the talk to the public.
+ Who is the speaker?
+ The speaker is Deb Roy.
+ He's a data scientist.
+ At the time of the talk, he was an associate professor at MIT.
+ Who are the audience?
+ If you have some knowledge about TED, you might know that, generally speaking,
+ TED audiences are educated common people.
+ They are from all lines of work, so educated general public will be the answer.
+ Then, what's the purpose of the talk?
+ In this TED Talk, the MIT professor introduces a new method he used for data collection and analysis,
+ and what he has found out with this new method.
+ So probably, we can describe his purpose as to introduce a new research method and to report his research findings.
+ How do these SPAM impact the language style?
+ Speaker does not give us much clue, because a scientist might talk in a formal style or in a very casual way.
+ We don't use very long and complicated sentences in oral communication.
+ People can't understand us if we talk like that.
+ So the language for the talk should be kind of informal.
+ But this is a public speech.
+ It's not an intimate chat between friends.
+ So the language can be that informal.
+ And the purpose is to introduce a scientific research.
+ So technical terms or jargon cannot be avoided.
+ Some formal features.
+ Fortunately, the audience are usually educated, or even well-educated.
+ Even though they are not experts in the field of data science,
+ we have some basic background knowledge about data and scientific studies.
+ They don't expect a very informal style for a talk about a scientific study.
+ But our presentation cannot be too professional or too formal.
+ Looks confusing?
+ Let's listen to the talk and see how the speaker deal with the situation.
+ Remember how to study the language style, vocabulary, sentence, and information.
+ Now, let's listen to a few words from the talk and study the language that Roy uses.
+ This moment and thousands of other moments special for us were captured in our home
+ because in every room in the house, if you look up, you see a camera and a microphone.
+ And if you look down, you get this bird's eye view of the room.
+ Here's our living room, the baby bedroom, kitchen, dining room, and the rest of the house.
+ And all of these fed into a disk array that was designed for continuous capture.
+ Here we are flying through a day in our home as we move from sunlit morning through incandescent evening,
+ and finally lights out for the day.
+ Over the course of three years, we recorded eight to ten hours a day,
+ amassing roughly a quarter million hours of multitrack audio and video.
+ First, let's see what kind of words are used.
+ Well, most of the words here are simple everyday words.
+ However, we can also see technical terms, words like continuous capture, or incandescent evening, or multitrack.
+ This mix of simple words and terms is a typical feature of the so-called academic oral style.
+ The sentence structures also show the mixed style of formal and informal features.
+ The first sentence is a typical written style.
+ It has a very long subject, and word captured, passive voice.
+ And a clause, because, but the style changes from the second sentence.
+ If you, you'd. If you, you'd.
+ Short sentences with you as a subject.
+ Typical conversation between friends.
+ With these sentences, the speaker guides us in his house and helps us to understand how he collected data for his research.
+ He uses mostly active voice, telling us what he and his team did to sum up.
+ This talk uses mostly short simple sentences, with a few long complicated sentences, occasionally.
+ And for information, this is a brief introduction to the research method.
+ A general introduction without many specific technical details.
+ It only gives us a basic idea about the research.
+ It's impossible for us to repeat the study with these little details.
+ This general information is also a feature of academic oral style.
+ So, to sum up, this TED talk shows a typical academic oral style, for typical oral communication in the professional field.
+ The language style shows a mixed feature.
+ Mostly, simple words are used, but there are technical terms here and there.
+ Usually, simple and short sentences are used, with you and we as a subject, and active voice.
+ But there might be some long and complicated sentences, and passive voice.
+ For information choice, only general information is given.
+ This mixed style is typical for academic oral presentations.
+ If we need to find a place for this academic oral in the spectrum of formality,
+ probably we can put it here, mostly neutral, with more informal features, and some formal features.
+ Actually, the speaker Deb Roy didn't only report his research in the TED talk.
+ He had published some papers in academic journals based on the same project.
+ Here is one of the papers.
+ Let's take the paper and the example, and analyze the language used in it.
+ First, the same four questions. Speaker, or here, we call them authors.
+ Purpose, audience, and medium.
+ This time, the medium is written. The speaker is the first author of the paper.
+ Usually, we have more than one author for a published paper, especially in the field of science and technology.
+ The purpose of the article is the same as the TED talk, to introduce a new method and to report the research findings.
+ But the audience is different. Who would read the paper in an academic journal?
+ Of course, the researchers in the same field.
+ They might be experts in the field, or at least, they have enough knowledge about the topic.
+ Now, let's read how this paper describes the data collection process.
+ 11 omnidirectional megapixel resolution color digital video cameras have been embedded in the ceilings of each room of the participant's house.
+ Wow, have you found the difference here?
+ Let's compare the words with the TED talk, in the talk, a camera, and a microphone.
+ In the paper, 11 omnidirectional megapixel resolution color digital video cameras sell many technical terms, so much detailed information.
+ What about the sentence structure?
+ The sentence structures are different, too.
+ In the talk, a lot of use in this published paper have been embedded, is recorded, will be analyzed, is shown.
+ Passive voice in almost every sentence.
+ Finally, here, the only sentence that doesn't use passive voice uses the image as a subject.
+ No sentence begins with you or we.
+ If something is used as a subject, instead of a person,
+ usually the sentence sounds more objective and thus more formal.
+ Now, let's sum up our analysis of the two samples.
+ Though both the TED talk and the paper have the same purpose to present the latest research work,
+ they take different styles, because of the different media, oral and written.
+ The audience for the TED talk and for the paper are completely different.
+ The TED talk is usually for the general public.
+ They are well-educated, but they are still regular people.
+ They care more about the result of the research, instead of the technical details.
+ And they might not be able to understand all those technical details.
+ On the contrary, the readers for a paper are most probably the researchers in the same field.
+ They are curious about the research findings, but they also, if not more, care about the research method.
+ With different audiences, the same researcher chose two completely different styles.
+ For TED, short simple words are used, though some technical terms are kept.
+ We can understand what the researcher talks about, even if we are not in the field.
+ And Deb Roy is such a good presenter.
+ He knows he could not scare the audience away.
+ He begins most of his sentences with you and we.
+ This conversational style shortens the psychological distance between him and his audience,
+ and makes the audience more comfortable.
+ He only gives a general introduction, so that we can follow him.
+ We won't be overloaded with messages we are unable to digest.
+ By choosing the academic oral style, the speaker Deb Roy meets the audience's needs
+ and achieves his communication purpose.
+ The paper audiences are different.
+ They want more details, so technical terms are used and more details are given.
+ They want an object report, so things are used as subject for the sentences.
+ Complicated sentence structures are used because a medium is written.
+ If someone couldn't understand the sentence, they can always come back and read the sentence again.
+ And a complicated sentence contains more information.
+ High information density makes a paper more concise.
+ These features of academic written style meet the needs of the paper audience.
+ Where shall we put this academic written in the spectrum of formality?
+ Mostly it is here, formal, with some possible extension to neutral and very formal.
+ Depending on which discipline you are in.
+ Some more words to say about this academic written style.
+ Studies found that the papers published in the field of science and technology in recent years
+ shows a clear trend towards informal end.
+ And the first person prolonged "we" is encouraged by many researchers and editors.
+ For example, nature encourages the use of active voice with "we" as subject.
+ IEEE instructs the engineers to write in the first person.
+ But no matter how strong this trend is, a written document still falls into the neutral to formal category.
+ That is, typical informal features are not accepted, especially contractions or the second person prolonged "you".
+ Let's wrap up.
+ The analysis of two typical ways of technical communication show that there are sharp differences
+ between the language used in an oral presentation and a written paper.
+ Knowing the typical features of different styles might help us to make better decisions
+ when we communicate in the technical field.
+ For example, for an oral presentation, we don't need to memorize those long and difficult sentences.
+ We can change them to shorter sentences, which is easier for us to present and our audience can understand us better.

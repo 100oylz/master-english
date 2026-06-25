@@ -1,0 +1,98 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 1200 | PEER_MAX_BATCH_SIZE = 128 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/home/oylz/.local/share/whisper.cpp/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,560"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14560
+			},
+			"text": " [Music]"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,440",
+				"to": "00:00:27,840"
+			},
+			"offsets": {
+				"from": 19440,
+				"to": 27840
+			},
+			"text": " A process is a series of steps carried out in a definite order for a specific purpose."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,360",
+				"to": "00:00:36,560"
+			},
+			"offsets": {
+				"from": 29360,
+				"to": 36560
+			},
+			"text": " In engineering or in experimental studies, we have to follow a certain procedure"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,360",
+				"to": "00:00:46,640"
+			},
+			"offsets": {
+				"from": 37360,
+				"to": 46640
+			},
+			"text": " and describe how we complete the process. The most common process explanation is instruction,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,520",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 47520,
+				"to": 56560
+			},
+			"text": " which gives orders for the audience to follow. Other widely used strategies are general description"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,560",
+				"to": "00:01:10,640"
+			},
+			"offsets": {
+				"from": 56560,
+				"to": 70640
+			},
+			"text": " and narration. We'll study them one by one and analyze how to use them in papers and reports."
+		}
+	]
+}
